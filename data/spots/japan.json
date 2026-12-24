@@ -1,0 +1,292 @@
+{
+ "schema": 1,
+ "spots": [
+  {
+   "id": "hamamatsu-akiha",
+   "name": "秋葉山本宮秋葉神社",
+   "kana": "あきはさんほんぐうあきはじんじゃ",
+   "category": "shrine",
+   "country": "JP",
+   "pref": "静岡県",
+   "city": "浜松市",
+   "address": "静岡県浜松市天竜区春野町領家841",
+   "lat": 34.981222,
+   "lng": 137.865778,
+   "locationApprox": false,
+   "era": {
+    "year": 709,
+    "label": "伝・和銅2年(709)創建",
+    "certainty": "legend"
+   },
+   "history": [
+    {
+     "type": "legend",
+     "text": "和銅2年(709)の創建と伝わる。"
+    },
+    {
+     "type": "fact",
+     "text": "標高866mの秋葉山の山頂近くに上社、麓に下社がある。火の神・火之迦具土大神を祀る。"
+    },
+    {
+     "type": "fact",
+     "text": "江戸時代までは秋葉権現と秋葉寺が同じ境内にある神仏習合の山だった。"
+    }
+   ],
+   "highlights": [
+    "全国の秋葉信仰の源流",
+    "火防(ひぶせ)の信仰"
+   ],
+   "people": [
+    "三尺坊"
+   ],
+   "visit": {
+    "hours": null,
+    "fee": null,
+    "checkedAt": null,
+    "source": null
+   },
+   "official": "https://www.akihasanhongu.jp/",
+   "sources": [
+    {
+     "title": "Wikipedia「秋葉山本宮秋葉神社」",
+     "url": "https://ja.wikipedia.org/wiki/%E7%A7%8B%E8%91%89%E5%B1%B1%E6%9C%AC%E5%AE%AE%E7%A7%8B%E8%91%89%E7%A5%9E%E7%A4%BE"
+    }
+   ],
+   "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Akihasanhongu_Akiha_Jinja_Shrine_Kamisha_-_Honden%2C_Tenryu_Ward_Hamamatsu_2012.jpg/960px-Akihasanhongu_Akiha_Jinja_Shrine_Kamisha_-_Honden%2C_Tenryu_Ward_Hamamatsu_2012.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Akihasanhongu_Akiha_Jinja_Shrine_Kamisha_-_Honden,_Tenryu_Ward_Hamamatsu_2012.jpg",
+    "author": "Tomio344456",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+   }
+  },
+  {
+   "id": "onomichi-kosanji",
+   "name": "未来心の丘(耕三寺博物館)",
+   "kana": "みらいしんのおか",
+   "category": "museum",
+   "country": "JP",
+   "pref": "広島県",
+   "city": "尾道市",
+   "address": "広島県尾道市瀬戸田町瀬戸田553-2",
+   "lat": 34.30375,
+   "lng": 133.090278,
+   "locationApprox": false,
+   "era": {
+    "year": 1936,
+    "label": "昭和11年(1936)耕三寺の造営開始",
+    "certainty": "fact"
+   },
+   "history": [
+    {
+     "type": "fact",
+     "text": "耕三寺の境内にある白い大理石の彫刻庭園。瀬戸内海の生口島にある。"
+    },
+    {
+     "type": "fact",
+     "text": "耕三寺は実業家の金本耕三(耕三寺耕三)が、母を弔うために造営を始めた寺。"
+    },
+    {
+     "type": "fact",
+     "text": "日光東照宮の陽明門などを模した建物が並び、「西の日光」「母の寺」とも呼ばれる。"
+    }
+   ],
+   "highlights": [
+    "白い大理石の丘",
+    "陽明門を模した孝養門"
+   ],
+   "people": [
+    "耕三寺耕三"
+   ],
+   "visit": {
+    "hours": "9:00〜17:00/年中無休(潮聲閣は10:00〜16:00)",
+    "fee": "大人1,800円",
+    "checkedAt": "2026-12-24",
+    "source": "https://www.kousanji.or.jp/"
+   },
+   "official": "https://www.kousanji.or.jp/",
+   "sources": [
+    {
+     "title": "Wikipedia「耕三寺」",
+     "url": "https://ja.wikipedia.org/wiki/%E8%80%95%E4%B8%89%E5%AF%BA"
+    }
+   ],
+   "photo": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/a/a0/Kosanji_Hondo.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Kosanji_Hondo.jpg",
+    "author": "User:＋－",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
+   }
+  },
+  {
+   "id": "ise-jingu",
+   "name": "伊勢神宮",
+   "kana": "いせじんぐう",
+   "category": "shrine",
+   "country": "JP",
+   "pref": "三重県",
+   "city": "伊勢市",
+   "address": "三重県伊勢市宇治館町1(内宮)",
+   "lat": 34.455,
+   "lng": 136.725175,
+   "locationApprox": false,
+   "era": {
+    "year": -4,
+    "label": "伝・垂仁天皇26年(内宮)",
+    "certainty": "legend"
+   },
+   "history": [
+    {
+     "type": "legend",
+     "text": "内宮は垂仁天皇26年、外宮は雄略天皇22年の創建と伝わる。"
+    },
+    {
+     "type": "fact",
+     "text": "正式名称は「神宮」。内宮に天照大御神、外宮に豊受大御神を祀る。"
+    },
+    {
+     "type": "fact",
+     "text": "神明造という古い建築様式を伝え、20年に一度の式年遷宮を行う。"
+    }
+   ],
+   "highlights": [
+    "内宮と外宮",
+    "宇治橋",
+    "式年遷宮"
+   ],
+   "people": [
+    "天照大御神",
+    "豊受大御神",
+    "倭姫命"
+   ],
+   "visit": {
+    "hours": "5:00開門。閉門は1〜4・9月18:00/5〜8月19:00/10〜12月17:00(正月期間は変更)",
+    "fee": null,
+    "checkedAt": "2026-12-24",
+    "source": "https://www.isejingu.or.jp/"
+   },
+   "official": "https://www.isejingu.or.jp/",
+   "sources": [
+    {
+     "title": "Wikipedia「伊勢神宮」",
+     "url": "https://ja.wikipedia.org/wiki/%E4%BC%8A%E5%8B%A2%E7%A5%9E%E5%AE%AE"
+    }
+   ],
+   "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Naiku_001.jpg/960px-Naiku_001.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Naiku_001.jpg",
+    "author": "Ocdp",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+   }
+  },
+  {
+   "id": "hichiso-hisuikyo",
+   "name": "飛水峡",
+   "kana": "ひすいきょう",
+   "category": "nature",
+   "country": "JP",
+   "pref": "岐阜県",
+   "city": "七宗町",
+   "address": "岐阜県加茂郡七宗町〜白川町",
+   "lat": 35.538547,
+   "lng": 137.127872,
+   "locationApprox": false,
+   "era": {
+    "year": null,
+    "label": "―",
+    "certainty": "unknown"
+   },
+   "history": [
+    {
+     "type": "fact",
+     "text": "飛騨川がつくる全長約12kmの峡谷。河床の甌穴群は国の天然記念物。"
+    },
+    {
+     "type": "fact",
+     "text": "一帯のチャートからは、三畳紀〜ジュラ紀の放散虫の化石が見つかっている。"
+    }
+   ],
+   "highlights": [
+    "甌穴(ポットホール)群",
+    "日本最古の石博物館"
+   ],
+   "people": [],
+   "visit": {
+    "hours": null,
+    "fee": null,
+    "checkedAt": null,
+    "source": null
+   },
+   "official": null,
+   "sources": [
+    {
+     "title": "Wikipedia「飛水峡」",
+     "url": "https://ja.wikipedia.org/wiki/%E9%A3%9B%E6%B0%B4%E5%B3%A1"
+    }
+   ],
+   "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Hida-gawa_River_02%2C_Kamiaso_Hichiso-cho_Kamo-gun_2013.jpg/960px-Hida-gawa_River_02%2C_Kamiaso_Hichiso-cho_Kamo-gun_2013.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Hida-gawa_River_02,_Kamiaso_Hichiso-cho_Kamo-gun_2013.jpg",
+    "author": "Tomio344456",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+   }
+  },
+  {
+   "id": "hichiso-kabuchi",
+   "name": "神渕神社",
+   "kana": "かぶちじんじゃ",
+   "category": "shrine",
+   "country": "JP",
+   "pref": "岐阜県",
+   "city": "七宗町",
+   "address": "岐阜県加茂郡七宗町神渕4168-1",
+   "lat": 35.591944,
+   "lng": 137.108167,
+   "locationApprox": false,
+   "era": {
+    "year": 770,
+    "label": "伝・宝亀元年(770)創建",
+    "certainty": "legend"
+   },
+   "history": [
+    {
+     "type": "legend",
+     "text": "壬申の乱(672)の際、大海人皇子が神鏡を祀ったのが始まりと伝わる。"
+    },
+    {
+     "type": "fact",
+     "text": "創建年代の詳細は不詳。素戔嗚尊と奇稲田姫命を祀る。"
+    }
+   ],
+   "highlights": [
+    "国の天然記念物の大杉"
+   ],
+   "people": [
+    "天武天皇(大海人皇子)"
+   ],
+   "visit": {
+    "hours": null,
+    "fee": null,
+    "checkedAt": null,
+    "source": null
+   },
+   "official": null,
+   "sources": [
+    {
+     "title": "Wikipedia「神淵神社」",
+     "url": "https://ja.wikipedia.org/wiki/%E7%A5%9E%E6%B7%B5%E7%A5%9E%E7%A4%BE"
+    }
+   ],
+   "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Kabuchi_Shrine_10%2CHichiso_Town%2CGifu_pref%2CJapan.JPG/960px-Kabuchi_Shrine_10%2CHichiso_Town%2CGifu_pref%2CJapan.JPG",
+    "page": "https://commons.wikimedia.org/wiki/File:Kabuchi_Shrine_10,Hichiso_Town,Gifu_pref,Japan.JPG",
+    "author": "T-mercury",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+   }
+  }
+ ]
+}
