@@ -21,9 +21,12 @@
 
 - `era`: `{year, label, certainty}`。`certainty` は fact / legend / estimate / inference / unknown
 - `history`: `{type, text}` の配列。`type` は fact / legend / inference / unknown
-- `access`: 任意。最寄り駅と徒歩の目安(直線距離×1.3÷分速80m)。検索の対象になる
+- `station`: `{name, minutes, lat, lng}`。14市の駅のうち最も近い駅と、徒歩の目安(直線距離×1.3÷分速80m)。徒歩50分以内だけに付ける。正確な時間を確認したら `exact: true`
+- `access`: 任意。`station` を付けられない場所の行き方
+- `summary`: 一覧と詳細の冒頭に出す説明
+- `textFrom: "wikipedia"`: 解説が記事からの抜粋であることを示す。ライセンス表示が付く
 - `locationApprox`: 座標が正確でなければ `true`
-- `visit`: 時間・料金を書くときは、確認日 `checkedAt` と出典 `source` も書く
+- `visit`: `hours`、`closed`(休み)、`fee`、`feeType`(free / paid)。時間・料金を書くときは、確認日 `checkedAt` と出典 `source` も書く
 - `photo`: Wikimedia Commonsの画像だけを使い、作者とライセンスを必ず書く
 
 ## 変更後

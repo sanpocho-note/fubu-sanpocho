@@ -15,6 +15,8 @@ for (const f of cfg.spotFiles) for (const s of JSON.parse(read('data/' + f)).spo
   ok(['fact', 'legend', 'estimate', 'inference', 'unknown'].includes(s.era?.certainty), at + '年代の確かさが不正');
   ok((s.history || []).every(h => ['fact', 'legend', 'inference', 'unknown'].includes(h.type) && h.text), at + '歴史の種別が不正');
   ok(s.sources?.length && s.sources.every(x => x.title && safeUrl(x.url)), at + '出典がない、またはURLが不正');
+  if (s.station) ok(s.station.name && s.station.minutes >= 1 && s.station.minutes <= 50 && s.station.lat && s.station.lng, at + '最寄り駅の情報が不正(徒歩50分以内だけを載せる)');
+  ok([undefined, null, 'free', 'paid'].includes(s.visit?.feeType), at + '料金の区分が不正');
   if (s.photo) ok(s.photo.author && s.photo.license && safeUrl(s.photo.page) && /^https:\/\/(upload|thumb)\.wikimedia\.org\//.test(s.photo.src), at + '写真の出典・ライセンスが不足');
   if (s.visit?.hours || s.visit?.fee) ok(/^\d{4}-\d\d-\d\d$/.test(s.visit.checkedAt || ''), at + '時間・料金には確認日が必要');
 }
@@ -25,6 +27,8 @@ ok(filterSpots(spots, { q: '碧南駅' }, none).length >= 20, '駅名で検索�
 ok(filterSpots(spots, { scope: 'world' }, none).every(s => s.country !== 'JP'), '海外の絞り込みが不正');
 ok(filterSpots(spots, { status: 'visited' }, id => id === one.id ? { status: 'visited' } : null).length === 1, '訪問済みの絞り込みが不正');
 const near = sortSpots(spots, 'near', one).filter(s => s.lat != null).map(s => distanceKm(one, s)); ok(near.every((d, i) => !i || d >= near[i - 1]), '近い順が不正');
+ok(filterSpots(spots, { walk: '10' }, none).every(s => s.station.minutes <= 10), '徒歩時間の絞り込みが不正');
+ok(filterSpots(spots, { fee: 'free' }, none).every(s => s.visit.feeType === 'free'), '料金の絞り込みが不正');
 ok(periodOf(1603) === '江戸時代' && periodOf(null) === '年代不詳', '時代区分が不正');
 ok(mergeRows([{ id: 'a', updatedAt: '2' }], [{ id: 'a', updatedAt: '1' }, { id: 'b', updatedAt: '1' }], 'id').map(r => r.id).join() === 'b', '併合で手元の新しい記録が上書きされる');
 

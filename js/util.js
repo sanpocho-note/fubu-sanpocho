@@ -30,12 +30,14 @@ export function filterSpots(spots, f, recordOf) {
     if (f.pref && (s.country === 'JP' ? s.pref : s.country) !== f.pref) return false;
     if (f.city && s.city !== f.city) return false;
     if (f.cats?.length && !f.cats.includes(s.category)) return false;
+    if (f.fee && (s.visit?.feeType || 'unknown') !== f.fee) return false;
+    if (f.walk && !(s.station?.minutes <= +f.walk)) return false;
     if (f.status) {
       const st = recordOf(s.id)?.status || 'none';
       if (f.status === 'visited' ? st !== 'visited' : f.status === 'unvisited' ? st === 'visited' : !['wish', 'planned', 'booked'].includes(st)) return false;
     }
     if (!words.length) return true;
-    s._hay ??= norm([s.name, s.kana, s.pref, s.city, s.address, s.access, s.catName, s.era?.label, ...(s.people || []), ...(s.highlights || []), ...(s.history || []).map(h => h.text)].join(' '));
+    s._hay ??= norm([s.name, s.kana, s.pref, s.city, s.address, s.access, s.station?.name, s.summary, s.catName, s.era?.label, ...(s.people || []), ...(s.highlights || []), ...(s.history || []).map(h => h.text)].join(' '));
     const r = recordOf(s.id), hay = s._hay + ' ' + norm([r?.note, r?.learned].join(' '));
     return words.every(w => hay.includes(w));
   });
@@ -47,12 +49,14 @@ export function sortSpots(list, sort, origin, cityOrder = []) {
     const d = sort === 'old' ? 1 : -1;
     return a.sort((x, y) => { const p = x.era?.year, q = y.era?.year; return p == null ? (q == null ? 0 : 1) : q == null ? -1 : (p - q) * d; });
   }
+  if (sort === 'walk') return a.sort((x, y) => (x.station?.minutes ?? 1e9) - (y.station?.minutes ?? 1e9));
   if (sort === 'name') return a.sort((x, y) => (x.kana || x.name).localeCompare(y.kana || y.name, 'ja'));
   return a.sort((x, y) => ci(x.city) - ci(y.city) || x.city.localeCompare(y.city, 'ja'));
 }
 export const mapLinks = s => {
   const ll = `${s.lat},${s.lng}`, has = s.lat != null, text = encodeURIComponent(`${s.name} ${s.address || s.city || ''}`), precise = has && !s.locationApprox, dest = precise ? ll : text;
   return {
+    walk: s.station?.lat != null ? `https://www.google.com/maps/dir/?api=1&origin=${s.station.lat},${s.station.lng}&destination=${dest}&travelmode=walking` : '',
     apple: `https://maps.apple.com/?q=${encodeURIComponent(s.name)}${has ? `&ll=${ll}` : ''}`, appleDir: `https://maps.apple.com/?daddr=${dest}`,
     google: `https://www.google.com/maps/search/?api=1&query=${text}`, googleDir: `https://www.google.com/maps/dir/?api=1&destination=${dest}`
   };
