@@ -1,0 +1,1 @@
+{"name":"FUBU散歩帖","short_name":"散歩帖","description":"歩いて、学んで、綴じる。自分だけのデジタル散歩図鑑","lang":"ja","start_url":"./","scope":"./","display":"standalone","background_color":"#f4efe4","theme_color":"#f4efe4","icons":[{"src":"icons/icon-192.png","sizes":"192x192","type":"image/png"},{"src":"icons/icon-512.png","sizes":"512x512","type":"image/png","purpose":"any maskable"}]}
