@@ -54,7 +54,8 @@
     "author": "Asturio Cantabrio",
     "license": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
-   }
+   },
+   "access": "名鉄三河線 碧南駅から徒歩約6分(直線距離からの目安)"
   },
   {
    "id": "hekinan-aquarium",
@@ -107,7 +108,8 @@
     "author": "Bariston",
     "license": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
-   }
+   },
+   "access": "名鉄三河線 碧南駅から徒歩約13分(直線距離からの目安)"
   },
   {
    "id": "hekinan-saihoji",
@@ -166,7 +168,8 @@
     "author": "Suikotei",
     "license": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
-   }
+   },
+   "access": "名鉄三河線 碧南駅から徒歩約8分(直線距離からの目安)"
   },
   {
    "id": "hekinan-shomyoji",
@@ -227,7 +230,8 @@
     "author": "Bariston",
     "license": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
-   }
+   },
+   "access": "名鉄三河線 碧南駅から徒歩約11分(直線距離からの目安)"
   },
   {
    "id": "hekinan-myofukuji",
@@ -287,7 +291,8 @@
     "author": "Asturio Cantabrio",
     "license": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
-   }
+   },
+   "access": "名鉄三河線 碧南駅から徒歩約10分(直線距離からの目安)"
   },
   {
    "id": "hekinan-kokonoe",
@@ -346,7 +351,8 @@
     "author": "Bariston",
     "license": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
-   }
+   },
+   "access": "名鉄三河線 碧南駅から徒歩約8分(直線距離からの目安)"
   },
   {
    "id": "hekinan-oisoya",
@@ -388,7 +394,8 @@
      "url": "https://www.oisoya.jp/company/"
     }
    ],
-   "photo": null
+   "photo": null,
+   "access": "名鉄三河線 碧南駅から徒歩約11分(直線距離からの目安)"
   },
   {
    "id": "hekinan-sakurato",
@@ -434,7 +441,1152 @@
      "url": "https://anjo-takahama-hekinan.goguynet.jp/2025/04/14/sakurato-cafe/"
     }
    ],
-   "photo": null
+   "photo": null,
+   "access": "名鉄三河線 碧南駅から徒歩約11分(直線距離からの目安)"
+  },
+  {
+   "id": "hekinan-kaitokuji",
+   "name": "海徳寺",
+   "kana": "かいとくじ",
+   "category": "temple",
+   "country": "JP",
+   "pref": "愛知県",
+   "city": "碧南市",
+   "address": "愛知県碧南市音羽町1-30",
+   "access": "名鉄三河線 碧南駅から徒歩約7分(直線距離からの目安)",
+   "lat": 34.8725,
+   "lng": 136.981361,
+   "locationApprox": false,
+   "era": {
+    "year": 1462,
+    "label": "寛正3年(1462)創建とされる",
+    "certainty": "legend"
+   },
+   "history": [
+    {
+     "type": "legend",
+     "text": "寛正3年(1462)、守翁西演がこの地に結んだ草庵が始まりとされる。"
+    },
+    {
+     "type": "fact",
+     "text": "明治2年(1869)、神仏分離で廃寺となった伊勢の菩提山神宮寺から六十余体の仏像を譲り受け、阿弥陀如来坐像を本尊とした。"
+    },
+    {
+     "type": "fact",
+     "text": "2002年の調査で本尊が平安時代後期の作と分かり、翌2003年に国の重要文化財に指定された。"
+    }
+   ],
+   "highlights": [
+    "平安時代後期の本尊・阿弥陀如来坐像(国重要文化財)",
+    "楼門に立つ一対の金剛力士像(県指定文化財)"
+   ],
+   "people": [],
+   "visit": {
+    "hours": null,
+    "fee": null,
+    "checkedAt": null,
+    "source": null
+   },
+   "official": null,
+   "sources": [
+    {
+     "title": "Wikipedia「海徳寺 (碧南市)」",
+     "url": "https://ja.wikipedia.org/wiki/%E6%B5%B7%E5%BE%B3%E5%AF%BA_%28%E7%A2%A7%E5%8D%97%E5%B8%82%29"
+    }
+   ],
+   "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Kaitoku-ji-Hekinan-001.jpg/960px-Kaitoku-ji-Hekinan-001.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Kaitoku-ji-Hekinan-001.jpg",
+    "author": "HQA02330",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+   }
+  },
+  {
+   "id": "hekinan-rinsenji",
+   "name": "林泉寺",
+   "kana": "りんせんじ",
+   "category": "temple",
+   "country": "JP",
+   "pref": "愛知県",
+   "city": "碧南市",
+   "address": "愛知県碧南市本郷町3-8",
+   "access": "名鉄三河線 碧南駅から徒歩約7分(直線距離からの目安)",
+   "lat": 34.875111,
+   "lng": 136.981278,
+   "locationApprox": false,
+   "era": {
+    "year": 1300,
+    "label": "14世紀の草創とされる",
+    "certainty": "legend"
+   },
+   "history": [
+    {
+     "type": "legend",
+     "text": "1300年代の草創とされ、はじめは天台宗の寺だったという。"
+    },
+    {
+     "type": "fact",
+     "text": "長禄元年(1457)に傳海良亨が住職となり、曹洞宗に改まった。"
+    },
+    {
+     "type": "fact",
+     "text": "現在の本堂は慶安3年(1650)の建立。明治期には画家の富岡鉄斎が大浜を二度訪れ、この寺で筆を執った。"
+    }
+   ],
+   "highlights": [
+    "1650年建立の本堂",
+    "かつては書院から衣浦湾を望めた、大浜の海辺の記憶"
+   ],
+   "people": [
+    "富岡鉄斎"
+   ],
+   "visit": {
+    "hours": null,
+    "fee": null,
+    "checkedAt": null,
+    "source": null
+   },
+   "official": null,
+   "sources": [
+    {
+     "title": "Wikipedia「林泉寺 (碧南市)」",
+     "url": "https://ja.wikipedia.org/wiki/%E6%9E%97%E6%B3%89%E5%AF%BA_%28%E7%A2%A7%E5%8D%97%E5%B8%82%29"
+    }
+   ],
+   "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Rinsen-ji-Hekinan-008.jpg/960px-Rinsen-ji-Hekinan-008.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Rinsen-ji-Hekinan-008.jpg",
+    "author": "HQA02330",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+   }
+  },
+  {
+   "id": "hekinan-inari",
+   "name": "大浜稲荷社",
+   "kana": "おおはまいなりしゃ",
+   "category": "shrine",
+   "country": "JP",
+   "pref": "愛知県",
+   "city": "碧南市",
+   "address": "愛知県碧南市浜寺町2-67",
+   "access": "名鉄三河線 碧南駅から徒歩約10分",
+   "lat": 34.8725,
+   "lng": 136.980444,
+   "locationApprox": false,
+   "era": {
+    "year": 1509,
+    "label": "永正6年(1509)創建とされる",
+    "certainty": "legend"
+   },
+   "history": [
+    {
+     "type": "legend",
+     "text": "徳川家康の曽祖父・松平信忠が大浜に隠居し、永正6年(1509)に創建したとされる。"
+    },
+    {
+     "type": "fact",
+     "text": "寛永9年(1632)に本殿が造営された。"
+    },
+    {
+     "type": "fact",
+     "text": "10月の大浜中区祭礼では、中之切車と浦島車の2台の山車が出る。"
+    }
+   ],
+   "highlights": [
+    "からくり人形が杭の上を渡る「乱杭渡り」",
+    "浦島太郎を題材にした浦島車のからくり"
+   ],
+   "people": [
+    "松平信忠"
+   ],
+   "visit": {
+    "hours": null,
+    "fee": null,
+    "checkedAt": null,
+    "source": null
+   },
+   "official": null,
+   "sources": [
+    {
+     "title": "Wikipedia「稲荷社 (碧南市)」",
+     "url": "https://ja.wikipedia.org/wiki/%E7%A8%B2%E8%8D%B7%E7%A4%BE_%28%E7%A2%A7%E5%8D%97%E5%B8%82%29"
+    }
+   ],
+   "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Oohama_Inari-sha_01.jpg/960px-Oohama_Inari-sha_01.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Oohama_Inari-sha_01.jpg",
+    "author": "Suikotei",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+   }
+  },
+  {
+   "id": "hekinan-police",
+   "name": "旧大浜警察署",
+   "kana": "きゅうおおはまけいさつしょ",
+   "category": "building",
+   "country": "JP",
+   "pref": "愛知県",
+   "city": "碧南市",
+   "address": "愛知県碧南市錦町1-7",
+   "access": "名鉄三河線 碧南駅から徒歩約9分(直線距離からの目安)",
+   "lat": 34.871583,
+   "lng": 136.980611,
+   "locationApprox": false,
+   "era": {
+    "year": 1924,
+    "label": "大正13年(1924)竣工",
+    "certainty": "fact"
+   },
+   "history": [
+    {
+     "type": "fact",
+     "text": "大正13年(1924)に竣工した鉄筋コンクリート造の警察署。1961年まで使われ、その後は公民館などになった。"
+    },
+    {
+     "type": "fact",
+     "text": "米騒動や関東大震災を経て、警察署に安全性が求められた時代の建物。"
+    },
+    {
+     "type": "inference",
+     "text": "設計者は大中肇の可能性が指摘されているが、確定していない。"
+    }
+   ],
+   "highlights": [
+    "玄関脇にそびえる八角形の塔屋",
+    "気圧計を埋め込んだ石柱「バロメートル」",
+    "内部は原則非公開。外観を楽しむ場所"
+   ],
+   "people": [],
+   "visit": {
+    "hours": null,
+    "fee": null,
+    "checkedAt": null,
+    "source": null
+   },
+   "official": null,
+   "sources": [
+    {
+     "title": "Wikipedia「旧大浜警察署」",
+     "url": "https://ja.wikipedia.org/wiki/%E6%97%A7%E5%A4%A7%E6%B5%9C%E8%AD%A6%E5%AF%9F%E7%BD%B2"
+    }
+   ],
+   "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Old_Ohama_Police_Station_ac.jpg/960px-Old_Ohama_Police_Station_ac.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Old_Ohama_Police_Station_ac.jpg",
+    "author": "Asturio Cantabrio",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+   }
+  },
+  {
+   "id": "hekinan-hojuji",
+   "name": "宝珠寺",
+   "kana": "ほうしゅうじ",
+   "category": "temple",
+   "country": "JP",
+   "pref": "愛知県",
+   "city": "碧南市",
+   "address": "愛知県碧南市音羽町1-48",
+   "access": "名鉄三河線 碧南駅から徒歩約7分(直線距離からの目安)",
+   "lat": 34.87228,
+   "lng": 136.981659,
+   "locationApprox": true,
+   "era": {
+    "year": 1543,
+    "label": "天文12年(1543)創建とされる",
+    "certainty": "legend"
+   },
+   "history": [
+    {
+     "type": "legend",
+     "text": "天文12年(1543)、羽城の主だった長田重元が、城の東南の角に建立したとされる。"
+    },
+    {
+     "type": "legend",
+     "text": "重元の子で、のちに徳川家康に仕えた武将・永井直勝の生誕地と伝わる。"
+    },
+    {
+     "type": "legend",
+     "text": "境内の徳本稲荷は、医師の永田徳本をしのんで名付けられたとされ、「トクホンサン」と親しまれる。"
+    }
+   ],
+   "highlights": [
+    "永井直勝ゆかりを示す石碑",
+    "赤い鳥居の徳本稲荷"
+   ],
+   "people": [
+    "永井直勝",
+    "長田重元",
+    "永田徳本"
+   ],
+   "visit": {
+    "hours": null,
+    "fee": null,
+    "checkedAt": null,
+    "source": null
+   },
+   "official": null,
+   "sources": [
+    {
+     "title": "大浜てらまち(実行委員による非公認サイト)「宝珠寺」",
+     "url": "http://www.katch.ne.jp/~nigiwai/10kaji_housyuji.html"
+    }
+   ],
+   "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Houshu-ji-Hekinan-001.jpg/960px-Houshu-ji-Hekinan-001.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Houshu-ji-Hekinan-001.jpg",
+    "author": "HQA02330",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+   }
+  },
+  {
+   "id": "hekinan-jogyoin",
+   "name": "常行院",
+   "kana": "じょうぎょういん",
+   "category": "temple",
+   "country": "JP",
+   "pref": "愛知県",
+   "city": "碧南市",
+   "address": "愛知県碧南市本郷町3-38",
+   "access": "名鉄三河線 碧南駅から徒歩約7分(直線距離からの目安)",
+   "lat": 34.874107,
+   "lng": 136.981537,
+   "locationApprox": true,
+   "era": {
+    "year": 1526,
+    "label": "大永6年(1526)創建とされる",
+    "certainty": "legend"
+   },
+   "history": [
+    {
+     "type": "legend",
+     "text": "大永6年(1526)、岡崎の大樹寺の八代住職が隠居寺として創建したとされる。"
+    },
+    {
+     "type": "legend",
+     "text": "寺宝の日限地蔵は、武田信玄が陣中の守り本尊にしたと伝わる。"
+    },
+    {
+     "type": "fact",
+     "text": "三河新四国霊場の第83番・第84番札所。"
+    }
+   ],
+   "highlights": [
+    "岡崎の大樹寺とつながる隠居寺",
+    "日限地蔵は秘仏のため一般公開されていない"
+   ],
+   "people": [
+    "武田信玄"
+   ],
+   "visit": {
+    "hours": null,
+    "fee": null,
+    "checkedAt": null,
+    "source": null
+   },
+   "official": null,
+   "sources": [
+    {
+     "title": "大浜てらまち(実行委員による非公認サイト)「常行院」",
+     "url": "http://www.katch.ne.jp/~nigiwai/10kaji_jyougyoin.html"
+    }
+   ],
+   "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Jogyo-in-Hekinan-003.jpg/960px-Jogyo-in-Hekinan-003.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Jogyo-in-Hekinan-003.jpg",
+    "author": "HQA02330",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+   }
+  },
+  {
+   "id": "hekinan-shojoin",
+   "name": "清浄院",
+   "kana": "しょうじょういん",
+   "category": "temple",
+   "country": "JP",
+   "pref": "愛知県",
+   "city": "碧南市",
+   "address": "愛知県碧南市築山町1-21",
+   "access": "名鉄三河線 碧南駅から徒歩約9分(直線距離からの目安)",
+   "lat": 34.871468,
+   "lng": 136.980331,
+   "locationApprox": true,
+   "era": {
+    "year": 1334,
+    "label": "建武元年(1334)創建とされる",
+    "certainty": "legend"
+   },
+   "history": [
+    {
+     "type": "legend",
+     "text": "建武元年(1334)の創建とされる浄土宗の寺。"
+    },
+    {
+     "type": "legend",
+     "text": "前田利家の先祖のものと伝えられる墓がある。"
+    },
+    {
+     "type": "fact",
+     "text": "三河新四国霊場の第79番・第80番札所。"
+    }
+   ],
+   "highlights": [
+    "港町の航海安全と豊漁を見守る金毘羅さん",
+    "白壁に囲まれた山門"
+   ],
+   "people": [
+    "前田利家"
+   ],
+   "visit": {
+    "hours": null,
+    "fee": null,
+    "checkedAt": null,
+    "source": null
+   },
+   "official": null,
+   "sources": [
+    {
+     "title": "西三河ぐるっとナビ「清浄院」",
+     "url": "https://nishimikawanavi.jp/spots/detail/617/"
+    },
+    {
+     "title": "大浜てらまち(実行委員による非公認サイト)「清浄院」",
+     "url": "http://www.katch.ne.jp/~nigiwai/10kaji_syojyoin.html"
+    }
+   ],
+   "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Shojoin-Hekinan-002.jpg/960px-Shojoin-Hekinan-002.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Shojoin-Hekinan-002.jpg",
+    "author": "HQA02330",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+   }
+  },
+  {
+   "id": "hekinan-kannonji",
+   "name": "観音寺(大竹観音)",
+   "kana": "かんのんじ おおたけかんのん",
+   "category": "temple",
+   "country": "JP",
+   "pref": "愛知県",
+   "city": "碧南市",
+   "address": "愛知県碧南市築山町3-58",
+   "access": "名鉄三河線 碧南駅から徒歩約14分(直線距離からの目安)",
+   "lat": 34.869793,
+   "lng": 136.977859,
+   "locationApprox": true,
+   "era": {
+    "year": 1955,
+    "label": "昭和30年(1955)創建",
+    "certainty": "fact"
+   },
+   "history": [
+    {
+     "type": "fact",
+     "text": "昭和30年(1955)に大竹きよ尼が開いた、大浜の十ヶ寺で最も新しい寺。"
+    },
+    {
+     "type": "legend",
+     "text": "初代の大竹常三郎が、代々伝わる小豆観音を身に付けて日露戦争から生還したことが、寺の始まりにつながったという。"
+    },
+    {
+     "type": "fact",
+     "text": "三河新四国霊場の第75番・第76番札所。"
+    }
+   ],
+   "highlights": [
+    "大浜てらまちで最も新しい寺",
+    "堀川に近い築山町の町並み"
+   ],
+   "people": [],
+   "visit": {
+    "hours": null,
+    "fee": null,
+    "checkedAt": null,
+    "source": null
+   },
+   "official": null,
+   "sources": [
+    {
+     "title": "大浜てらまち(実行委員による非公認サイト)「観音寺」",
+     "url": "http://www.katch.ne.jp/~nigiwai/10kaji_kannonji.html"
+    }
+   ],
+   "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Kannon-ji-Tsukiyama-Hekinan-001.jpg/960px-Kannon-ji-Tsukiyama-Hekinan-001.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Kannon-ji-Tsukiyama-Hekinan-001.jpg",
+    "author": "HQA02330",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+   }
+  },
+  {
+   "id": "hekinan-korinji",
+   "name": "光輪寺",
+   "kana": "こうりんじ",
+   "category": "temple",
+   "country": "JP",
+   "pref": "愛知県",
+   "city": "碧南市",
+   "address": "愛知県碧南市棚尾本町1-48",
+   "access": "名鉄三河線 碧南駅から徒歩約9分(直線距離からの目安)",
+   "lat": 34.871,
+   "lng": 136.990139,
+   "locationApprox": false,
+   "era": {
+    "year": 1468,
+    "label": "応仁2年(1468)に浄土真宗へ帰依したとされる",
+    "certainty": "legend"
+   },
+   "history": [
+    {
+     "type": "legend",
+     "text": "もとは天台宗の霊場で、応仁2年(1468)に蓮如が三河を巡った際、浄土真宗に帰依したとされる。"
+    },
+    {
+     "type": "fact",
+     "text": "現在の本堂は文政9年(1826)の再建。"
+    },
+    {
+     "type": "fact",
+     "text": "大正11年(1922)、高浜虚子が棚尾を訪れ、この寺の句会に参加した。"
+    }
+   ],
+   "highlights": [
+    "1826年再建の本堂",
+    "妙福寺・安専寺とともに「棚尾の三寺」と呼ばれる"
+   ],
+   "people": [
+    "蓮如",
+    "高浜虚子"
+   ],
+   "visit": {
+    "hours": null,
+    "fee": null,
+    "checkedAt": null,
+    "source": null
+   },
+   "official": null,
+   "sources": [
+    {
+     "title": "Wikipedia「光輪寺 (碧南市)」",
+     "url": "https://ja.wikipedia.org/wiki/%E5%85%89%E8%BC%AA%E5%AF%BA_%28%E7%A2%A7%E5%8D%97%E5%B8%82%29"
+    }
+   ],
+   "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Tanao_Korin-ji_ac_%281%29.jpg/960px-Tanao_Korin-ji_ac_%281%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Tanao_Korin-ji_ac_%281%29.jpg",
+    "author": "Asturio Cantabrio",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+   }
+  },
+  {
+   "id": "hekinan-ansenji",
+   "name": "安専寺",
+   "kana": "あんせんじ",
+   "category": "temple",
+   "country": "JP",
+   "pref": "愛知県",
+   "city": "碧南市",
+   "address": "愛知県碧南市棚尾本町3-17",
+   "access": "名鉄三河線 碧南駅から徒歩約12分(直線距離からの目安)",
+   "lat": 34.870222,
+   "lng": 136.99175,
+   "locationApprox": false,
+   "era": {
+    "year": 1016,
+    "label": "長和5年(1016)創建とされる",
+    "certainty": "legend"
+   },
+   "history": [
+    {
+     "type": "legend",
+     "text": "長和5年(1016)、源徴法師が開いた天台宗の止観寺が始まりとされる。"
+    },
+    {
+     "type": "fact",
+     "text": "天和2年(1682)に安専寺へ改称した。"
+    },
+    {
+     "type": "fact",
+     "text": "戦時中に供出された江戸時代の梵鐘が、埼玉県の寺を経て2011年に戻った。2014年に市の文化財となった。"
+    }
+   ],
+   "highlights": [
+    "約70年ぶりに里帰りした初代の梵鐘",
+    "1963年建立の鉄筋コンクリート造の本堂"
+   ],
+   "people": [
+    "蓮如",
+    "安藤円秀"
+   ],
+   "visit": {
+    "hours": null,
+    "fee": null,
+    "checkedAt": null,
+    "source": null
+   },
+   "official": null,
+   "sources": [
+    {
+     "title": "Wikipedia「安専寺 (碧南市)」",
+     "url": "https://ja.wikipedia.org/wiki/%E5%AE%89%E5%B0%82%E5%AF%BA_%28%E7%A2%A7%E5%8D%97%E5%B8%82%29"
+    }
+   ],
+   "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Ansen-ji_hondo_ac_%281%29.jpg/960px-Ansen-ji_hondo_ac_%281%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Ansen-ji_hondo_ac_%281%29.jpg",
+    "author": "Asturio Cantabrio",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+   }
+  },
+  {
+   "id": "hekinan-yahashira",
+   "name": "八柱神社",
+   "kana": "やはしらじんじゃ",
+   "category": "shrine",
+   "country": "JP",
+   "pref": "愛知県",
+   "city": "碧南市",
+   "address": "愛知県碧南市弥生町3-140",
+   "access": "名鉄三河線 碧南駅から徒歩約15分",
+   "lat": 34.868861,
+   "lng": 136.988889,
+   "locationApprox": false,
+   "era": {
+    "year": 853,
+    "label": "仁寿3年(853)創建とされる",
+    "certainty": "legend"
+   },
+   "history": [
+    {
+     "type": "legend",
+     "text": "仁寿3年(853)、志貴荘の荘司・志貴周亮が八王子宮として創建したとされる。"
+    },
+    {
+     "type": "fact",
+     "text": "明治5年(1872)に八柱神社へ改称し、のちに郷社となった。"
+    },
+    {
+     "type": "fact",
+     "text": "かつては台地の先端にあり、南と西には海が広がっていた。海辺の塩田で作られた塩は、大浜塩として信濃へ運ばれた。"
+    }
+   ],
+   "highlights": [
+    "1919年に造られた境内の太鼓橋",
+    "醸造に向く水とされた井戸「弥生の井」"
+   ],
+   "people": [],
+   "visit": {
+    "hours": null,
+    "fee": null,
+    "checkedAt": null,
+    "source": null
+   },
+   "official": null,
+   "sources": [
+    {
+     "title": "Wikipedia「八柱神社 (碧南市)」",
+     "url": "https://ja.wikipedia.org/wiki/%E5%85%AB%E6%9F%B1%E7%A5%9E%E7%A4%BE_%28%E7%A2%A7%E5%8D%97%E5%B8%82%29"
+    }
+   ],
+   "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Tanao_Yahashira-jinja_ac_%281%29.jpg/960px-Tanao_Yahashira-jinja_ac_%281%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Tanao_Yahashira-jinja_ac_%281%29.jpg",
+    "author": "Asturio Cantabrio",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+   }
+  },
+  {
+   "id": "hekinan-rinkai",
+   "name": "碧南市臨海公園",
+   "kana": "へきなんしりんかいこうえん",
+   "category": "nature",
+   "country": "JP",
+   "pref": "愛知県",
+   "city": "碧南市",
+   "address": "愛知県碧南市浜町",
+   "access": "名鉄三河線 碧南駅から徒歩約11分(直線距離からの目安)",
+   "lat": 34.878441,
+   "lng": 136.981262,
+   "locationApprox": true,
+   "era": {
+    "year": 1974,
+    "label": "昭和49年(1974)開園",
+    "certainty": "fact"
+   },
+   "history": [
+    {
+     "type": "fact",
+     "text": "臨海工業地帯の造成で消えた4つの海水浴場に代わる憩いの場として、昭和49年(1974)に開園した。"
+    },
+    {
+     "type": "fact",
+     "text": "名物だった衣浦マンモスプールは2003年に廃止され、再整備を経て2009年に新装開園した。"
+    }
+   ],
+   "highlights": [
+    "芝生の丘「碧の山」",
+    "碧南海浜水族館とあわせて回れる"
+   ],
+   "people": [],
+   "visit": {
+    "hours": null,
+    "fee": null,
+    "checkedAt": null,
+    "source": null
+   },
+   "official": null,
+   "sources": [
+    {
+     "title": "Wikipedia「碧南市臨海公園」",
+     "url": "https://ja.wikipedia.org/wiki/%E7%A2%A7%E5%8D%97%E5%B8%82%E8%87%A8%E6%B5%B7%E5%85%AC%E5%9C%92"
+    }
+   ],
+   "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Hekinan-Rinkai-park-001.jpg/960px-Hekinan-Rinkai-park-001.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Hekinan-Rinkai-park-001.jpg",
+    "author": "HQA02330",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+   }
+  },
+  {
+   "id": "hekinan-railpark",
+   "name": "碧南レールパーク(玉津浦駅跡)",
+   "kana": "へきなんれーるぱーく たまつうらえきあと",
+   "category": "historic",
+   "country": "JP",
+   "pref": "愛知県",
+   "city": "碧南市",
+   "address": "愛知県碧南市塩浜町3",
+   "access": "名鉄三河線 碧南駅から徒歩約12分(直線距離からの目安)",
+   "lat": 34.867326,
+   "lng": 136.985655,
+   "locationApprox": false,
+   "era": {
+    "year": 1926,
+    "label": "大正15年(1926)玉津浦駅開業",
+    "certainty": "fact"
+   },
+   "history": [
+    {
+     "type": "fact",
+     "text": "大正15年(1926)に開業した玉津浦駅の跡。海水浴場への臨時電車も走った。"
+    },
+    {
+     "type": "fact",
+     "text": "三河線の碧南から先は2004年に廃止され、線路跡が2018年までに細長い公園として整備された。"
+    },
+    {
+     "type": "fact",
+     "text": "2020年度のグッドデザイン賞を受賞。2021年に碧南駅までつながった。"
+    }
+   ],
+   "highlights": [
+    "線路を描いた遊歩道",
+    "駅のホームを生かした広場",
+    "碧南駅から廃線跡をたどって歩ける"
+   ],
+   "people": [],
+   "visit": {
+    "hours": null,
+    "fee": null,
+    "checkedAt": null,
+    "source": null
+   },
+   "official": null,
+   "sources": [
+    {
+     "title": "Wikipedia「玉津浦駅」",
+     "url": "https://ja.wikipedia.org/wiki/%E7%8E%89%E6%B4%A5%E6%B5%A6%E9%A7%85"
+    },
+    {
+     "title": "Wikipedia「碧南駅」",
+     "url": "https://ja.wikipedia.org/wiki/%E7%A2%A7%E5%8D%97%E9%A7%85"
+    },
+    {
+     "title": "Wikipedia「名鉄三河線」",
+     "url": "https://ja.wikipedia.org/wiki/%E5%90%8D%E9%89%84%E4%B8%89%E6%B2%B3%E7%B7%9A"
+    }
+   ],
+   "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/MT-Tamatsuura-station-rail-park-two-lines.jpg/960px-MT-Tamatsuura-station-rail-park-two-lines.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:MT-Tamatsuura-station-rail-park-two-lines.jpg",
+    "author": "HQA02330",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+   }
+  },
+  {
+   "id": "hekinan-ogasawara",
+   "name": "小笠原製粉(キリマルラーメン)",
+   "kana": "おがさわらせいふん きりまるらーめん",
+   "category": "industry",
+   "country": "JP",
+   "pref": "愛知県",
+   "city": "碧南市",
+   "address": "愛知県碧南市汐田町3-33",
+   "access": "名鉄三河線 碧南駅から徒歩約8分(直線距離からの目安)",
+   "lat": 34.873667,
+   "lng": 136.990556,
+   "locationApprox": false,
+   "era": {
+    "year": 1907,
+    "label": "明治40年(1907)創業",
+    "certainty": "fact"
+   },
+   "history": [
+    {
+     "type": "fact",
+     "text": "明治40年(1907)創業の製粉会社。昭和40年(1965)に即席麺「キリンラーメン」を愛知県内で発売した。"
+    },
+    {
+     "type": "fact",
+     "text": "1995年に生産を終えたが、復活を望む声を受けて2002年に限定販売、2010年に完全復活した。"
+    },
+    {
+     "type": "fact",
+     "text": "2018年に「キリマルラーメン」へ改称した。"
+    }
+   ],
+   "highlights": [
+    "碧南生まれのご当地ラーメンの会社",
+    "営業中の会社のため、工場見学や直売の有無は未確認"
+   ],
+   "people": [],
+   "visit": {
+    "hours": null,
+    "fee": null,
+    "checkedAt": null,
+    "source": null
+   },
+   "official": null,
+   "sources": [
+    {
+     "title": "Wikipedia「小笠原製粉」",
+     "url": "https://ja.wikipedia.org/wiki/%E5%B0%8F%E7%AC%A0%E5%8E%9F%E8%A3%BD%E7%B2%89"
+    },
+    {
+     "title": "農林水産省 東海農政局(所在地)",
+     "url": "https://www.maff.go.jp/tokai/seisan/shinko/mugi/wheat/flour.html"
+    }
+   ],
+   "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Vending-machine-Ogasawara-Seifun.jpg/960px-Vending-machine-Ogasawara-Seifun.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Vending-machine-Ogasawara-Seifun.jpg",
+    "author": "HQA02330",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+   }
+  },
+  {
+   "id": "hekinan-teishoin",
+   "name": "貞照院",
+   "kana": "ていしょういん",
+   "category": "temple",
+   "country": "JP",
+   "pref": "愛知県",
+   "city": "碧南市",
+   "address": "愛知県碧南市霞浦町2-73",
+   "access": "名鉄三河線 碧南中央駅から徒歩約21分(直線距離からの目安)",
+   "lat": 34.882806,
+   "lng": 137.001889,
+   "locationApprox": false,
+   "era": {
+    "year": 1691,
+    "label": "元禄4年(1691)創建",
+    "certainty": "fact"
+   },
+   "history": [
+    {
+     "type": "fact",
+     "text": "元禄4年(1691)、伏見屋新田を開いた2代目三宅又兵衛が創建した。"
+    },
+    {
+     "type": "fact",
+     "text": "享保3年(1718)の貞照院事件で、住職と代官の子が伊豆大島へ流された。"
+    },
+    {
+     "type": "legend",
+     "text": "夫の赦免を願い、浜から文箱を流し続けた加藤菊女の話が「菊女の手紙」として伝わる。"
+    }
+   ],
+   "highlights": [
+    "経蔵と鉄眼版一切経(市指定文化財)",
+    "吉良氏の代官所から移したとされる山門"
+   ],
+   "people": [
+    "加藤菊女",
+    "三宅又兵衛"
+   ],
+   "visit": {
+    "hours": null,
+    "fee": null,
+    "checkedAt": null,
+    "source": null
+   },
+   "official": null,
+   "sources": [
+    {
+     "title": "Wikipedia「貞照院」",
+     "url": "https://ja.wikipedia.org/wiki/%E8%B2%9E%E7%85%A7%E9%99%A2"
+    }
+   ],
+   "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Teisho-in_Hekinan_main_hall_2025-11_ac_%281%29.jpg/960px-Teisho-in_Hekinan_main_hall_2025-11_ac_%281%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Teisho-in_Hekinan_main_hall_2025-11_ac_%281%29.jpg",
+    "author": "Asturio Cantabrio",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+   }
+  },
+  {
+   "id": "hekinan-shinkawa",
+   "name": "新川神社",
+   "kana": "しんかわじんじゃ",
+   "category": "shrine",
+   "country": "JP",
+   "pref": "愛知県",
+   "city": "碧南市",
+   "address": "愛知県碧南市千福町1-38",
+   "access": "名鉄三河線 新川町駅から徒歩約8分(直線距離からの目安)",
+   "lat": 34.900047,
+   "lng": 136.992493,
+   "locationApprox": true,
+   "era": {
+    "year": 1927,
+    "label": "昭和2年(1927)創建",
+    "certainty": "fact"
+   },
+   "history": [
+    {
+     "type": "fact",
+     "text": "昭和2年(1927)に忠魂社として創建され、新川地区の戦没者を祀る。"
+    },
+    {
+     "type": "fact",
+     "text": "戦後、人造石を発明した服部長七、明治用水に尽くした岡本兵松、新川の発展に尽くした角谷安兵衛をあわせて祀り、新川神社となった。"
+    }
+   ],
+   "highlights": [
+    "土木の先駆者・服部長七の顕彰碑",
+    "地元の功労者を神として祀る珍しさ"
+   ],
+   "people": [
+    "服部長七",
+    "岡本兵松",
+    "角谷安兵衛"
+   ],
+   "visit": {
+    "hours": null,
+    "fee": null,
+    "checkedAt": null,
+    "source": null
+   },
+   "official": null,
+   "sources": [
+    {
+     "title": "Wikipedia「新川神社 (碧南市)」",
+     "url": "https://ja.wikipedia.org/wiki/%E6%96%B0%E5%B7%9D%E7%A5%9E%E7%A4%BE_%28%E7%A2%A7%E5%8D%97%E5%B8%82%29"
+    },
+    {
+     "title": "Wikipedia「精界寺」",
+     "url": "https://ja.wikipedia.org/wiki/%E7%B2%BE%E7%95%8C%E5%AF%BA"
+    }
+   ],
+   "photo": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/5/58/Shinkawa-jinja_with_torii-2019.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Shinkawa-jinja_with_torii-2019.jpg",
+    "author": "HQA02330",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+   }
+  },
+  {
+   "id": "hekinan-geibun",
+   "name": "へきなん芸術文化村",
+   "kana": "へきなんげいじゅつぶんかむら",
+   "category": "building",
+   "country": "JP",
+   "pref": "愛知県",
+   "city": "碧南市",
+   "address": "愛知県碧南市鶴見町1-70-1",
+   "access": "名鉄三河線 北新川駅から徒歩約6分(直線距離からの目安)",
+   "lat": 34.903444,
+   "lng": 136.993694,
+   "locationApprox": false,
+   "era": {
+    "year": 1993,
+    "label": "平成5年(1993)開館",
+    "certainty": "fact"
+   },
+   "history": [
+    {
+     "type": "fact",
+     "text": "平成5年(1993)、市制45周年を記念して開館した。音楽ホールと図書館が池を挟んで向かい合う。"
+    },
+    {
+     "type": "fact",
+     "text": "設計は久米設計。1994年に愛知まちなみ建築賞で入賞した。"
+    }
+   ],
+   "highlights": [
+    "水辺を囲む円形階段",
+    "彫刻家・向井良吉の作品「碧南」"
+   ],
+   "people": [
+    "向井良吉"
+   ],
+   "visit": {
+    "hours": null,
+    "fee": null,
+    "checkedAt": null,
+    "source": null
+   },
+   "official": null,
+   "sources": [
+    {
+     "title": "Wikipedia「へきなん芸術文化村」",
+     "url": "https://ja.wikipedia.org/wiki/%E3%81%B8%E3%81%8D%E3%81%AA%E3%82%93%E8%8A%B8%E8%A1%93%E6%96%87%E5%8C%96%E6%9D%91"
+    }
+   ],
+   "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Hekinan_City_Arts_and_Culture_Hall_ac_%282%29.jpg/960px-Hekinan_City_Arts_and_Culture_Hall_ac_%282%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Hekinan_City_Arts_and_Culture_Hall_ac_%282%29.jpg",
+    "author": "Asturio Cantabrio",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+   }
+  },
+  {
+   "id": "hekinan-seikaiji",
+   "name": "精界寺",
+   "kana": "せいかいじ",
+   "category": "temple",
+   "country": "JP",
+   "pref": "愛知県",
+   "city": "碧南市",
+   "address": "愛知県碧南市住吉町1-39",
+   "access": "名鉄三河線 北新川駅から徒歩約14分(直線距離からの目安)",
+   "lat": 34.900444,
+   "lng": 136.998333,
+   "locationApprox": false,
+   "era": {
+    "year": 1521,
+    "label": "大永元年(1521)創建とされる",
+    "certainty": "legend"
+   },
+   "history": [
+    {
+     "type": "legend",
+     "text": "大永元年(1521)、海岸に流れ着いた仏像を祀るため、称名寺ゆかりの僧が道場を建てたのが始まりとされる。"
+    },
+    {
+     "type": "fact",
+     "text": "貞享3年(1686)に時宗から浄土真宗へ改めた。"
+    },
+    {
+     "type": "fact",
+     "text": "宝暦年間(1751〜1764)に画家の池大雅が立ち寄り、山号額を書いた。"
+    }
+   ],
+   "highlights": [
+    "1878年再建の本堂",
+    "服部長七の顕彰碑がもとあった場所"
+   ],
+   "people": [
+    "池大雅",
+    "服部長七",
+    "角谷安兵衛"
+   ],
+   "visit": {
+    "hours": null,
+    "fee": null,
+    "checkedAt": null,
+    "source": null
+   },
+   "official": null,
+   "sources": [
+    {
+     "title": "Wikipedia「精界寺」",
+     "url": "https://ja.wikipedia.org/wiki/%E7%B2%BE%E7%95%8C%E5%AF%BA"
+    }
+   ],
+   "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Seikai-ji_2024-05_ac_%281%29.jpg/960px-Seikai-ji_2024-05_ac_%281%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Seikai-ji_2024-05_ac_%281%29.jpg",
+    "author": "Asturio Cantabrio",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+   }
+  },
+  {
+   "id": "hekinan-akashi",
+   "name": "碧南市明石公園",
+   "kana": "へきなんしあかしこうえん",
+   "category": "nature",
+   "country": "JP",
+   "pref": "愛知県",
+   "city": "碧南市",
+   "address": "愛知県碧南市明石町6-11",
+   "access": "名鉄三河線 北新川駅から徒歩約14分(直線距離からの目安)",
+   "lat": 34.905628,
+   "lng": 136.983114,
+   "locationApprox": false,
+   "era": {
+    "year": 1989,
+    "label": "平成元年(1989)開園",
+    "certainty": "fact"
+   },
+   "history": [
+    {
+     "type": "fact",
+     "text": "平成元年(1989)に開園した、小さな遊園地のある公園。"
+    },
+    {
+     "type": "fact",
+     "text": "2016年、全国醤油サミットの碧南開催を記念し、醤油桶をかたどった瓦のモニュメントが置かれた。"
+    }
+   ],
+   "highlights": [
+    "100円で乗れる観覧車やメリーゴーランド",
+    "春は約250本のソメイヨシノ",
+    "醤油桶形の瓦モニュメント"
+   ],
+   "people": [],
+   "visit": {
+    "hours": "3〜10月 9:00〜17:00、11〜2月 9:00〜16:00(夏休み期間は18:00まで)。月曜(祝日の場合は翌日)と12/29〜1/1は休み",
+    "fee": "入園無料、有料遊具は各100円",
+    "checkedAt": "2026-12-24",
+    "source": "https://www.aichinow.pref.aichi.jp/spots/detail/1015/"
+   },
+   "official": null,
+   "sources": [
+    {
+     "title": "愛知県公式観光サイト Aichi Now「碧南市明石公園」",
+     "url": "https://www.aichinow.pref.aichi.jp/spots/detail/1015/"
+    },
+    {
+     "title": "Wikipedia「碧南市明石公園」",
+     "url": "https://ja.wikipedia.org/wiki/%E7%A2%A7%E5%8D%97%E5%B8%82%E6%98%8E%E7%9F%B3%E5%85%AC%E5%9C%92"
+    }
+   ],
+   "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Hekinan_City_Akashi_Park.jpg/960px-Hekinan_City_Akashi_Park.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Hekinan_City_Akashi_Park.jpg",
+    "author": "愛知の暇人",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+   }
   },
   {
    "id": "takahama-kawara",
