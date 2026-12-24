@@ -1,0 +1,4960 @@
+{
+ "schema": 1,
+ "spots": [
+  {
+   "id": "hekinan-tatsukichi",
+   "name": "碧南市藤井達吉現代美術館",
+   "kana": "へきなんしふじいたつきちげんだいびじゅつかん",
+   "category": "museum",
+   "country": "JP",
+   "pref": "愛知県",
+   "city": "碧南市",
+   "address": "愛知県碧南市音羽町1-1",
+   "lat": 34.873372,
+   "lng": 136.981792,
+   "locationApprox": false,
+   "era": {
+    "year": 2008,
+    "label": "平成20年(2008)開館",
+    "certainty": "fact"
+   },
+   "history": [
+    {
+     "type": "fact",
+     "text": "2008年4月5日に開館した市立美術館。旧碧南商工会議所の建物を改修して整備された。"
+    },
+    {
+     "type": "fact",
+     "text": "計画当初は郷土資料を展示する「ふるさと館」の構想で、途中から美術館単独の施設へ方針が変わった。"
+    }
+   ],
+   "highlights": [
+    "商工会議所を転用した建物",
+    "大浜の寺町散策とあわせて歩ける立地"
+   ],
+   "people": [
+    "藤井達吉"
+   ],
+   "visit": {
+    "hours": null,
+    "fee": null,
+    "checkedAt": null,
+    "source": null
+   },
+   "official": "https://www.city.hekinan.lg.jp/museum/",
+   "sources": [
+    {
+     "title": "Wikipedia「碧南市藤井達吉現代美術館」",
+     "url": "https://ja.wikipedia.org/wiki/%E7%A2%A7%E5%8D%97%E5%B8%82%E8%97%A4%E4%BA%95%E9%81%94%E5%90%89%E7%8F%BE%E4%BB%A3%E7%BE%8E%E8%A1%93%E9%A4%A8"
+    }
+   ],
+   "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Hekinan_City_Tatsukichi_Fujii_Museum_of_Contemporary_Art_ac.jpg/960px-Hekinan_City_Tatsukichi_Fujii_Museum_of_Contemporary_Art_ac.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Hekinan_City_Tatsukichi_Fujii_Museum_of_Contemporary_Art_ac.jpg",
+    "author": "Asturio Cantabrio",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+   }
+  },
+  {
+   "id": "hekinan-aquarium",
+   "name": "碧南海浜水族館",
+   "kana": "へきなんかいひんすいぞくかん",
+   "category": "museum",
+   "country": "JP",
+   "pref": "愛知県",
+   "city": "碧南市",
+   "address": "愛知県碧南市浜町2-3",
+   "lat": 34.880161,
+   "lng": 136.981967,
+   "locationApprox": false,
+   "era": {
+    "year": 1982,
+    "label": "昭和57年(1982)開館",
+    "certainty": "fact"
+   },
+   "history": [
+    {
+     "type": "fact",
+     "text": "1982年7月4日開館。1階が水族館、2階が青少年海の科学館で、あわせて「碧南マリンドーム」とも呼ばれる。"
+    },
+    {
+     "type": "fact",
+     "text": "日本沿岸の魚に加え、矢作川・伊勢湾・三河湾など地元の水辺の生きものを展示している。"
+    }
+   ],
+   "highlights": [
+    "矢作川と三河湾の生きもの展示",
+    "2階の海の科学館"
+   ],
+   "people": [],
+   "visit": {
+    "hours": null,
+    "fee": null,
+    "checkedAt": null,
+    "source": null
+   },
+   "official": "https://www.city.hekinan.lg.jp/aquarium/",
+   "sources": [
+    {
+     "title": "Wikipedia「碧南海浜水族館」",
+     "url": "https://ja.wikipedia.org/wiki/%E7%A2%A7%E5%8D%97%E6%B5%B7%E6%B5%9C%E6%B0%B4%E6%97%8F%E9%A4%A8"
+    }
+   ],
+   "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/HEKINAN_SEA_SIDE_AQUARIUM.JPG/960px-HEKINAN_SEA_SIDE_AQUARIUM.JPG",
+    "page": "https://commons.wikimedia.org/wiki/File:HEKINAN_SEA_SIDE_AQUARIUM.JPG",
+    "author": "Bariston",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+   }
+  },
+  {
+   "id": "hekinan-saihoji",
+   "name": "西方寺",
+   "kana": "さいほうじ",
+   "category": "temple",
+   "country": "JP",
+   "pref": "愛知県",
+   "city": "碧南市",
+   "address": "愛知県碧南市浜寺町2丁目19番地2",
+   "lat": 34.873472,
+   "lng": 136.980778,
+   "locationApprox": false,
+   "era": {
+    "year": 1203,
+    "label": "建仁3年(1203)創建とされる",
+    "certainty": "legend"
+   },
+   "history": [
+    {
+     "type": "legend",
+     "text": "建仁3年(1203)、念雅僧都の開基とされる。"
+    },
+    {
+     "type": "fact",
+     "text": "真宗大谷派の寺院。高取の専修坊、高浜の恩任寺とともに「浜の三か寺」と呼ばれた。"
+    },
+    {
+     "type": "fact",
+     "text": "明治期の宗教家・哲学者、清沢満之が1888年から副住職を務めた。2004年には境内に関わる清沢満之記念館が開館した。"
+    }
+   ],
+   "highlights": [
+    "大浜てらまちの町並み",
+    "清沢満之ゆかりの寺"
+   ],
+   "people": [
+    "清沢満之"
+   ],
+   "visit": {
+    "hours": null,
+    "fee": null,
+    "checkedAt": null,
+    "source": null
+   },
+   "official": "https://www.japan-net.ne.jp/~kiyozawa/manshi/",
+   "sources": [
+    {
+     "title": "Wikipedia「西方寺 (碧南市)」",
+     "url": "https://ja.wikipedia.org/wiki/%E8%A5%BF%E6%96%B9%E5%AF%BA_%28%E7%A2%A7%E5%8D%97%E5%B8%82%29"
+    }
+   ],
+   "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Saihoji_%28Hekinan%29_01.jpg/960px-Saihoji_%28Hekinan%29_01.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Saihoji_(Hekinan)_01.jpg",
+    "author": "Suikotei",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+   }
+  },
+  {
+   "id": "hekinan-shomyoji",
+   "name": "称名寺",
+   "kana": "しょうみょうじ",
+   "category": "temple",
+   "country": "JP",
+   "pref": "愛知県",
+   "city": "碧南市",
+   "address": "愛知県碧南市築山町2-66",
+   "lat": 34.869806,
+   "lng": 136.979833,
+   "locationApprox": false,
+   "era": {
+    "year": 1339,
+    "label": "暦応2年(1339)創建",
+    "certainty": "fact"
+   },
+   "history": [
+    {
+     "type": "fact",
+     "text": "暦応2年(1339)創建の時宗寺院。山号は東照山。"
+    },
+    {
+     "type": "legend",
+     "text": "天文12年(1543)の連歌会で松平広忠が詠んだ句にちなみ、当時の住職が家康の幼名を「竹千代」とするよう勧めたという。"
+    },
+    {
+     "type": "legend",
+     "text": "松平氏の祖とされる親氏が、父の有親とともにこの寺へ来たと伝わる。"
+    }
+   ],
+   "highlights": [
+    "「竹千代」命名の伝承",
+    "松平氏とのつながり"
+   ],
+   "people": [
+    "徳川家康",
+    "松平広忠",
+    "松平親氏"
+   ],
+   "visit": {
+    "hours": null,
+    "fee": null,
+    "checkedAt": null,
+    "source": null
+   },
+   "official": null,
+   "sources": [
+    {
+     "title": "Wikipedia「称名寺 (碧南市)」",
+     "url": "https://ja.wikipedia.org/wiki/%E7%A7%B0%E5%90%8D%E5%AF%BA_%28%E7%A2%A7%E5%8D%97%E5%B8%82%29"
+    }
+   ],
+   "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Shomyoji.jpg/960px-Shomyoji.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Shomyoji.jpg",
+    "author": "Bariston",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+   }
+  },
+  {
+   "id": "hekinan-myofukuji",
+   "name": "妙福寺(志貴毘沙門天)",
+   "kana": "みょうふくじ",
+   "category": "temple",
+   "country": "JP",
+   "pref": "愛知県",
+   "city": "碧南市",
+   "address": "愛知県碧南市志貴町2-61",
+   "lat": 34.871567,
+   "lng": 136.991411,
+   "locationApprox": false,
+   "era": {
+    "year": 852,
+    "label": "仁寿2年(852)創建とされる",
+    "certainty": "legend"
+   },
+   "history": [
+    {
+     "type": "legend",
+     "text": "仁寿2年(852)、志貴荘の荘司だった志貴周亮が毘沙門天を祀ったのが始まりとされる。"
+    },
+    {
+     "type": "fact",
+     "text": "天正18年(1590)に月翁清白上人を迎え、天台宗から浄土宗に改めた。"
+    },
+    {
+     "type": "legend",
+     "text": "徳川家康が武運を祈願したとされ、勝運の神として親しまれる。"
+    }
+   ],
+   "highlights": [
+    "「棚尾の毘沙門さん」",
+    "三河七福神の一つ"
+   ],
+   "people": [
+    "徳川家康",
+    "志貴周亮"
+   ],
+   "visit": {
+    "hours": null,
+    "fee": null,
+    "checkedAt": null,
+    "source": null
+   },
+   "official": null,
+   "sources": [
+    {
+     "title": "Wikipedia「妙福寺 (碧南市)」",
+     "url": "https://ja.wikipedia.org/wiki/%E5%A6%99%E7%A6%8F%E5%AF%BA_%28%E7%A2%A7%E5%8D%97%E5%B8%82%29"
+    }
+   ],
+   "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Shiki-Bishamonten_ac_%281%29.jpg/960px-Shiki-Bishamonten_ac_%281%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Shiki-Bishamonten_ac_(1).jpg",
+    "author": "Asturio Cantabrio",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+   }
+  },
+  {
+   "id": "hekinan-kokonoe",
+   "name": "九重味淋 大蔵",
+   "kana": "ここのえみりん おおぐら",
+   "category": "industry",
+   "country": "JP",
+   "pref": "愛知県",
+   "city": "碧南市",
+   "address": "愛知県碧南市浜寺町2-11",
+   "lat": 34.874028,
+   "lng": 136.980694,
+   "locationApprox": false,
+   "era": {
+    "year": 1772,
+    "label": "安永元年(1772)創業",
+    "certainty": "fact"
+   },
+   "history": [
+    {
+     "type": "fact",
+     "text": "安永元年(1772)、石川八郎右衛門信敦がみりん造りを始めた。"
+    },
+    {
+     "type": "fact",
+     "text": "「九重味淋大蔵」は2005年に国の登録有形文化財となった。"
+    },
+    {
+     "type": "fact",
+     "text": "2018年にレストラン&カフェ「K庵」を開業した。"
+    }
+   ],
+   "highlights": [
+    "登録有形文化財の大蔵",
+    "みりん文化に触れる食事処K庵"
+   ],
+   "people": [
+    "石川八郎右衛門信敦"
+   ],
+   "visit": {
+    "hours": null,
+    "fee": null,
+    "checkedAt": null,
+    "source": null
+   },
+   "official": "http://www.kokonoe.co.jp/",
+   "sources": [
+    {
+     "title": "Wikipedia「九重味淋」",
+     "url": "https://ja.wikipedia.org/wiki/%E4%B9%9D%E9%87%8D%E5%91%B3%E6%B7%8B"
+    }
+   ],
+   "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Kokonoe2.jpg/960px-Kokonoe2.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Kokonoe2.jpg",
+    "author": "Bariston",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+   }
+  },
+  {
+   "id": "hekinan-oisoya",
+   "name": "大磯屋製麺所 直売所",
+   "kana": "おおいそやせいめんじょ",
+   "category": "shop",
+   "country": "JP",
+   "pref": "愛知県",
+   "city": "碧南市",
+   "address": "愛知県碧南市築山町1-54",
+   "lat": 34.87112,
+   "lng": 136.979019,
+   "locationApprox": false,
+   "era": {
+    "year": 1926,
+    "label": "大正15年(1926)創業",
+    "certainty": "fact"
+   },
+   "history": [
+    {
+     "type": "fact",
+     "text": "大正15年(1926)8月創業の製麺所。焼そば麺を中心に熟成麺を製造・卸販売している。"
+    }
+   ],
+   "highlights": [
+    "熟成焼そば麺"
+   ],
+   "people": [],
+   "visit": {
+    "hours": "9:00〜15:00/日曜・水曜定休(公式サイト記載の会社の営業時間。直売所も同じかは未確認)",
+    "fee": null,
+    "checkedAt": "2026-12-24",
+    "source": "https://www.oisoya.jp/"
+   },
+   "official": "https://www.oisoya.jp/",
+   "sources": [
+    {
+     "title": "会社概要・沿革(大磯屋製麺所 公式)",
+     "url": "https://www.oisoya.jp/company/"
+    }
+   ],
+   "photo": null
+  },
+  {
+   "id": "hekinan-sakurato",
+   "name": "さくらと。cafe",
+   "kana": "さくらとかふぇ",
+   "category": "cafe",
+   "country": "JP",
+   "pref": "愛知県",
+   "city": "碧南市",
+   "address": "愛知県碧南市築山町",
+   "lat": 34.87112,
+   "lng": 136.979019,
+   "locationApprox": true,
+   "era": {
+    "year": 2025,
+    "label": "令和7年(2025)開店と報道",
+    "certainty": "fact"
+   },
+   "history": [
+    {
+     "type": "fact",
+     "text": "大磯屋製麺所が碧南市築山町で開いたカフェ。2025年4月にプレオープンが報じられた。"
+    },
+    {
+     "type": "fact",
+     "text": "報道では、テイクアウトを中心に焼きそばやスイーツ、コーヒーを扱い、就労支援の場としても運営する予定とされる。"
+    }
+   ],
+   "highlights": [
+    "製麺所がつくる焼きそば"
+   ],
+   "people": [],
+   "visit": {
+    "hours": null,
+    "fee": null,
+    "checkedAt": null,
+    "source": null
+   },
+   "official": null,
+   "sources": [
+    {
+     "title": "さくらと。cafe 開店の記事(号外NET)",
+     "url": "https://anjo-takahama-hekinan.goguynet.jp/2025/04/14/sakurato-cafe/"
+    }
+   ],
+   "photo": null
+  },
+  {
+   "id": "takahama-kawara",
+   "name": "高浜市やきものの里かわら美術館・図書館",
+   "kana": "かわらびじゅつかん・としょかん",
+   "category": "museum",
+   "country": "JP",
+   "pref": "愛知県",
+   "city": "高浜市",
+   "address": "愛知県高浜市青木町9丁目6番地18",
+   "lat": 34.923206,
+   "lng": 136.981714,
+   "locationApprox": false,
+   "era": {
+    "year": 1995,
+    "label": "平成7年(1995)開館",
+    "certainty": "fact"
+   },
+   "history": [
+    {
+     "type": "fact",
+     "text": "三州瓦の主産地である高浜に、1995年10月7日に開館した瓦が主題の美術館。"
+    },
+    {
+     "type": "fact",
+     "text": "2023年に市立図書館の機能が加わり、美術館と図書館の複合施設になった。"
+    }
+   ],
+   "highlights": [
+    "瓦を主題にした珍しい美術館",
+    "三州瓦の歴史"
+   ],
+   "people": [],
+   "visit": {
+    "hours": "展示 10:00〜17:00(観覧券は16:30まで)/図書館 10:00〜18:00/月・火曜休館(祝休日の場合は翌平日)、年末年始ほか",
+    "fee": null,
+    "checkedAt": "2026-12-24",
+    "source": "https://www.takahama-kawara-museum.com/"
+   },
+   "official": "https://www.takahama-kawara-museum.com/",
+   "sources": [
+    {
+     "title": "Wikipedia「高浜市やきものの里かわら美術館・図書館」",
+     "url": "https://ja.wikipedia.org/wiki/%E9%AB%98%E6%B5%9C%E5%B8%82%E3%82%84%E3%81%8D%E3%82%82%E3%81%AE%E3%81%AE%E9%87%8C%E3%81%8B%E3%82%8F%E3%82%89%E7%BE%8E%E8%A1%93%E9%A4%A8%E3%83%BB%E5%9B%B3%E6%9B%B8%E9%A4%A8"
+    }
+   ],
+   "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Kawara_Museum_of_Takahama_city%2C_a_Hometown_Ceramics_exterior_ac.jpg/960px-Kawara_Museum_of_Takahama_city%2C_a_Hometown_Ceramics_exterior_ac.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Kawara_Museum_of_Takahama_city,_a_Hometown_Ceramics_exterior_ac.jpg",
+    "author": "Asturio Cantabrio",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+   }
+  },
+  {
+   "id": "takahama-kasuga",
+   "name": "春日神社",
+   "kana": "かすがじんじゃ",
+   "category": "shrine",
+   "country": "JP",
+   "pref": "愛知県",
+   "city": "高浜市",
+   "address": "愛知県高浜市春日町2丁目1番地8",
+   "lat": 34.933667,
+   "lng": 136.985583,
+   "locationApprox": false,
+   "era": {
+    "year": null,
+    "label": "創建年不詳",
+    "certainty": "unknown"
+   },
+   "history": [
+    {
+     "type": "fact",
+     "text": "高浜の総氏神。旧社格は郷社。"
+    },
+    {
+     "type": "legend",
+     "text": "別々の地に鎮座していた4柱の神を古春日の地に合わせ祀り、春日大明神と称したという。"
+    },
+    {
+     "type": "legend",
+     "text": "建武以降の兵火で古い記録を失い、永正年間(1504〜1520)に現在地へ移ったと伝わる。"
+    }
+   ],
+   "highlights": [
+    "高浜の総氏神"
+   ],
+   "people": [],
+   "visit": {
+    "hours": null,
+    "fee": null,
+    "checkedAt": null,
+    "source": null
+   },
+   "official": null,
+   "sources": [
+    {
+     "title": "Wikipedia「春日神社 (高浜市)」",
+     "url": "https://ja.wikipedia.org/wiki/%E6%98%A5%E6%97%A5%E7%A5%9E%E7%A4%BE_%28%E9%AB%98%E6%B5%9C%E5%B8%82%29"
+    }
+   ],
+   "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Takahama_Kasuga_Jinja_ac.jpg/960px-Takahama_Kasuga_Jinja_ac.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Takahama_Kasuga_Jinja_ac.jpg",
+    "author": "Asturio Cantabrio",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+   }
+  },
+  {
+   "id": "kariya-castle",
+   "name": "刈谷城跡(亀城公園)",
+   "kana": "かりやじょうあと",
+   "category": "historic",
+   "country": "JP",
+   "pref": "愛知県",
+   "city": "刈谷市",
+   "address": "愛知県刈谷市城町",
+   "lat": 34.989361,
+   "lng": 136.985222,
+   "locationApprox": false,
+   "era": {
+    "year": 1533,
+    "label": "天文2年(1533)築城",
+    "certainty": "fact"
+   },
+   "history": [
+    {
+     "type": "fact",
+     "text": "天文2年(1533)、水野忠政が築城し、本拠を緒川から移した。"
+    },
+    {
+     "type": "fact",
+     "text": "徳川家康の生母・於大の方は、この城から岡崎の松平広忠に嫁いだ。"
+    },
+    {
+     "type": "fact",
+     "text": "古くは「刈屋城」と書かれた。城跡は亀城公園になっている。"
+    }
+   ],
+   "highlights": [
+    "水野氏と於大の方ゆかりの地",
+    "隣接する歴史博物館"
+   ],
+   "people": [
+    "水野忠政",
+    "於大の方",
+    "水野信元"
+   ],
+   "visit": {
+    "hours": null,
+    "fee": null,
+    "checkedAt": null,
+    "source": null
+   },
+   "official": null,
+   "sources": [
+    {
+     "title": "Wikipedia「刈谷城」",
+     "url": "https://ja.wikipedia.org/wiki/%E5%88%88%E8%B0%B7%E5%9F%8E"
+    }
+   ],
+   "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/140112Kijo_Park_Kariya_Aichi_pref_Japan01s5.jpg/960px-140112Kijo_Park_Kariya_Aichi_pref_Japan01s5.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:140112Kijo_Park_Kariya_Aichi_pref_Japan01s5.jpg",
+    "author": "663highland",
+    "license": "CC BY 2.5",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.5"
+   }
+  },
+  {
+   "id": "kariya-history",
+   "name": "刈谷市歴史博物館",
+   "kana": "かりやしれきしはくぶつかん",
+   "category": "museum",
+   "country": "JP",
+   "pref": "愛知県",
+   "city": "刈谷市",
+   "address": "愛知県刈谷市逢妻町四丁目25番地1",
+   "lat": 34.992128,
+   "lng": 136.985222,
+   "locationApprox": false,
+   "era": {
+    "year": 2019,
+    "label": "平成31年(2019)開館",
+    "certainty": "fact"
+   },
+   "history": [
+    {
+     "type": "fact",
+     "text": "2019年3月24日開館。刈谷城跡の亀城公園の北側に隣り合う。"
+    },
+    {
+     "type": "fact",
+     "text": "建物は2019年に第51回中部建築賞を受けた。"
+    }
+   ],
+   "highlights": [
+    "城跡とあわせた見学"
+   ],
+   "people": [],
+   "visit": {
+    "hours": null,
+    "fee": null,
+    "checkedAt": null,
+    "source": null
+   },
+   "official": "https://www.city.kariya.lg.jp/rekihaku/",
+   "sources": [
+    {
+     "title": "Wikipedia「刈谷市歴史博物館」",
+     "url": "https://ja.wikipedia.org/wiki/%E5%88%88%E8%B0%B7%E5%B8%82%E6%AD%B4%E5%8F%B2%E5%8D%9A%E7%89%A9%E9%A4%A8"
+    }
+   ],
+   "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Kariya_city_Museum_of_History_exterior_ac_%282%29.jpg/960px-Kariya_city_Museum_of_History_exterior_ac_%282%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Kariya_city_Museum_of_History_exterior_ac_(2).jpg",
+    "author": "Asturio Cantabrio",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+   }
+  },
+  {
+   "id": "kariya-art",
+   "name": "刈谷市美術館",
+   "kana": "かりやしびじゅつかん",
+   "category": "museum",
+   "country": "JP",
+   "pref": "愛知県",
+   "city": "刈谷市",
+   "address": "愛知県刈谷市住吉町4丁目5番地",
+   "lat": 34.985556,
+   "lng": 137.005556,
+   "locationApprox": false,
+   "era": {
+    "year": 1983,
+    "label": "昭和58年(1983)開館",
+    "certainty": "fact"
+   },
+   "history": [
+    {
+     "type": "fact",
+     "text": "1983年開館。郷土ゆかりの作家や戦後の日本美術、絵本原画などを収蔵する。"
+    },
+    {
+     "type": "fact",
+     "text": "開館にあわせてトヨタグループ各社の寄付で茶室「佐喜知庵」が建てられた。"
+    }
+   ],
+   "highlights": [
+    "絵本原画のコレクション",
+    "茶室・佐喜知庵"
+   ],
+   "people": [],
+   "visit": {
+    "hours": null,
+    "fee": null,
+    "checkedAt": null,
+    "source": null
+   },
+   "official": "https://www.city.kariya.lg.jp/museum/",
+   "sources": [
+    {
+     "title": "Wikipedia「刈谷市美術館」",
+     "url": "https://ja.wikipedia.org/wiki/%E5%88%88%E8%B0%B7%E5%B8%82%E7%BE%8E%E8%A1%93%E9%A4%A8"
+    }
+   ],
+   "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/140112_Kariya_City_Art_Museum_Kariya_Aich_pref_Japan01s3.jpg/960px-140112_Kariya_City_Art_Museum_Kariya_Aich_pref_Japan01s3.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:140112_Kariya_City_Art_Museum_Kariya_Aich_pref_Japan01s3.jpg",
+    "author": "663highland",
+    "license": "CC BY 2.5",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.5"
+   }
+  },
+  {
+   "id": "kariya-yumemana",
+   "name": "夢と学びの科学体験館",
+   "kana": "ゆめとまなびのかがくたいけんかん",
+   "category": "museum",
+   "country": "JP",
+   "pref": "愛知県",
+   "city": "刈谷市",
+   "address": "愛知県刈谷市神田町1丁目39番地3",
+   "lat": 34.988136,
+   "lng": 137.012967,
+   "locationApprox": false,
+   "era": {
+    "year": 2015,
+    "label": "平成27年(2015)開館",
+    "certainty": "fact"
+   },
+   "history": [
+    {
+     "type": "fact",
+     "text": "1976年開館の刈谷市中央児童館を改装し、2015年5月2日に科学館として新たに開館した。"
+    }
+   ],
+   "highlights": [
+    "プラネタリウム"
+   ],
+   "people": [],
+   "visit": {
+    "hours": null,
+    "fee": null,
+    "checkedAt": null,
+    "source": null
+   },
+   "official": "https://www.city.kariya.lg.jp/yumemana/",
+   "sources": [
+    {
+     "title": "Wikipedia「夢と学びの科学体験館」",
+     "url": "https://ja.wikipedia.org/wiki/%E5%A4%A2%E3%81%A8%E5%AD%A6%E3%81%B3%E3%81%AE%E7%A7%91%E5%AD%A6%E4%BD%93%E9%A8%93%E9%A4%A8"
+    }
+   ],
+   "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Hands-On_Science_Museum_2020_ac_%281%29.jpg/960px-Hands-On_Science_Museum_2020_ac_%281%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Hands-On_Science_Museum_2020_ac_(1).jpg",
+    "author": "Asturio Cantabrio",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+   }
+  },
+  {
+   "id": "kariya-ichihara",
+   "name": "市原稲荷神社",
+   "kana": "いちばらいなりじんじゃ",
+   "category": "shrine",
+   "country": "JP",
+   "pref": "愛知県",
+   "city": "刈谷市",
+   "address": "愛知県刈谷市司町8-52",
+   "lat": 34.986194,
+   "lng": 136.982306,
+   "locationApprox": false,
+   "era": {
+    "year": 653,
+    "label": "伝・白雉4年(653)創建",
+    "certainty": "legend"
+   },
+   "history": [
+    {
+     "type": "legend",
+     "text": "海から浮かび上がったご神体を白狐がくわえて陸へ上げ、村人が社を建てたという。"
+    },
+    {
+     "type": "legend",
+     "text": "『市原神社鎮座記』は、白雉4年(653)に亀狭山(現在の亀城公園)で創立したとする。"
+    },
+    {
+     "type": "fact",
+     "text": "天文2年(1533)、水野忠政が刈谷城を築く際に現在地へ移した。"
+    }
+   ],
+   "highlights": [
+    "白狐の伝承",
+    "刈谷城主の祈願所"
+   ],
+   "people": [
+    "水野忠政",
+    "水野勝成",
+    "岡部長教"
+   ],
+   "visit": {
+    "hours": null,
+    "fee": null,
+    "checkedAt": null,
+    "source": null
+   },
+   "official": null,
+   "sources": [
+    {
+     "title": "Wikipedia「市原稲荷神社」",
+     "url": "https://ja.wikipedia.org/wiki/%E5%B8%82%E5%8E%9F%E7%A8%B2%E8%8D%B7%E7%A5%9E%E7%A4%BE"
+    }
+   ],
+   "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Ichiharainari.jpg/960px-Ichiharainari.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Ichiharainari.jpg",
+    "author": "Bariston",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+   }
+  },
+  {
+   "id": "kariya-ryogonji",
+   "name": "楞厳寺",
+   "kana": "りょうごんじ",
+   "category": "temple",
+   "country": "JP",
+   "pref": "愛知県",
+   "city": "刈谷市",
+   "address": "愛知県刈谷市天王町6-7",
+   "lat": 34.976194,
+   "lng": 136.989583,
+   "locationApprox": false,
+   "era": {
+    "year": 1413,
+    "label": "応永20年(1413)創建",
+    "certainty": "fact"
+   },
+   "history": [
+    {
+     "type": "fact",
+     "text": "応永20年(1413)、利山義聡が創建した曹洞宗の寺院。刈谷城主・水野家の菩提寺。"
+    },
+    {
+     "type": "fact",
+     "text": "離縁されて近くに住んでいた於大の方が、たびたび参詣した。"
+    }
+   ],
+   "highlights": [
+    "水野家廟所",
+    "2002年に改築された本堂"
+   ],
+   "people": [
+    "於大の方",
+    "利山義聡"
+   ],
+   "visit": {
+    "hours": null,
+    "fee": null,
+    "checkedAt": null,
+    "source": null
+   },
+   "official": null,
+   "sources": [
+    {
+     "title": "Wikipedia「楞厳寺 (刈谷市)」",
+     "url": "https://ja.wikipedia.org/wiki/%E6%A5%9E%E5%8E%B3%E5%AF%BA_%28%E5%88%88%E8%B0%B7%E5%B8%82%29"
+    }
+   ],
+   "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Ryogonji.jpg/960px-Ryogonji.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Ryogonji.jpg",
+    "author": "Bariston",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+   }
+  },
+  {
+   "id": "kariya-yosami",
+   "name": "依佐美送信所記念館",
+   "kana": "よさみそうしんじょきねんかん",
+   "category": "industry",
+   "country": "JP",
+   "pref": "愛知県",
+   "city": "刈谷市",
+   "address": "愛知県刈谷市高須町石山2-1",
+   "lat": 34.97156,
+   "lng": 137.01733,
+   "locationApprox": false,
+   "era": {
+    "year": 1929,
+    "label": "昭和4年(1929)送信所の運用開始",
+    "certainty": "fact"
+   },
+   "history": [
+    {
+     "type": "fact",
+     "text": "1929年に運用を始めた長波の無線送信所。高さ250mの鉄塔8基でアンテナを支えた。"
+    },
+    {
+     "type": "fact",
+     "text": "戦後は米軍が使用し、1994年の返還に伴って鉄塔と建物は解体された。"
+    },
+    {
+     "type": "fact",
+     "text": "保存された送信設備は機械遺産・未来技術遺産となり、2009年にIEEEマイルストーンに認定された。"
+    }
+   ],
+   "highlights": [
+    "巨大な高周波発電機",
+    "日本の無線通信史"
+   ],
+   "people": [],
+   "visit": {
+    "hours": null,
+    "fee": null,
+    "checkedAt": null,
+    "source": null
+   },
+   "official": null,
+   "sources": [
+    {
+     "title": "Wikipedia「依佐美送信所」",
+     "url": "https://ja.wikipedia.org/wiki/%E4%BE%9D%E4%BD%90%E7%BE%8E%E9%80%81%E4%BF%A1%E6%89%80"
+    }
+   ],
+   "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/%E4%BE%9D%E4%BD%90%E7%BE%8E%E9%80%81%E4%BF%A1%E6%89%80.jpg/960px-%E4%BE%9D%E4%BD%90%E7%BE%8E%E9%80%81%E4%BF%A1%E6%89%80.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:%E4%BE%9D%E4%BD%90%E7%BE%8E%E9%80%81%E4%BF%A1%E6%89%80.jpg",
+    "author": "高浜内藤",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+   }
+  },
+  {
+   "id": "kariya-kozutsumi",
+   "name": "小堤西池のカキツバタ群落",
+   "kana": "こづつみにしいけ",
+   "category": "nature",
+   "country": "JP",
+   "pref": "愛知県",
+   "city": "刈谷市",
+   "address": "愛知県刈谷市井ヶ谷町小堤西1",
+   "lat": 35.063136,
+   "lng": 137.057078,
+   "locationApprox": false,
+   "era": {
+    "year": 1938,
+    "label": "昭和13年(1938)天然記念物指定",
+    "certainty": "fact"
+   },
+   "history": [
+    {
+     "type": "fact",
+     "text": "水田かんがい用の池に広がるカキツバタの自生地。1938年に国の天然記念物に指定された。"
+    },
+    {
+     "type": "fact",
+     "text": "1961年から地元の守る会が除草などの保全を続けている。"
+    }
+   ],
+   "highlights": [
+    "見頃は例年5月中旬ごろ",
+    "約100種類の植物"
+   ],
+   "people": [],
+   "visit": {
+    "hours": null,
+    "fee": null,
+    "checkedAt": null,
+    "source": null
+   },
+   "official": null,
+   "sources": [
+    {
+     "title": "Wikipedia「小堤西池」",
+     "url": "https://ja.wikipedia.org/wiki/%E5%B0%8F%E5%A0%A4%E8%A5%BF%E6%B1%A0"
+    }
+   ],
+   "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Kodutsumi_nishiike1.jpg/960px-Kodutsumi_nishiike1.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Kodutsumi_nishiike1.jpg",
+    "author": "Bariston",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
+   }
+  },
+  {
+   "id": "chiryu-shrine",
+   "name": "知立神社",
+   "kana": "ちりゅうじんじゃ",
+   "category": "shrine",
+   "country": "JP",
+   "pref": "愛知県",
+   "city": "知立市",
+   "address": "愛知県知立市西町神田12",
+   "lat": 35.013111,
+   "lng": 137.041111,
+   "locationApprox": false,
+   "era": {
+    "year": null,
+    "label": "伝・景行天皇の時代の創建",
+    "certainty": "legend"
+   },
+   "history": [
+    {
+     "type": "legend",
+     "text": "東国平定に向かう日本武尊がここで戦勝を祈り、帰途に感謝して神々を祀ったのが創建という。"
+    },
+    {
+     "type": "fact",
+     "text": "『延喜式』に載る式内社で、三河国の二宮。江戸時代は「池鯉鮒大明神」として知られ、東海道三社に数えられた。"
+    },
+    {
+     "type": "fact",
+     "text": "多宝塔は国の重要文化財。"
+    }
+   ],
+   "highlights": [
+    "神社に残る多宝塔(重要文化財)",
+    "東海道・池鯉鮒宿の歴史"
+   ],
+   "people": [
+    "日本武尊"
+   ],
+   "visit": {
+    "hours": null,
+    "fee": null,
+    "checkedAt": null,
+    "source": null
+   },
+   "official": "https://chiryu-jinja.com/",
+   "sources": [
+    {
+     "title": "Wikipedia「知立神社」",
+     "url": "https://ja.wikipedia.org/wiki/%E7%9F%A5%E7%AB%8B%E7%A5%9E%E7%A4%BE"
+    }
+   ],
+   "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Chiryu_Jinja_Haiden.jpg/960px-Chiryu_Jinja_Haiden.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Chiryu_Jinja_Haiden.jpg",
+    "author": "Asturio Cantabrio",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+   }
+  },
+  {
+   "id": "chiryu-henjoin",
+   "name": "遍照院",
+   "kana": "へんじょういん",
+   "category": "temple",
+   "country": "JP",
+   "pref": "愛知県",
+   "city": "知立市",
+   "address": "愛知県知立市弘法町弘法山19",
+   "lat": 34.995483,
+   "lng": 137.044997,
+   "locationApprox": false,
+   "era": {
+    "year": 815,
+    "label": "伝・弘仁6年(815)創建",
+    "certainty": "legend"
+   },
+   "history": [
+    {
+     "type": "legend",
+     "text": "弘仁6年(815)、空海の開基と伝わる。本尊は空海が自ら彫ったとされる見返り姿の像(秘仏)。"
+    },
+    {
+     "type": "fact",
+     "text": "真言宗豊山派。三河三弘法の一番札所で、「知立の弘法さん」と親しまれる。"
+    }
+   ],
+   "highlights": [
+    "縁日のにぎわい",
+    "見返弘法の伝承"
+   ],
+   "people": [
+    "空海"
+   ],
+   "visit": {
+    "hours": null,
+    "fee": null,
+    "checkedAt": null,
+    "source": null
+   },
+   "official": "http://henjoin.com/",
+   "sources": [
+    {
+     "title": "Wikipedia「遍照院 (知立市)」",
+     "url": "https://ja.wikipedia.org/wiki/%E9%81%8D%E7%85%A7%E9%99%A2_%28%E7%9F%A5%E7%AB%8B%E5%B8%82%29"
+    }
+   ],
+   "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Chiryu_Kobosan_Henjoin_main_hall.JPG/960px-Chiryu_Kobosan_Henjoin_main_hall.JPG",
+    "page": "https://commons.wikimedia.org/wiki/File:Chiryu_Kobosan_Henjoin_main_hall.JPG",
+    "author": "Asturio Cantabrio",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+   }
+  },
+  {
+   "id": "chiryu-muryojuji",
+   "name": "無量寿寺(八橋)",
+   "kana": "むりょうじゅじ",
+   "category": "temple",
+   "country": "JP",
+   "pref": "愛知県",
+   "city": "知立市",
+   "address": "愛知県知立市八橋町寺内61番地1",
+   "lat": 35.007528,
+   "lng": 137.07575,
+   "locationApprox": false,
+   "era": {
+    "year": 704,
+    "label": "伝・慶雲元年(704)創建",
+    "certainty": "legend"
+   },
+   "history": [
+    {
+     "type": "legend",
+     "text": "寺伝では慶雲元年(704)に慶雲寺として創建された。"
+    },
+    {
+     "type": "fact",
+     "text": "文化9年(1812)、方巌売茶翁によって再建され、杜若(かきつばた)庭園も完成した。"
+    },
+    {
+     "type": "fact",
+     "text": "本堂は1913年に焼失し、1917年に再興された。"
+    }
+   ],
+   "highlights": [
+    "杜若庭園",
+    "『伊勢物語』で知られる八橋の地"
+   ],
+   "people": [
+    "方巌売茶翁",
+    "在原業平"
+   ],
+   "visit": {
+    "hours": null,
+    "fee": null,
+    "checkedAt": null,
+    "source": null
+   },
+   "official": null,
+   "sources": [
+    {
+     "title": "Wikipedia「無量寿寺 (知立市)」",
+     "url": "https://ja.wikipedia.org/wiki/%E7%84%A1%E9%87%8F%E5%AF%BF%E5%AF%BA_%28%E7%9F%A5%E7%AB%8B%E5%B8%82%29"
+    }
+   ],
+   "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Chiryu_Yatsuhashi_Muryojuji_ac_%284%29.JPG/960px-Chiryu_Yatsuhashi_Muryojuji_ac_%284%29.JPG",
+    "page": "https://commons.wikimedia.org/wiki/File:Chiryu_Yatsuhashi_Muryojuji_ac_(4).JPG",
+    "author": "Asturio Cantabrio",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+   }
+  },
+  {
+   "id": "chiryu-castle",
+   "name": "知立城跡",
+   "kana": "ちりゅうじょうあと",
+   "category": "historic",
+   "country": "JP",
+   "pref": "愛知県",
+   "city": "知立市",
+   "address": "愛知県知立市西町",
+   "lat": 35.009667,
+   "lng": 137.040443,
+   "locationApprox": false,
+   "era": {
+    "year": null,
+    "label": "築城年不詳",
+    "certainty": "unknown"
+   },
+   "history": [
+    {
+     "type": "fact",
+     "text": "知立神社の神主を代々務めた永見氏の居城。"
+    },
+    {
+     "type": "fact",
+     "text": "永禄3年(1560)の桶狭間の戦いの際、織田信長の軍に攻められて落城した。"
+    },
+    {
+     "type": "fact",
+     "text": "天正年間に刈谷城主の水野忠重が御殿を建てた。"
+    }
+   ],
+   "highlights": [
+    "桶狭間の戦いの余波を伝える城跡"
+   ],
+   "people": [
+    "永見貞春",
+    "織田信長",
+    "水野忠重"
+   ],
+   "visit": {
+    "hours": null,
+    "fee": null,
+    "checkedAt": null,
+    "source": null
+   },
+   "official": null,
+   "sources": [
+    {
+     "title": "Wikipedia「知立城」",
+     "url": "https://ja.wikipedia.org/wiki/%E7%9F%A5%E7%AB%8B%E5%9F%8E"
+    }
+   ],
+   "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Chiryu_Castle_site_ac.jpg/960px-Chiryu_Castle_site_ac.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Chiryu_Castle_site_ac.jpg",
+    "author": "Asturio Cantabrio",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+   }
+  },
+  {
+   "id": "anjo-honshoji",
+   "name": "本證寺",
+   "kana": "ほんしょうじ",
+   "category": "temple",
+   "country": "JP",
+   "pref": "愛知県",
+   "city": "安城市",
+   "address": "愛知県安城市野寺町野寺26",
+   "lat": 34.900203,
+   "lng": 137.085239,
+   "locationApprox": false,
+   "era": {
+    "year": 1206,
+    "label": "建永元年(1206)ごろ創建とされる",
+    "certainty": "legend"
+   },
+   "history": [
+    {
+     "type": "legend",
+     "text": "建永元年(1206)ごろ、親鸞の門弟・慶円が開いたとされる。"
+    },
+    {
+     "type": "fact",
+     "text": "上宮寺・勝鬘寺と並ぶ「三河三か寺」の一つで、三河一向一揆の拠点となった。"
+    },
+    {
+     "type": "fact",
+     "text": "鼓楼・土塁・水濠を備えた城郭寺院の姿を残す。"
+    },
+    {
+     "type": "legend",
+     "text": "親鸞が泊まった夜、天井裏まで雨が漏ったのに部屋は濡れなかったという「雨もり御殿」の話が残る。"
+    }
+   ],
+   "highlights": [
+    "水濠と鼓楼が残る城のような寺",
+    "三河一向一揆の舞台"
+   ],
+   "people": [
+    "慶円",
+    "親鸞",
+    "徳川家康"
+   ],
+   "visit": {
+    "hours": null,
+    "fee": null,
+    "checkedAt": null,
+    "source": null
+   },
+   "official": null,
+   "sources": [
+    {
+     "title": "Wikipedia「本證寺 (安城市)」",
+     "url": "https://ja.wikipedia.org/wiki/%E6%9C%AC%E8%AD%89%E5%AF%BA_%28%E5%AE%89%E5%9F%8E%E5%B8%82%29"
+    }
+   ],
+   "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Honshoji2.jpg/960px-Honshoji2.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Honshoji2.jpg",
+    "author": "Bariston",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+   }
+  },
+  {
+   "id": "anjo-history",
+   "name": "安城市歴史博物館",
+   "kana": "あんじょうしれきしはくぶつかん",
+   "category": "museum",
+   "country": "JP",
+   "pref": "愛知県",
+   "city": "安城市",
+   "address": "愛知県安城市安城町城堀30番地",
+   "lat": 34.945772,
+   "lng": 137.098081,
+   "locationApprox": false,
+   "era": {
+    "year": 1991,
+    "label": "平成3年(1991)開館",
+    "certainty": "fact"
+   },
+   "history": [
+    {
+     "type": "fact",
+     "text": "1991年2月、安祥城跡の一角に開館。矢作川流域の歴史を常設展示する。"
+    },
+    {
+     "type": "fact",
+     "text": "収蔵する人面文壺形土器は2016年に国の重要文化財に指定された。"
+    }
+   ],
+   "highlights": [
+    "人面文壺形土器(重要文化財)",
+    "安祥城跡とあわせた見学"
+   ],
+   "people": [],
+   "visit": {
+    "hours": "月曜休館(祝日の場合は開館)。開館時間は公式サイトで確認",
+    "fee": null,
+    "checkedAt": "2026-12-24",
+    "source": "http://ansyobunka.jp/"
+   },
+   "official": "http://ansyobunka.jp/",
+   "sources": [
+    {
+     "title": "Wikipedia「安城市歴史博物館」",
+     "url": "https://ja.wikipedia.org/wiki/%E5%AE%89%E5%9F%8E%E5%B8%82%E6%AD%B4%E5%8F%B2%E5%8D%9A%E7%89%A9%E9%A4%A8"
+    }
+   ],
+   "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Anjo_City_Museum_of_History_02%2C_Anjo-cho_Anjo_2009.jpg/960px-Anjo_City_Museum_of_History_02%2C_Anjo-cho_Anjo_2009.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Anjo_City_Museum_of_History_02,_Anjo-cho_Anjo_2009.jpg",
+    "author": "Tomio344456",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+   }
+  },
+  {
+   "id": "anjo-castle",
+   "name": "安祥城址公園",
+   "kana": "あんじょうじょうしこうえん",
+   "category": "historic",
+   "country": "JP",
+   "pref": "愛知県",
+   "city": "安城市",
+   "address": "愛知県安城市安城町",
+   "lat": 34.945611,
+   "lng": 137.098917,
+   "locationApprox": false,
+   "era": {
+    "year": 1440,
+    "label": "永享12年(1440)築城とされる",
+    "certainty": "legend"
+   },
+   "history": [
+    {
+     "type": "legend",
+     "text": "永享12年(1440)、和田親平の築城とされる。"
+    },
+    {
+     "type": "fact",
+     "text": "松平氏が岡崎へ移る前の本拠。大永4年(1524)に松平清康が拠点を岡崎に移した。"
+    },
+    {
+     "type": "fact",
+     "text": "城跡は市の史跡で、公園として整備されている。"
+    }
+   ],
+   "highlights": [
+    "岡崎以前の松平氏の本拠",
+    "隣接する歴史博物館"
+   ],
+   "people": [
+    "松平清康",
+    "松平信光",
+    "和田親平"
+   ],
+   "visit": {
+    "hours": null,
+    "fee": null,
+    "checkedAt": null,
+    "source": null
+   },
+   "official": null,
+   "sources": [
+    {
+     "title": "Wikipedia「安祥城」",
+     "url": "https://ja.wikipedia.org/wiki/%E5%AE%89%E7%A5%A5%E5%9F%8E"
+    }
+   ],
+   "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Ansho_Castle_Park_ac_%283%29.jpg/960px-Ansho_Castle_Park_ac_%283%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Ansho_Castle_Park_ac_(3).jpg",
+    "author": "Asturio Cantabrio",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+   }
+  },
+  {
+   "id": "anjo-jozanen",
+   "name": "丈山苑",
+   "kana": "じょうざんえん",
+   "category": "nature",
+   "country": "JP",
+   "pref": "愛知県",
+   "city": "安城市",
+   "address": "愛知県安城市和泉町",
+   "lat": 34.92025,
+   "lng": 137.046278,
+   "locationApprox": false,
+   "era": {
+    "year": 1996,
+    "label": "平成8年(1996)開園",
+    "certainty": "fact"
+   },
+   "history": [
+    {
+     "type": "fact",
+     "text": "石川丈山の生誕地に、京都の詩仙堂をイメージして造られた日本庭園。1996年5月21日開園。"
+    },
+    {
+     "type": "fact",
+     "text": "唐様庭園、回遊式池泉庭園、枯山水の三つの庭がある。"
+    }
+   ],
+   "highlights": [
+    "趣の異なる三つの庭",
+    "詩泉閣と嘯月楼"
+   ],
+   "people": [
+    "石川丈山"
+   ],
+   "visit": {
+    "hours": "9:00〜17:00(入苑は16:30まで)。休苑日は公式サイトで確認",
+    "fee": "一般100円/中学生以下無料",
+    "checkedAt": "2026-12-24",
+    "source": "https://jozanen.com"
+   },
+   "official": "https://jozanen.com",
+   "sources": [
+    {
+     "title": "Wikipedia「丈山苑」",
+     "url": "https://ja.wikipedia.org/wiki/%E4%B8%88%E5%B1%B1%E8%8B%91"
+    }
+   ],
+   "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Anjo-Jozanen-2.jpg/960px-Anjo-Jozanen-2.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Anjo-Jozanen-2.jpg",
+    "author": "Evelyn-rose",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+   }
+  },
+  {
+   "id": "anjo-denpark",
+   "name": "安城産業文化公園デンパーク",
+   "kana": "でんぱーく",
+   "category": "nature",
+   "country": "JP",
+   "pref": "愛知県",
+   "city": "安城市",
+   "address": "愛知県安城市赤松町梶1",
+   "lat": 34.930217,
+   "lng": 137.060744,
+   "locationApprox": false,
+   "era": {
+    "year": 1997,
+    "label": "平成9年(1997)開園",
+    "certainty": "fact"
+   },
+   "history": [
+    {
+     "type": "fact",
+     "text": "1997年開園。農業先進地だった安城が戦前「日本デンマーク」と呼ばれた歴史にちなむ公園。"
+    }
+   ],
+   "highlights": [
+    "高さ19mのデンマーク風車",
+    "大温室フローラルプレイス"
+   ],
+   "people": [],
+   "visit": {
+    "hours": "季節・催しにより変動(公式の営業カレンダーで確認)",
+    "fee": null,
+    "checkedAt": "2026-12-24",
+    "source": "http://denpark.jp/"
+   },
+   "official": "http://denpark.jp/",
+   "sources": [
+    {
+     "title": "Wikipedia「安城産業文化公園デンパーク」",
+     "url": "https://ja.wikipedia.org/wiki/%E5%AE%89%E5%9F%8E%E7%94%A3%E6%A5%AD%E6%96%87%E5%8C%96%E5%85%AC%E5%9C%92%E3%83%87%E3%83%B3%E3%83%91%E3%83%BC%E3%82%AF"
+    }
+   ],
+   "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Denpark_main_gate.jpg/960px-Denpark_main_gate.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Denpark_main_gate.jpg",
+    "author": "コヲダ",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+   }
+  },
+  {
+   "id": "anjo-sakurai",
+   "name": "桜井神社",
+   "kana": "さくらいじんじゃ",
+   "category": "shrine",
+   "country": "JP",
+   "pref": "愛知県",
+   "city": "安城市",
+   "address": "愛知県安城市桜井町桜林17番地",
+   "lat": 34.926306,
+   "lng": 137.09675,
+   "locationApprox": false,
+   "era": {
+    "year": 718,
+    "label": "伝・養老2年(718)創建",
+    "certainty": "legend"
+   },
+   "history": [
+    {
+     "type": "legend",
+     "text": "養老2年(718)、熊野出身の行者・熊勝が加賀の白山比咩神社から勧請したという。"
+    },
+    {
+     "type": "legend",
+     "text": "倭姫命がこの地で井戸を掘り、桜を植えたことに始まるという別の伝承もある。"
+    },
+    {
+     "type": "inference",
+     "text": "『延喜式』の「比蘇神社」にあたるとする説がある。"
+    }
+   ],
+   "highlights": [
+    "三河三白山神社の一つ"
+   ],
+   "people": [
+    "倭姫命"
+   ],
+   "visit": {
+    "hours": null,
+    "fee": null,
+    "checkedAt": null,
+    "source": null
+   },
+   "official": null,
+   "sources": [
+    {
+     "title": "Wikipedia「桜井神社 (安城市)」",
+     "url": "https://ja.wikipedia.org/wiki/%E6%A1%9C%E4%BA%95%E7%A5%9E%E7%A4%BE_%28%E5%AE%89%E5%9F%8E%E5%B8%82%29"
+    }
+   ],
+   "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Anjo_Sakurai-jinja_honden_ac_%282%29.jpg/960px-Anjo_Sakurai-jinja_honden_ac_%282%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Anjo_Sakurai-jinja_honden_ac_(2).jpg",
+    "author": "Asturio Cantabrio",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+   }
+  },
+  {
+   "id": "obu-okura",
+   "name": "大倉公園",
+   "kana": "おおくらこうえん",
+   "category": "nature",
+   "country": "JP",
+   "pref": "愛知県",
+   "city": "大府市",
+   "address": "愛知県大府市桃山町",
+   "lat": 35.013169,
+   "lng": 136.965525,
+   "locationApprox": false,
+   "era": {
+    "year": 1975,
+    "label": "大正期の別邸/昭和50年(1975)公園化",
+    "certainty": "fact"
+   },
+   "history": [
+    {
+     "type": "fact",
+     "text": "日本陶器合名会社の初代社長・大倉和親が大正時代に構えた別邸の跡。1975年に市が買い取り、公園にした。"
+    },
+    {
+     "type": "fact",
+     "text": "2009年には岩手県遠野市の職人を招き、22年ぶりに茅葺門が葺き替えられた。"
+    }
+   ],
+   "highlights": [
+    "茅葺門",
+    "ツツジの見頃は4月下旬〜5月中旬"
+   ],
+   "people": [
+    "大倉和親"
+   ],
+   "visit": {
+    "hours": null,
+    "fee": null,
+    "checkedAt": null,
+    "source": null
+   },
+   "official": null,
+   "sources": [
+    {
+     "title": "Wikipedia「大倉公園」",
+     "url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E5%80%89%E5%85%AC%E5%9C%92"
+    }
+   ],
+   "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Obu_City_Okura_Park_ac_%281%29.jpg/960px-Obu_City_Okura_Park_ac_%281%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Obu_City_Okura_Park_ac_(1).jpg",
+    "author": "Asturio Cantabrio",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+   }
+  },
+  {
+   "id": "obu-kenkonomori",
+   "name": "あいち健康の森公園",
+   "kana": "あいちけんこうのもりこうえん",
+   "category": "nature",
+   "country": "JP",
+   "pref": "愛知県",
+   "city": "大府市",
+   "address": "愛知県大府市森岡町",
+   "lat": 34.998708,
+   "lng": 136.947731,
+   "locationApprox": false,
+   "era": {
+    "year": 1997,
+    "label": "平成9年(1997)開園",
+    "certainty": "fact"
+   },
+   "history": [
+    {
+     "type": "fact",
+     "text": "大府市と東浦町にまたがる51.5ヘクタールの県営公園。1997年10月開園。"
+    }
+   ],
+   "highlights": [
+    "ほたるの里",
+    "ウォーキングコースと大芝生広場"
+   ],
+   "people": [],
+   "visit": {
+    "hours": null,
+    "fee": null,
+    "checkedAt": null,
+    "source": null
+   },
+   "official": null,
+   "sources": [
+    {
+     "title": "Wikipedia「あいち健康の森公園」",
+     "url": "https://ja.wikipedia.org/wiki/%E3%81%82%E3%81%84%E3%81%A1%E5%81%A5%E5%BA%B7%E3%81%AE%E6%A3%AE%E5%85%AC%E5%9C%92"
+    }
+   ],
+   "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Aichikenko1.JPG/960px-Aichikenko1.JPG",
+    "page": "https://commons.wikimedia.org/wiki/File:Aichikenko1.JPG",
+    "author": "Bariston",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+   }
+  },
+  {
+   "id": "obu-enmeiji",
+   "name": "延命寺",
+   "kana": "えんめいじ",
+   "category": "temple",
+   "country": "JP",
+   "pref": "愛知県",
+   "city": "大府市",
+   "address": "愛知県大府市大東町1丁目279",
+   "lat": 35.009167,
+   "lng": 136.970972,
+   "locationApprox": false,
+   "era": {
+    "year": null,
+    "label": "鎌倉時代の創建とされる",
+    "certainty": "legend"
+   },
+   "history": [
+    {
+     "type": "legend",
+     "text": "鎌倉時代に盛祐が創建し、かつては七堂伽藍を備えたとされる。"
+    },
+    {
+     "type": "legend",
+     "text": "応仁の乱で焼失し、比叡山の慶済法印が再興したと伝わる。"
+    },
+    {
+     "type": "fact",
+     "text": "天台宗。知多四国八十八ヶ所の4番札所で、刺繍普賢菩薩は県の文化財。"
+    }
+   ],
+   "highlights": [
+    "知多四国霊場4番札所",
+    "緒川水野家とのゆかり"
+   ],
+   "people": [
+    "盛祐",
+    "慶済"
+   ],
+   "visit": {
+    "hours": null,
+    "fee": null,
+    "checkedAt": null,
+    "source": null
+   },
+   "official": "https://www.h-enmeiji.com/",
+   "sources": [
+    {
+     "title": "Wikipedia「延命寺 (大府市)」",
+     "url": "https://ja.wikipedia.org/wiki/%E5%BB%B6%E5%91%BD%E5%AF%BA_%28%E5%A4%A7%E5%BA%9C%E5%B8%82%29"
+    }
+   ],
+   "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Enmeiji8.jpg/960px-Enmeiji8.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Enmeiji8.jpg",
+    "author": "Bariston",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+   }
+  },
+  {
+   "id": "okazaki-castle",
+   "name": "岡崎城",
+   "kana": "おかざきじょう",
+   "category": "historic",
+   "country": "JP",
+   "pref": "愛知県",
+   "city": "岡崎市",
+   "address": "愛知県岡崎市康生町561-1",
+   "lat": 34.956389,
+   "lng": 137.158889,
+   "locationApprox": false,
+   "era": {
+    "year": 1455,
+    "label": "康正元年(1455)ごろ築城/天守は1959年復興",
+    "certainty": "fact"
+   },
+   "history": [
+    {
+     "type": "fact",
+     "text": "15世紀半ば、西郷稠頼が菅生川北岸に築いた砦が始まり。"
+    },
+    {
+     "type": "fact",
+     "text": "松平清康が安城から本拠を移した城で、徳川家康の生誕地。江戸時代は岡崎藩の藩庁だった。"
+    },
+    {
+     "type": "fact",
+     "text": "現在の天守は1959年の復興。"
+    }
+   ],
+   "highlights": [
+    "家康生誕の城",
+    "復興天守からの眺め"
+   ],
+   "people": [
+    "徳川家康",
+    "松平清康",
+    "西郷稠頼"
+   ],
+   "visit": {
+    "hours": "9:00〜17:00(入館は16:30まで)。休館日・料金は公式サイトで確認",
+    "fee": null,
+    "checkedAt": "2026-12-24",
+    "source": "https://okazaki-kanko.jp/okazaki-park/feature/okazakijo/top"
+   },
+   "official": "https://okazaki-kanko.jp/okazaki-park/feature/okazakijo/top",
+   "sources": [
+    {
+     "title": "Wikipedia「岡崎城」",
+     "url": "https://ja.wikipedia.org/wiki/%E5%B2%A1%E5%B4%8E%E5%9F%8E"
+    }
+   ],
+   "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Okazakijo-3-cropped.jpg/960px-Okazakijo-3-cropped.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Okazakijo-3-cropped.jpg",
+    "author": "Evelyn-rose",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+   }
+  },
+  {
+   "id": "okazaki-daijuji",
+   "name": "大樹寺",
+   "kana": "だいじゅじ",
+   "category": "temple",
+   "country": "JP",
+   "pref": "愛知県",
+   "city": "岡崎市",
+   "address": "愛知県岡崎市鴨田町広元5番地1",
+   "lat": 34.984406,
+   "lng": 137.165303,
+   "locationApprox": false,
+   "era": {
+    "year": 1475,
+    "label": "文明7年(1475)創建",
+    "certainty": "fact"
+   },
+   "history": [
+    {
+     "type": "fact",
+     "text": "文明7年(1475)、松平親忠が勢誉愚底を開山に迎えて創建。松平氏・徳川氏の菩提寺。"
+    },
+    {
+     "type": "legend",
+     "text": "井田野の戦いの戦死者を葬った塚が震動し、悪病がはやったため、霊を弔ったのが発端と伝わる。"
+    },
+    {
+     "type": "legend",
+     "text": "「大樹」は将軍の唐名で、松平氏から将軍が出ることを願った命名という。沙羅双樹にちなむとの説もある。"
+    }
+   ],
+   "highlights": [
+    "松平・徳川家の菩提寺",
+    "寺名にまつわる二つの説"
+   ],
+   "people": [
+    "松平親忠",
+    "勢誉愚底",
+    "徳川家康"
+   ],
+   "visit": {
+    "hours": null,
+    "fee": null,
+    "checkedAt": null,
+    "source": null
+   },
+   "official": "https://daijuji.jp/",
+   "sources": [
+    {
+     "title": "Wikipedia「大樹寺」",
+     "url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E6%A8%B9%E5%AF%BA"
+    }
+   ],
+   "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Daijuji_sanmon.jpg/960px-Daijuji_sanmon.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Daijuji_sanmon.jpg",
+    "author": "Bariston",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+   }
+  },
+  {
+   "id": "okazaki-iga",
+   "name": "伊賀八幡宮",
+   "kana": "いがはちまんぐう",
+   "category": "shrine",
+   "country": "JP",
+   "pref": "愛知県",
+   "city": "岡崎市",
+   "address": "愛知県岡崎市伊賀町東郷中86",
+   "lat": 34.971431,
+   "lng": 137.164672,
+   "locationApprox": false,
+   "era": {
+    "year": 1470,
+    "label": "文明2年(1470)創建とされる",
+    "certainty": "legend"
+   },
+   "history": [
+    {
+     "type": "legend",
+     "text": "文明2年(1470)、松平親忠が氏神として伊賀国から社を移したのが始まりとされる。"
+    },
+    {
+     "type": "fact",
+     "text": "徳川家光が社殿を拡張し、家康(東照大権現)を祭神に加えた。"
+    },
+    {
+     "type": "fact",
+     "text": "本殿・隨神門・神橋などは国の重要文化財。"
+    }
+   ],
+   "highlights": [
+    "隨神門と神橋(重要文化財)",
+    "徳川家の氏神"
+   ],
+   "people": [
+    "松平親忠",
+    "徳川家光",
+    "徳川家康"
+   ],
+   "visit": {
+    "hours": null,
+    "fee": null,
+    "checkedAt": null,
+    "source": null
+   },
+   "official": null,
+   "sources": [
+    {
+     "title": "Wikipedia「伊賀八幡宮」",
+     "url": "https://ja.wikipedia.org/wiki/%E4%BC%8A%E8%B3%80%E5%85%AB%E5%B9%A1%E5%AE%AE"
+    }
+   ],
+   "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Igahachimangu.jpg/960px-Igahachimangu.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Igahachimangu.jpg",
+    "author": "Bariston",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+   }
+  },
+  {
+   "id": "okazaki-rokusho",
+   "name": "六所神社",
+   "kana": "ろくしょじんじゃ",
+   "category": "shrine",
+   "country": "JP",
+   "pref": "愛知県",
+   "city": "岡崎市",
+   "address": "愛知県岡崎市明大寺町耳取44",
+   "lat": 34.949417,
+   "lng": 137.168417,
+   "locationApprox": false,
+   "era": {
+    "year": null,
+    "label": "松平清康の創建(16世紀)",
+    "certainty": "fact"
+   },
+   "history": [
+    {
+     "type": "fact",
+     "text": "家康の祖父・松平清康が、松平郷の六所神社から神を迎えて創建した。"
+    },
+    {
+     "type": "fact",
+     "text": "家康の産土神として江戸幕府の厚い保護を受けた。"
+    },
+    {
+     "type": "legend",
+     "text": "楼門前の石段を上がれたのは5万石以上の大名だけだったという。"
+    }
+   ],
+   "highlights": [
+    "多数の重要文化財",
+    "楼門前の石段"
+   ],
+   "people": [
+    "松平清康",
+    "徳川家康"
+   ],
+   "visit": {
+    "hours": null,
+    "fee": null,
+    "checkedAt": null,
+    "source": null
+   },
+   "official": null,
+   "sources": [
+    {
+     "title": "Wikipedia「六所神社 (岡崎市)」",
+     "url": "https://ja.wikipedia.org/wiki/%E5%85%AD%E6%89%80%E7%A5%9E%E7%A4%BE_%28%E5%B2%A1%E5%B4%8E%E5%B8%82%29"
+    }
+   ],
+   "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Okazaki-Rokusyo-Jinja-4.jpg/960px-Okazaki-Rokusyo-Jinja-4.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Okazaki-Rokusyo-Jinja-4.jpg",
+    "author": "Evelyn-rose",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+   }
+  },
+  {
+   "id": "okazaki-takisanji",
+   "name": "滝山寺",
+   "kana": "たきさんじ",
+   "category": "temple",
+   "country": "JP",
+   "pref": "愛知県",
+   "city": "岡崎市",
+   "address": "愛知県岡崎市滝町山籠107",
+   "lat": 34.988158,
+   "lng": 137.205628,
+   "locationApprox": false,
+   "era": {
+    "year": null,
+    "label": "伝・天武天皇の時代(673〜686)創建",
+    "certainty": "legend"
+   },
+   "history": [
+    {
+     "type": "legend",
+     "text": "『滝山寺縁起』は、役行者が川で拾った金色の薬師如来を祀って創建したとする。"
+    },
+    {
+     "type": "fact",
+     "text": "12世紀に仏泉上人永救が再興したことが同縁起に記される。"
+    },
+    {
+     "type": "fact",
+     "text": "本堂・三門、観音菩薩と梵天・帝釈天の三像は国の重要文化財。"
+    }
+   ],
+   "highlights": [
+    "滝山寺鬼まつり",
+    "観音菩薩・梵天・帝釈天の三像"
+   ],
+   "people": [
+    "役小角",
+    "永救"
+   ],
+   "visit": {
+    "hours": null,
+    "fee": null,
+    "checkedAt": null,
+    "source": null
+   },
+   "official": null,
+   "sources": [
+    {
+     "title": "Wikipedia「滝山寺」",
+     "url": "https://ja.wikipedia.org/wiki/%E6%BB%9D%E5%B1%B1%E5%AF%BA"
+    }
+   ],
+   "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Takisan-ji_Temple_Hondou%2C_Yamagomori_Taki-cho_Okazaki_2022.jpg/960px-Takisan-ji_Temple_Hondou%2C_Yamagomori_Taki-cho_Okazaki_2022.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Takisan-ji_Temple_Hondou,_Yamagomori_Taki-cho_Okazaki_2022.jpg",
+    "author": "Tomio344456",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+   }
+  },
+  {
+   "id": "okazaki-iwazu",
+   "name": "岩津天満宮",
+   "kana": "いわづてんまんぐう",
+   "category": "shrine",
+   "country": "JP",
+   "pref": "愛知県",
+   "city": "岡崎市",
+   "address": "愛知県岡崎市岩津町字東山53",
+   "lat": 35.005278,
+   "lng": 137.176667,
+   "locationApprox": false,
+   "era": {
+    "year": 1759,
+    "label": "宝暦9年(1759)創建",
+    "certainty": "fact"
+   },
+   "history": [
+    {
+     "type": "fact",
+     "text": "宝暦9年(1759)、信光明寺の一誉上人が鎌倉・荏柄天神の分霊を迎えた。"
+    },
+    {
+     "type": "legend",
+     "text": "霊夢によって現在地の東山に社殿を造営したという。"
+    },
+    {
+     "type": "fact",
+     "text": "1879年の火災で焼失後、人造石(長七たたき)の発明で知られる碧南の実業家・服部長七が復興に尽くした。"
+    }
+   ],
+   "highlights": [
+    "学問の神・菅原道真",
+    "碧南の服部長七とのつながり"
+   ],
+   "people": [
+    "菅原道真",
+    "服部長七"
+   ],
+   "visit": {
+    "hours": null,
+    "fee": null,
+    "checkedAt": null,
+    "source": null
+   },
+   "official": null,
+   "sources": [
+    {
+     "title": "Wikipedia「岩津天満宮」",
+     "url": "https://ja.wikipedia.org/wiki/%E5%B2%A9%E6%B4%A5%E5%A4%A9%E6%BA%80%E5%AE%AE"
+    }
+   ],
+   "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Iwazu_Temman-gu_Shrine_Haiden%2C_Iwazu-cho_Okazaki_2019.jpg/960px-Iwazu_Temman-gu_Shrine_Haiden%2C_Iwazu-cho_Okazaki_2019.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Iwazu_Temman-gu_Shrine_Haiden,_Iwazu-cho_Okazaki_2019.jpg",
+    "author": "Tomio344456",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+   }
+  },
+  {
+   "id": "okazaki-honda",
+   "name": "旧本多忠次邸",
+   "kana": "きゅうほんだただつぐてい",
+   "category": "building",
+   "country": "JP",
+   "pref": "愛知県",
+   "city": "岡崎市",
+   "address": "愛知県岡崎市欠町字足延40-1",
+   "lat": 34.952778,
+   "lng": 137.190361,
+   "locationApprox": false,
+   "era": {
+    "year": 1932,
+    "label": "昭和7年(1932)竣工",
+    "certainty": "fact"
+   },
+   "history": [
+    {
+     "type": "fact",
+     "text": "旧岡崎藩主・本多家の本多忠次が東京・世田谷に建てた邸宅を、岡崎の東公園に移したもの。"
+    },
+    {
+     "type": "fact",
+     "text": "スパニッシュ様式を基調とし、国の登録有形文化財になっている。"
+    }
+   ],
+   "highlights": [
+    "昭和初期の洋館",
+    "東公園の散策"
+   ],
+   "people": [
+    "本多忠次"
+   ],
+   "visit": {
+    "hours": null,
+    "fee": null,
+    "checkedAt": null,
+    "source": null
+   },
+   "official": null,
+   "sources": [
+    {
+     "title": "Wikipedia「旧本多忠次邸」",
+     "url": "https://ja.wikipedia.org/wiki/%E6%97%A7%E6%9C%AC%E5%A4%9A%E5%BF%A0%E6%AC%A1%E9%82%B8"
+    }
+   ],
+   "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Okazaki_City_Former_Residence_of_Honda_Tadatsugu_in_Higashi_Park%2C_Ashinobe_Kake-machi_Okazaki_2022.jpg/960px-Okazaki_City_Former_Residence_of_Honda_Tadatsugu_in_Higashi_Park%2C_Ashinobe_Kake-machi_Okazaki_2022.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Okazaki_City_Former_Residence_of_Honda_Tadatsugu_in_Higashi_Park,_Ashinobe_Kake-machi_Okazaki_2022.jpg",
+    "author": "Tomio344456",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+   }
+  },
+  {
+   "id": "okazaki-kakukyu",
+   "name": "カクキュー八丁味噌",
+   "kana": "かくきゅうはっちょうみそ",
+   "category": "industry",
+   "country": "JP",
+   "pref": "愛知県",
+   "city": "岡崎市",
+   "address": "愛知県岡崎市八丁町69",
+   "lat": 34.957577,
+   "lng": 137.152512,
+   "locationApprox": false,
+   "era": {
+    "year": 1645,
+    "label": "正保2年(1645)創業とされる",
+    "certainty": "legend"
+   },
+   "history": [
+    {
+     "type": "legend",
+     "text": "1878年に早川家が県に出した書面では、正保2年(1645)創業とされる。"
+    },
+    {
+     "type": "fact",
+     "text": "名は岡崎城から西へ八丁(約870m)の八丁村に由来する。"
+    },
+    {
+     "type": "fact",
+     "text": "代々の当主は早川久右衞門を名乗り、1901年に宮内省御用達となった。"
+    }
+   ],
+   "highlights": [
+    "城下から続く味噌蔵の町",
+    "工場見学(実施状況は公式で確認)"
+   ],
+   "people": [
+    "早川久右衞門"
+   ],
+   "visit": {
+    "hours": null,
+    "fee": null,
+    "checkedAt": null,
+    "source": null
+   },
+   "official": "https://www.kakukyu.jp/",
+   "sources": [
+    {
+     "title": "Wikipedia「カクキュー」",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%AB%E3%82%AF%E3%82%AD%E3%83%A5%E3%83%BC"
+    }
+   ],
+   "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Hatcho-Miso-Kakukyu-1.jpg/960px-Hatcho-Miso-Kakukyu-1.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Hatcho-Miso-Kakukyu-1.jpg",
+    "author": "Evelyn-rose",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+   }
+  },
+  {
+   "id": "handa-akarenga",
+   "name": "半田赤レンガ建物",
+   "kana": "はんだあかれんがたてもの",
+   "category": "industry",
+   "country": "JP",
+   "pref": "愛知県",
+   "city": "半田市",
+   "address": "愛知県半田市榎下町8番地",
+   "lat": 34.901631,
+   "lng": 136.928375,
+   "locationApprox": false,
+   "era": {
+    "year": 1898,
+    "label": "明治31年(1898)建設",
+    "certainty": "fact"
+   },
+   "history": [
+    {
+     "type": "fact",
+     "text": "1898年、丸三麦酒(カブトビール)の工場として建設。実施設計は妻木頼黄。"
+    },
+    {
+     "type": "fact",
+     "text": "1944年には中島飛行機の衣糧倉庫となり、戦後はコーンスターチ工場の倉庫に使われた。"
+    },
+    {
+     "type": "fact",
+     "text": "耐震工事を経て、2015年7月から常時公開されている。"
+    }
+   ],
+   "highlights": [
+    "カブトビールの歴史",
+    "明治の巨大な煉瓦建築"
+   ],
+   "people": [
+    "妻木頼黄"
+   ],
+   "visit": {
+    "hours": null,
+    "fee": null,
+    "checkedAt": null,
+    "source": null
+   },
+   "official": "https://handa-akarenga-tatemono.jp/",
+   "sources": [
+    {
+     "title": "Wikipedia「半田赤レンガ建物」",
+     "url": "https://ja.wikipedia.org/wiki/%E5%8D%8A%E7%94%B0%E8%B5%A4%E3%83%AC%E3%83%B3%E3%82%AC%E5%BB%BA%E7%89%A9"
+    }
+   ],
+   "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Handaakarenga.JPG/960px-Handaakarenga.JPG",
+    "page": "https://commons.wikimedia.org/wiki/File:Handaakarenga.JPG",
+    "author": "Bariston",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+   }
+  },
+  {
+   "id": "handa-nankichi",
+   "name": "新美南吉記念館",
+   "kana": "にいみなんきちきねんかん",
+   "category": "museum",
+   "country": "JP",
+   "pref": "愛知県",
+   "city": "半田市",
+   "address": "愛知県半田市岩滑（やなべ）西町1丁目10-1",
+   "lat": 34.909339,
+   "lng": 136.911203,
+   "locationApprox": false,
+   "era": {
+    "year": 1994,
+    "label": "平成6年(1994)開館",
+    "certainty": "fact"
+   },
+   "history": [
+    {
+     "type": "fact",
+     "text": "南吉の生誕80年・没後50年を記念し、1994年6月に開館した。"
+    },
+    {
+     "type": "fact",
+     "text": "『ごん狐』の舞台とされる中山の地にあり、自筆原稿や日記、作品のジオラマを展示する。"
+    }
+   ],
+   "highlights": [
+    "『ごん狐』の世界",
+    "隣接する童話の森"
+   ],
+   "people": [
+    "新美南吉"
+   ],
+   "visit": {
+    "hours": null,
+    "fee": null,
+    "checkedAt": null,
+    "source": null
+   },
+   "official": "https://www.nankichi.gr.jp/",
+   "sources": [
+    {
+     "title": "Wikipedia「新美南吉記念館」",
+     "url": "https://ja.wikipedia.org/wiki/%E6%96%B0%E7%BE%8E%E5%8D%97%E5%90%89%E8%A8%98%E5%BF%B5%E9%A4%A8"
+    }
+   ],
+   "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Niiminankichikinenkan.JPG/960px-Niiminankichikinenkan.JPG",
+    "page": "https://commons.wikimedia.org/wiki/File:Niiminankichikinenkan.JPG",
+    "author": "Bariston",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+   }
+  },
+  {
+   "id": "handa-mizkan",
+   "name": "MIZKAN MUSEUM",
+   "kana": "みつかんみゅーじあむ",
+   "category": "museum",
+   "country": "JP",
+   "pref": "愛知県",
+   "city": "半田市",
+   "address": "愛知県半田市中村町2-6",
+   "lat": 34.893003,
+   "lng": 136.934297,
+   "locationApprox": false,
+   "era": {
+    "year": 1986,
+    "label": "昭和61年(1986)「酢の里」開館",
+    "certainty": "fact"
+   },
+   "history": [
+    {
+     "type": "fact",
+     "text": "1986年に酢の博物館「酢の里」として開館し、2015年11月8日に現在の名で新たに開館した。"
+    },
+    {
+     "type": "fact",
+     "text": "江戸時代から続く酢づくりの歴史と製法を紹介する。"
+    }
+   ],
+   "highlights": [
+    "半田運河沿いの黒壁の景観",
+    "酢づくりの展示"
+   ],
+   "people": [],
+   "visit": {
+    "hours": "9:30〜17:00(最終受付15:15)/木曜・年末年始休館。見学は事前予約制",
+    "fee": "大人500円または300円(見学コースによる)",
+    "checkedAt": "2026-12-24",
+    "source": "https://www.mizkan.co.jp/mim/"
+   },
+   "official": "https://www.mizkan.co.jp/mim/",
+   "sources": [
+    {
+     "title": "Wikipedia「MIZKAN MUSEUM」",
+     "url": "https://ja.wikipedia.org/wiki/MIZKAN_MUSEUM"
+    }
+   ],
+   "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Mizkan_muesum_20250729.jpg/960px-Mizkan_muesum_20250729.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Mizkan_muesum_20250729.jpg",
+    "author": "Totti",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+   }
+  },
+  {
+   "id": "handa-canal",
+   "name": "半田運河",
+   "kana": "はんだうんが",
+   "category": "historic",
+   "country": "JP",
+   "pref": "愛知県",
+   "city": "半田市",
+   "address": "愛知県半田市中村町",
+   "lat": 34.894348,
+   "lng": 136.934219,
+   "locationApprox": true,
+   "era": {
+    "year": 1695,
+    "label": "元禄期(17世紀末)に開削",
+    "certainty": "fact"
+   },
+   "history": [
+    {
+     "type": "fact",
+     "text": "元禄8年(1695)の完成を目指した新田開発に伴って水路が掘られ、船江としたことに始まる。"
+    },
+    {
+     "type": "fact",
+     "text": "江戸から明治にかけて、酒や酢などの醸造品を江戸へ送る拠点になった。"
+    },
+    {
+     "type": "fact",
+     "text": "「かおり風景100選」に選ばれている。"
+    }
+   ],
+   "highlights": [
+    "水面に映る黒壁の蔵",
+    "酢と酒の醸造文化"
+   ],
+   "people": [],
+   "visit": {
+    "hours": null,
+    "fee": null,
+    "checkedAt": null,
+    "source": null
+   },
+   "official": null,
+   "sources": [
+    {
+     "title": "Wikipedia「半田運河」",
+     "url": "https://ja.wikipedia.org/wiki/%E5%8D%8A%E7%94%B0%E9%81%8B%E6%B2%B3"
+    }
+   ],
+   "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Handa_Canal_ac.jpg/960px-Handa_Canal_ac.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Handa_Canal_ac.jpg",
+    "author": "Asturio Cantabrio",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+   }
+  },
+  {
+   "id": "handa-nakano",
+   "name": "旧中埜家住宅",
+   "kana": "きゅうなかのけじゅうたく",
+   "category": "building",
+   "country": "JP",
+   "pref": "愛知県",
+   "city": "半田市",
+   "address": "愛知県半田市天王町1-30",
+   "lat": 34.8964,
+   "lng": 136.927181,
+   "locationApprox": false,
+   "era": {
+    "year": 1911,
+    "label": "明治44年(1911)建築",
+    "certainty": "fact"
+   },
+   "history": [
+    {
+     "type": "fact",
+     "text": "1911年、10代中埜半六の別邸として建てられた洋館。設計は鈴木禎次。"
+    },
+    {
+     "type": "fact",
+     "text": "1976年に国の重要文化財に指定された。"
+    },
+    {
+     "type": "inference",
+     "text": "ドイツの山荘を手本にしたとされる。"
+    }
+   ],
+   "highlights": [
+    "ハーフティンバーの外観"
+   ],
+   "people": [
+    "中埜半六",
+    "鈴木禎次"
+   ],
+   "visit": {
+    "hours": null,
+    "fee": null,
+    "checkedAt": null,
+    "source": null
+   },
+   "official": null,
+   "sources": [
+    {
+     "title": "Wikipedia「旧中埜家住宅」",
+     "url": "https://ja.wikipedia.org/wiki/%E6%97%A7%E4%B8%AD%E5%9F%9C%E5%AE%B6%E4%BD%8F%E5%AE%85"
+    }
+   ],
+   "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Handa_Old_Nakano_House_ac.jpg/960px-Handa_Old_Nakano_House_ac.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Handa_Old_Nakano_House_ac.jpg",
+    "author": "Asturio Cantabrio",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+   }
+  },
+  {
+   "id": "tokoname-yakimono",
+   "name": "やきもの散歩道",
+   "kana": "やきものさんぽみち",
+   "category": "industry",
+   "country": "JP",
+   "pref": "愛知県",
+   "city": "常滑市",
+   "address": "愛知県常滑市栄町",
+   "lat": 34.889309,
+   "lng": 136.84024,
+   "locationApprox": true,
+   "era": {
+    "year": 1972,
+    "label": "昭和47年(1972)ごろ成立",
+    "certainty": "fact"
+   },
+   "history": [
+    {
+     "type": "fact",
+     "text": "日本六古窯の一つ、常滑の窯業の町並みをめぐる約1.5kmの散策コース。1972年ごろ自然に生まれた。"
+    },
+    {
+     "type": "fact",
+     "text": "登窯や煉瓦煙突、黒い板壁の工場など、昭和中期以前の窯業施設が残る。"
+    }
+   ],
+   "highlights": [
+    "土管坂",
+    "登窯と煉瓦煙突"
+   ],
+   "people": [],
+   "visit": {
+    "hours": null,
+    "fee": null,
+    "checkedAt": null,
+    "source": null
+   },
+   "official": "http://tokonamesanpo.jp/",
+   "sources": [
+    {
+     "title": "Wikipedia「やきもの散歩道」",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%84%E3%81%8D%E3%82%82%E3%81%AE%E6%95%A3%E6%AD%A9%E9%81%93"
+    }
+   ],
+   "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Yakimonosanpomichi17.JPG/960px-Yakimonosanpomichi17.JPG",
+    "page": "https://commons.wikimedia.org/wiki/File:Yakimonosanpomichi17.JPG",
+    "author": "Bariston",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+   }
+  },
+  {
+   "id": "tokoname-inax",
+   "name": "INAXライブミュージアム",
+   "kana": "いなっくすらいぶみゅーじあむ",
+   "category": "museum",
+   "country": "JP",
+   "pref": "愛知県",
+   "city": "常滑市",
+   "address": "愛知県常滑市奥栄町1-130",
+   "lat": 34.881178,
+   "lng": 136.848703,
+   "locationApprox": false,
+   "era": {
+    "year": 2006,
+    "label": "平成18年(2006)全館開館",
+    "certainty": "fact"
+   },
+   "history": [
+    {
+     "type": "fact",
+     "text": "LIXILが運営する、土とやきものの企業博物館。2006年に全館が開館した。"
+    },
+    {
+     "type": "fact",
+     "text": "1921年築の「窯のある広場・資料館」は、煙突とともに国の登録有形文化財。"
+    }
+   ],
+   "highlights": [
+    "大正時代の大きな石炭窯",
+    "2025年開設の「トイレの文化館」"
+   ],
+   "people": [],
+   "visit": {
+    "hours": "10:00〜17:00/水曜(祝日は開館)・年末年始休館",
+    "fee": null,
+    "checkedAt": "2026-12-24",
+    "source": "https://livingculture.lixil.com/ilm/"
+   },
+   "official": "https://livingculture.lixil.com/ilm/",
+   "sources": [
+    {
+     "title": "Wikipedia「INAXライブミュージアム」",
+     "url": "https://ja.wikipedia.org/wiki/INAX%E3%83%A9%E3%82%A4%E3%83%96%E3%83%9F%E3%83%A5%E3%83%BC%E3%82%B8%E3%82%A2%E3%83%A0"
+    }
+   ],
+   "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Inaxlivemuseum_2010.jpg/960px-Inaxlivemuseum_2010.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Inaxlivemuseum_2010.jpg",
+    "author": "Wiiii",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+   }
+  },
+  {
+   "id": "tokoname-tounomori",
+   "name": "とこなめ陶の森",
+   "kana": "とこなめとうのもり",
+   "category": "museum",
+   "country": "JP",
+   "pref": "愛知県",
+   "city": "常滑市",
+   "address": "愛知県常滑市瀬木町4丁目203",
+   "lat": 34.886833,
+   "lng": 136.850556,
+   "locationApprox": false,
+   "era": {
+    "year": 2012,
+    "label": "平成24年(2012)開館",
+    "certainty": "fact"
+   },
+   "history": [
+    {
+     "type": "fact",
+     "text": "民俗資料館と陶芸研究所を統合し、2012年に開館した。"
+    },
+    {
+     "type": "fact",
+     "text": "前身の陶芸研究所は、伊奈製陶の創業者・伊奈長三郎の寄付をもとに1961年に開かれた。"
+    }
+   ],
+   "highlights": [
+    "常滑焼の歴史資料",
+    "陶芸研究所の建物"
+   ],
+   "people": [
+    "伊奈長三郎",
+    "谷川徹三"
+   ],
+   "visit": {
+    "hours": "9:00〜17:00/月曜(祝日の場合は翌日)・年末年始休館",
+    "fee": null,
+    "checkedAt": "2026-12-24",
+    "source": "https://www.tokoname-tounomori.jp/"
+   },
+   "official": "https://www.tokoname-tounomori.jp/",
+   "sources": [
+    {
+     "title": "Wikipedia「とこなめ陶の森」",
+     "url": "https://ja.wikipedia.org/wiki/%E3%81%A8%E3%81%93%E3%81%AA%E3%82%81%E9%99%B6%E3%81%AE%E6%A3%AE"
+    }
+   ],
+   "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Tokoname_Tounomori_Museum_ac_%282%29.jpg/960px-Tokoname_Tounomori_Museum_ac_%282%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Tokoname_Tounomori_Museum_ac_(2).jpg",
+    "author": "Asturio Cantabrio",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+   }
+  },
+  {
+   "id": "tokoname-daizenin",
+   "name": "大善院",
+   "kana": "だいぜんいん",
+   "category": "temple",
+   "country": "JP",
+   "pref": "愛知県",
+   "city": "常滑市",
+   "address": "愛知県常滑市奥条5丁目20",
+   "lat": 34.885167,
+   "lng": 136.848472,
+   "locationApprox": false,
+   "era": {
+    "year": null,
+    "label": "創建年不詳",
+    "certainty": "unknown"
+   },
+   "history": [
+    {
+     "type": "legend",
+     "text": "空海が弘仁年間に訪れ、弘法大師像と霊水を残したと伝わる。"
+    },
+    {
+     "type": "fact",
+     "text": "文明元年(1469)、初代常滑城主の水野忠綱が十一面観音を造立した。"
+    },
+    {
+     "type": "fact",
+     "text": "知多四国霊場の63番札所。"
+    }
+   ],
+   "highlights": [
+    "大善院のイブキ",
+    "画家・橋本関雪のアトリエを移した観音堂"
+   ],
+   "people": [
+    "空海",
+    "水野忠綱",
+    "橋本関雪"
+   ],
+   "visit": {
+    "hours": null,
+    "fee": null,
+    "checkedAt": null,
+    "source": null
+   },
+   "official": null,
+   "sources": [
+    {
+     "title": "Wikipedia「大善院 (常滑市)」",
+     "url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E5%96%84%E9%99%A2_%28%E5%B8%B8%E6%BB%91%E5%B8%82%29"
+    }
+   ],
+   "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Daizen-in_Tokoname_ac_%286%29.jpg/960px-Daizen-in_Tokoname_ac_%286%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Daizen-in_Tokoname_ac_(6).jpg",
+    "author": "Asturio Cantabrio",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+   }
+  },
+  {
+   "id": "tokoname-ono",
+   "name": "大野城跡(城山公園)",
+   "kana": "おおのじょうあと",
+   "category": "historic",
+   "country": "JP",
+   "pref": "愛知県",
+   "city": "常滑市",
+   "address": "愛知県常滑市金山",
+   "lat": 34.9285,
+   "lng": 136.833694,
+   "locationApprox": false,
+   "era": {
+    "year": 1350,
+    "label": "観応年間(1350年ごろ)築城",
+    "certainty": "fact"
+   },
+   "history": [
+    {
+     "type": "fact",
+     "text": "観応年間に知多半島へ進出した一色氏が、伊勢湾の海運を押さえるために築いた。"
+    },
+    {
+     "type": "fact",
+     "text": "のちに佐治氏が四代にわたって治めた。お江(崇源院)が最初に嫁いだ佐治一成の城でもある。"
+    },
+    {
+     "type": "fact",
+     "text": "展望台は角櫓の形をしているが、当時の建物の復元ではない。"
+    }
+   ],
+   "highlights": [
+    "伊勢湾を望む展望台",
+    "お江ゆかりの城"
+   ],
+   "people": [
+    "お江(崇源院)",
+    "佐治一成",
+    "織田長益"
+   ],
+   "visit": {
+    "hours": null,
+    "fee": null,
+    "checkedAt": null,
+    "source": null
+   },
+   "official": null,
+   "sources": [
+    {
+     "title": "Wikipedia「大野城 (尾張国知多郡)」",
+     "url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E9%87%8E%E5%9F%8E_%28%E5%B0%BE%E5%BC%B5%E5%9B%BD%E7%9F%A5%E5%A4%9A%E9%83%A1%29"
+    }
+   ],
+   "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Ohnojo2.jpg/960px-Ohnojo2.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Ohnojo2.jpg",
+    "author": "Bariston",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+   }
+  },
+  {
+   "id": "tokoname-morita",
+   "name": "盛田味の館",
+   "kana": "もりたあじのやかた",
+   "category": "museum",
+   "country": "JP",
+   "pref": "愛知県",
+   "city": "常滑市",
+   "address": "愛知県常滑市小鈴谷字脇浜10番地",
+   "lat": 34.827361,
+   "lng": 136.866111,
+   "locationApprox": false,
+   "era": {
+    "year": 1990,
+    "label": "平成2年(1990)開館",
+    "certainty": "fact"
+   },
+   "history": [
+    {
+     "type": "fact",
+     "text": "江戸時代の醸造蔵を改装して1990年に開いた、醸造元・盛田の企業博物館。"
+    },
+    {
+     "type": "fact",
+     "text": "盛田家15代当主で、ソニー創業者の一人である盛田昭夫の常設展がある。"
+    }
+   ],
+   "highlights": [
+    "江戸時代の醸造蔵",
+    "盛田昭夫の展示"
+   ],
+   "people": [
+    "盛田昭夫"
+   ],
+   "visit": {
+    "hours": "10:00〜16:00/火・水曜休館(ほか臨時休館あり)",
+    "fee": null,
+    "checkedAt": "2026-12-24",
+    "source": "https://morita.moritakk.com/yakata/"
+   },
+   "official": "https://morita.moritakk.com/yakata/",
+   "sources": [
+    {
+     "title": "Wikipedia「盛田味の館」",
+     "url": "https://ja.wikipedia.org/wiki/%E7%9B%9B%E7%94%B0%E5%91%B3%E3%81%AE%E9%A4%A8"
+    }
+   ],
+   "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Moritaaji1.jpg/960px-Moritaaji1.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Moritaaji1.jpg",
+    "author": "Bariston",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+   }
+  },
+  {
+   "id": "nishio-castle",
+   "name": "西尾城跡(西尾市歴史公園)",
+   "kana": "にしおじょうあと",
+   "category": "historic",
+   "country": "JP",
+   "pref": "愛知県",
+   "city": "西尾市",
+   "address": "愛知県西尾市錦城町",
+   "lat": 34.866111,
+   "lng": 137.0475,
+   "locationApprox": false,
+   "era": {
+    "year": null,
+    "label": "伝・足利義氏の築城(鎌倉時代)",
+    "certainty": "legend"
+   },
+   "history": [
+    {
+     "type": "legend",
+     "text": "三河国守護となった足利義氏が築いた西条城が始まりと伝わる。"
+    },
+    {
+     "type": "fact",
+     "text": "1585年に酒井重忠が東の丸や堀、櫓、天守などを整え、1590年からは田中吉政が三の丸を広げた。"
+    }
+   ],
+   "highlights": [
+    "城下町・西尾の中心",
+    "天守が本丸ではなく二の丸にあった城"
+   ],
+   "people": [
+    "足利義氏",
+    "酒井重忠",
+    "田中吉政"
+   ],
+   "visit": {
+    "hours": null,
+    "fee": null,
+    "checkedAt": null,
+    "source": null
+   },
+   "official": null,
+   "sources": [
+    {
+     "title": "Wikipedia「西尾城」",
+     "url": "https://ja.wikipedia.org/wiki/%E8%A5%BF%E5%B0%BE%E5%9F%8E"
+    }
+   ],
+   "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Nishio_Castle.jpg/960px-Nishio_Castle.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Nishio_Castle.jpg",
+    "author": "Bariston",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+   }
+  },
+  {
+   "id": "nishio-iwase",
+   "name": "西尾市岩瀬文庫",
+   "kana": "にしおしいわせぶんこ",
+   "category": "museum",
+   "country": "JP",
+   "pref": "愛知県",
+   "city": "西尾市",
+   "address": "愛知県西尾市亀沢町480",
+   "lat": 34.874389,
+   "lng": 137.053861,
+   "locationApprox": false,
+   "era": {
+    "year": 1908,
+    "label": "明治41年(1908)開館",
+    "certainty": "fact"
+   },
+   "history": [
+    {
+     "type": "fact",
+     "text": "西尾の実業家・岩瀬弥助が1908年に私立図書館として創設した。"
+    },
+    {
+     "type": "fact",
+     "text": "1955年に市が約10万冊の蔵書を買い取り、2003年に古書の博物館として開館した。"
+    }
+   ],
+   "highlights": [
+    "古典籍の博物館",
+    "大正期の煉瓦造書庫"
+   ],
+   "people": [
+    "岩瀬弥助"
+   ],
+   "visit": {
+    "hours": "9:00〜17:00。休館日は公式カレンダーで確認",
+    "fee": null,
+    "checkedAt": "2026-12-24",
+    "source": "https://iwasebunko.jp/"
+   },
+   "official": "https://iwasebunko.jp/",
+   "sources": [
+    {
+     "title": "Wikipedia「西尾市岩瀬文庫」",
+     "url": "https://ja.wikipedia.org/wiki/%E8%A5%BF%E5%B0%BE%E5%B8%82%E5%B2%A9%E7%80%AC%E6%96%87%E5%BA%AB"
+    }
+   ],
+   "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Iwase_bunko.jpg/960px-Iwase_bunko.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Iwase_bunko.jpg",
+    "author": "Bariston",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+   }
+  },
+  {
+   "id": "nishio-kezoji",
+   "name": "華蔵寺",
+   "kana": "けぞうじ",
+   "category": "temple",
+   "country": "JP",
+   "pref": "愛知県",
+   "city": "西尾市",
+   "address": "愛知県西尾市吉良町岡山山王山59",
+   "lat": 34.84275,
+   "lng": 137.0815,
+   "locationApprox": false,
+   "era": {
+    "year": 1600,
+    "label": "慶長5年(1600)創建",
+    "certainty": "fact"
+   },
+   "history": [
+    {
+     "type": "fact",
+     "text": "旗本として吉良家を再興した吉良義定が、父・義安の菩提を弔うために創建した。"
+    },
+    {
+     "type": "fact",
+     "text": "忠臣蔵で知られる吉良上野介義央の50歳のときの木像がある。"
+    },
+    {
+     "type": "fact",
+     "text": "絵師・池大雅がたびたび訪れ、襖絵や扁額を残した。"
+    }
+   ],
+   "highlights": [
+    "吉良家6代の墓所",
+    "池大雅の作品"
+   ],
+   "people": [
+    "吉良義央",
+    "吉良義定",
+    "池大雅"
+   ],
+   "visit": {
+    "hours": null,
+    "fee": null,
+    "checkedAt": null,
+    "source": null
+   },
+   "official": null,
+   "sources": [
+    {
+     "title": "Wikipedia「華蔵寺 (西尾市)」",
+     "url": "https://ja.wikipedia.org/wiki/%E8%8F%AF%E8%94%B5%E5%AF%BA_%28%E8%A5%BF%E5%B0%BE%E5%B8%82%29"
+    }
+   ],
+   "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Kezouji1.jpg/960px-Kezouji1.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Kezouji1.jpg",
+    "author": "Bariston",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+   }
+  },
+  {
+   "id": "nishio-konrenji",
+   "name": "金蓮寺",
+   "kana": "こんれんじ",
+   "category": "temple",
+   "country": "JP",
+   "pref": "愛知県",
+   "city": "西尾市",
+   "address": "愛知県西尾市吉良町饗庭七度ヶ入1",
+   "lat": 34.809315,
+   "lng": 137.072956,
+   "locationApprox": false,
+   "era": {
+    "year": null,
+    "label": "創建年不詳",
+    "certainty": "unknown"
+   },
+   "history": [
+    {
+     "type": "legend",
+     "text": "真言宗寺院の子院だったものを、暦応3年(1340)に足利尊氏が現在地へ移したという。"
+    },
+    {
+     "type": "fact",
+     "text": "弥陀堂は国宝。寛政年間に曹洞宗へ改められた。"
+    }
+   ],
+   "highlights": [
+    "国宝・弥陀堂"
+   ],
+   "people": [
+    "足利尊氏"
+   ],
+   "visit": {
+    "hours": null,
+    "fee": null,
+    "checkedAt": null,
+    "source": null
+   },
+   "official": null,
+   "sources": [
+    {
+     "title": "Wikipedia「金蓮寺 (西尾市)」",
+     "url": "https://ja.wikipedia.org/wiki/%E9%87%91%E8%93%AE%E5%AF%BA_%28%E8%A5%BF%E5%B0%BE%E5%B8%82%29"
+    }
+   ],
+   "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Konrenji2.jpg/960px-Konrenji2.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Konrenji2.jpg",
+    "author": "Bariston",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+   }
+  },
+  {
+   "id": "nishio-jissoji",
+   "name": "実相寺",
+   "kana": "じっそうじ",
+   "category": "temple",
+   "country": "JP",
+   "pref": "愛知県",
+   "city": "西尾市",
+   "address": "愛知県西尾市上町下屋敷15",
+   "lat": 34.876417,
+   "lng": 137.036333,
+   "locationApprox": false,
+   "era": {
+    "year": 1271,
+    "label": "文永8年(1271)創建",
+    "certainty": "fact"
+   },
+   "history": [
+    {
+     "type": "fact",
+     "text": "吉良満氏が、東福寺の円爾(聖一国師)を迎えて創建した吉良氏の菩提寺。"
+    },
+    {
+     "type": "fact",
+     "text": "永禄3年(1560)に織田信長の兵火で多くの堂を失い、鳥居元忠が再建に尽くした。"
+    }
+   ],
+   "highlights": [
+    "慶長8年(1603)再建の方丈",
+    "4月の花祭り「おしゃかさん」"
+   ],
+   "people": [
+    "吉良満氏",
+    "円爾",
+    "鳥居元忠"
+   ],
+   "visit": {
+    "hours": null,
+    "fee": null,
+    "checkedAt": null,
+    "source": null
+   },
+   "official": null,
+   "sources": [
+    {
+     "title": "Wikipedia「実相寺 (西尾市)」",
+     "url": "https://ja.wikipedia.org/wiki/%E5%AE%9F%E7%9B%B8%E5%AF%BA_%28%E8%A5%BF%E5%B0%BE%E5%B8%82%29"
+    }
+   ],
+   "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Jisso-ji_shakado_ac_%281%29.jpg/960px-Jisso-ji_shakado_ac_%281%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Jisso-ji_shakado_ac_(1).jpg",
+    "author": "Asturio Cantabrio",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+   }
+  },
+  {
+   "id": "nishio-sakushima",
+   "name": "佐久島",
+   "kana": "さくしま",
+   "category": "nature",
+   "country": "JP",
+   "pref": "愛知県",
+   "city": "西尾市",
+   "address": "愛知県西尾市一色町佐久島",
+   "lat": 34.729167,
+   "lng": 137.041667,
+   "locationApprox": false,
+   "era": {
+    "year": null,
+    "label": "―",
+    "certainty": "unknown"
+   },
+   "history": [
+    {
+     "type": "fact",
+     "text": "三河湾のほぼ中央にある離島。面積1.81km²で、三河湾の離島では最も大きい。"
+    },
+    {
+     "type": "fact",
+     "text": "全域が三河湾国定公園に含まれ、丘にはヤブツバキやサザンカが植えられている。"
+    }
+   ],
+   "highlights": [
+    "東西二つの集落",
+    "堤防でつながる筒島と大島"
+   ],
+   "people": [],
+   "visit": {
+    "hours": null,
+    "fee": null,
+    "checkedAt": null,
+    "source": null
+   },
+   "official": null,
+   "sources": [
+    {
+     "title": "Wikipedia「佐久島」",
+     "url": "https://ja.wikipedia.org/wiki/%E4%BD%90%E4%B9%85%E5%B3%B6"
+    }
+   ],
+   "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Sakushima_aerial_photograph.jpg/960px-Sakushima_aerial_photograph.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Sakushima_aerial_photograph.jpg",
+    "author": "国土交通省",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
+   }
+  },
+  {
+   "id": "nishio-hazu",
+   "name": "幡頭神社",
+   "kana": "はずじんじゃ",
+   "category": "shrine",
+   "country": "JP",
+   "pref": "愛知県",
+   "city": "西尾市",
+   "address": "愛知県西尾市吉良町宮崎前留谷60-1",
+   "lat": 34.778111,
+   "lng": 137.087472,
+   "locationApprox": false,
+   "era": {
+    "year": 702,
+    "label": "伝・大宝2年(702)社殿建立",
+    "certainty": "legend"
+   },
+   "history": [
+    {
+     "type": "legend",
+     "text": "日本武尊の東征に従い、帰途の海で亡くなった建稲種命の遺骸が宮崎の海岸に流れ着き、村人が祀ったという。"
+    },
+    {
+     "type": "fact",
+     "text": "『延喜式』に載る式内社。天正8年(1580)に再建された本殿は国の重要文化財。"
+    }
+   ],
+   "highlights": [
+    "桃山時代の本殿(重要文化財)",
+    "三河湾を望む岬"
+   ],
+   "people": [
+    "建稲種命",
+    "日本武尊"
+   ],
+   "visit": {
+    "hours": null,
+    "fee": null,
+    "checkedAt": null,
+    "source": null
+   },
+   "official": null,
+   "sources": [
+    {
+     "title": "Wikipedia「幡頭神社」",
+     "url": "https://ja.wikipedia.org/wiki/%E5%B9%A1%E9%A0%AD%E7%A5%9E%E7%A4%BE"
+    }
+   ],
+   "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Hazu_shrine1.jpg/960px-Hazu_shrine1.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Hazu_shrine1.jpg",
+    "author": "Bariston",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+   }
+  },
+  {
+   "id": "toyota-art",
+   "name": "豊田市美術館",
+   "kana": "とよたしびじゅつかん",
+   "category": "museum",
+   "country": "JP",
+   "pref": "愛知県",
+   "city": "豊田市",
+   "address": "愛知県豊田市小坂本町8-5-1",
+   "lat": 35.0802,
+   "lng": 137.152,
+   "locationApprox": false,
+   "era": {
+    "year": 1995,
+    "label": "平成7年(1995)開館",
+    "certainty": "fact"
+   },
+   "history": [
+    {
+     "type": "fact",
+     "text": "1995年開館。挙母城(七州城)のあった高台に建ち、建物は谷口吉生の設計。"
+    },
+    {
+     "type": "fact",
+     "text": "2024年4月、隣に豊田市博物館が開館した。"
+    }
+   ],
+   "highlights": [
+    "谷口吉生の建築",
+    "漆芸家・髙橋節郎の作品館"
+   ],
+   "people": [
+    "谷口吉生",
+    "髙橋節郎"
+   ],
+   "visit": {
+    "hours": "10:00〜17:30(入場は17:00まで)/月曜休館(祝日を除く)",
+    "fee": null,
+    "checkedAt": "2026-12-24",
+    "source": "https://www.museum.toyota.aichi.jp"
+   },
+   "official": "https://www.museum.toyota.aichi.jp",
+   "sources": [
+    {
+     "title": "Wikipedia「豊田市美術館」",
+     "url": "https://ja.wikipedia.org/wiki/%E8%B1%8A%E7%94%B0%E5%B8%82%E7%BE%8E%E8%A1%93%E9%A4%A8"
+    }
+   ],
+   "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Toyota_Municipal_Museum_of_Art%2C_Kozakahon-machi_Toyota_2012.JPG/960px-Toyota_Municipal_Museum_of_Art%2C_Kozakahon-machi_Toyota_2012.JPG",
+    "page": "https://commons.wikimedia.org/wiki/File:Toyota_Municipal_Museum_of_Art,_Kozakahon-machi_Toyota_2012.JPG",
+    "author": "Tomio344456",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+   }
+  },
+  {
+   "id": "toyota-matsudaira",
+   "name": "松平郷・松平東照宮",
+   "kana": "まつだいらごう・まつだいらとうしょうぐう",
+   "category": "shrine",
+   "country": "JP",
+   "pref": "愛知県",
+   "city": "豊田市",
+   "address": "愛知県豊田市松平町赤原13",
+   "lat": 35.053154,
+   "lng": 137.259003,
+   "locationApprox": false,
+   "era": {
+    "year": null,
+    "label": "創建年は未確認",
+    "certainty": "unknown"
+   },
+   "history": [
+    {
+     "type": "fact",
+     "text": "徳川将軍家の祖・松平氏の発祥地。館跡や城跡は「松平氏遺跡」として国の史跡に指定されている。"
+    },
+    {
+     "type": "legend",
+     "text": "時宗の僧だった徳阿弥が松平家の婿となり、親氏と名乗って家を継いだという。"
+    },
+    {
+     "type": "inference",
+     "text": "この系譜は後世に作られたもので近年の研究では否定的に見られ、親氏の実在にも疑問が示されている。"
+    }
+   ],
+   "highlights": [
+    "松平氏発祥の里",
+    "高月院とあわせた散策"
+   ],
+   "people": [
+    "松平親氏",
+    "徳川家康"
+   ],
+   "visit": {
+    "hours": null,
+    "fee": null,
+    "checkedAt": null,
+    "source": null
+   },
+   "official": "http://www.matsudairagou.jp",
+   "sources": [
+    {
+     "title": "Wikipedia「松平郷」",
+     "url": "https://ja.wikipedia.org/wiki/%E6%9D%BE%E5%B9%B3%E9%83%B7"
+    }
+   ],
+   "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Matsudaira-T%C3%B4sh%C3%B4-g%C3%BB_Shint%C3%B4_Shrine_-_Haiden_Sanctuary.jpg/960px-Matsudaira-T%C3%B4sh%C3%B4-g%C3%BB_Shint%C3%B4_Shrine_-_Haiden_Sanctuary.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Matsudaira-T%C3%B4sh%C3%B4-g%C3%BB_Shint%C3%B4_Shrine_-_Haiden_Sanctuary.jpg",
+    "author": "Yanajin33",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+   }
+  },
+  {
+   "id": "toyota-kogetsuin",
+   "name": "高月院",
+   "kana": "こうげついん",
+   "category": "temple",
+   "country": "JP",
+   "pref": "愛知県",
+   "city": "豊田市",
+   "address": "愛知県豊田市松平町寒ケ入44番地",
+   "lat": 35.050661,
+   "lng": 137.264317,
+   "locationApprox": false,
+   "era": {
+    "year": 1367,
+    "label": "貞治6年(1367)創建とされる",
+    "certainty": "legend"
+   },
+   "history": [
+    {
+     "type": "legend",
+     "text": "貞治6年(1367)、在原信重が見誉寛立を開山として開いたとされる。"
+    },
+    {
+     "type": "inference",
+     "text": "近隣の同系寺院に比べ、開創の経緯はやや不明瞭とされる。"
+    },
+    {
+     "type": "fact",
+     "text": "松平氏の最初の菩提寺で、境内は国の史跡「松平氏遺跡」の一部。"
+    }
+   ],
+   "highlights": [
+    "松平氏の墓所",
+    "山あいの静かな参道"
+   ],
+   "people": [
+    "在原信重",
+    "松平親氏"
+   ],
+   "visit": {
+    "hours": null,
+    "fee": null,
+    "checkedAt": null,
+    "source": null
+   },
+   "official": null,
+   "sources": [
+    {
+     "title": "Wikipedia「高月院」",
+     "url": "https://ja.wikipedia.org/wiki/%E9%AB%98%E6%9C%88%E9%99%A2"
+    }
+   ],
+   "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Kogetsu-in_Temple_Hondou%2C_Matsudaira-cho_Toyota_2019.jpg/960px-Kogetsu-in_Temple_Hondou%2C_Matsudaira-cho_Toyota_2019.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Kogetsu-in_Temple_Hondou,_Matsudaira-cho_Toyota_2019.jpg",
+    "author": "Tomio344456",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+   }
+  },
+  {
+   "id": "toyota-korankei",
+   "name": "香嵐渓",
+   "kana": "こうらんけい",
+   "category": "nature",
+   "country": "JP",
+   "pref": "愛知県",
+   "city": "豊田市",
+   "address": "愛知県豊田市足助町",
+   "lat": 35.131842,
+   "lng": 137.313369,
+   "locationApprox": false,
+   "era": {
+    "year": 1634,
+    "label": "寛永11年(1634)植樹とされる",
+    "certainty": "legend"
+   },
+   "history": [
+    {
+     "type": "legend",
+     "text": "寛永11年(1634)、香積寺の三栄和尚が参道にカエデやスギを植えたのが始まりとされる。"
+    },
+    {
+     "type": "fact",
+     "text": "その後、地元の人々がカエデを植え足して現在の姿になった。"
+    }
+   ],
+   "highlights": [
+    "紅葉と待月橋",
+    "春のカタクリ"
+   ],
+   "people": [
+    "三栄和尚"
+   ],
+   "visit": {
+    "hours": null,
+    "fee": null,
+    "checkedAt": null,
+    "source": null
+   },
+   "official": null,
+   "sources": [
+    {
+     "title": "Wikipedia「香嵐渓」",
+     "url": "https://ja.wikipedia.org/wiki/%E9%A6%99%E5%B5%90%E6%B8%93"
+    }
+   ],
+   "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/K%C5%8Drankei.jpg/960px-K%C5%8Drankei.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:K%C5%8Drankei.jpg",
+    "author": "Bariston",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+   }
+  },
+  {
+   "id": "toyota-asuke",
+   "name": "足助の町並み",
+   "kana": "あすけのまちなみ",
+   "category": "historic",
+   "country": "JP",
+   "pref": "愛知県",
+   "city": "豊田市",
+   "address": "愛知県豊田市足助町",
+   "lat": 35.13439,
+   "lng": 137.31194,
+   "locationApprox": false,
+   "era": {
+    "year": null,
+    "label": "―",
+    "certainty": "unknown"
+   },
+   "history": [
+    {
+     "type": "fact",
+     "text": "三州街道(塩の道)の宿場として栄えた、奥三河の主要な町の一つ。"
+    },
+    {
+     "type": "fact",
+     "text": "平安時代末期、浦野重長がこの地に住み足助氏を称した。"
+    }
+   ],
+   "highlights": [
+    "塩の道の宿場",
+    "香嵐渓とあわせた散策"
+   ],
+   "people": [
+    "足助重長"
+   ],
+   "visit": {
+    "hours": null,
+    "fee": null,
+    "checkedAt": null,
+    "source": null
+   },
+   "official": null,
+   "sources": [
+    {
+     "title": "Wikipedia「足助町」",
+     "url": "https://ja.wikipedia.org/wiki/%E8%B6%B3%E5%8A%A9%E7%94%BA"
+    }
+   ],
+   "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/K%C5%8Drankei.jpg/960px-K%C5%8Drankei.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:K%C5%8Drankei.jpg",
+    "author": "Bariston",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+   }
+  },
+  {
+   "id": "toyota-sanage",
+   "name": "猿投神社",
+   "kana": "さなげじんじゃ",
+   "category": "shrine",
+   "country": "JP",
+   "pref": "愛知県",
+   "city": "豊田市",
+   "address": "愛知県豊田市猿投町大城5",
+   "lat": 35.175283,
+   "lng": 137.177461,
+   "locationApprox": false,
+   "era": {
+    "year": null,
+    "label": "伝・仲哀天皇元年創建",
+    "certainty": "legend"
+   },
+   "history": [
+    {
+     "type": "legend",
+     "text": "社伝では仲哀天皇元年の創建。祭神の大碓命は猿投山で蛇の毒により亡くなったと伝わる。"
+    },
+    {
+     "type": "fact",
+     "text": "国史の初見は仁寿元年(851)。三河国の三宮とされた式内社。"
+    },
+    {
+     "type": "inference",
+     "text": "大碓命が主祭神とされたのは近世以降で、もとは猿投山の神を祀ったとみられる。"
+    }
+   ],
+   "highlights": [
+    "10月の猿投祭りと棒の手",
+    "猿投山の登山口"
+   ],
+   "people": [
+    "大碓命",
+    "景行天皇"
+   ],
+   "visit": {
+    "hours": null,
+    "fee": null,
+    "checkedAt": null,
+    "source": null
+   },
+   "official": null,
+   "sources": [
+    {
+     "title": "Wikipedia「猿投神社」",
+     "url": "https://ja.wikipedia.org/wiki/%E7%8C%BF%E6%8A%95%E7%A5%9E%E7%A4%BE"
+    }
+   ],
+   "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Sanage_Jinja_Shrine_Keidai%2C_Sanage-cho_Toyota_2019.jpg/960px-Sanage_Jinja_Shrine_Keidai%2C_Sanage-cho_Toyota_2019.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Sanage_Jinja_Shrine_Keidai,_Sanage-cho_Toyota_2019.jpg",
+    "author": "Tomio344456",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+   }
+  },
+  {
+   "id": "toyohashi-yoshida",
+   "name": "吉田城跡(豊橋公園)",
+   "kana": "よしだじょうあと",
+   "category": "historic",
+   "country": "JP",
+   "pref": "愛知県",
+   "city": "豊橋市",
+   "address": "愛知県豊橋市今橋町",
+   "lat": 34.770147,
+   "lng": 137.39335,
+   "locationApprox": false,
+   "era": {
+    "year": 1505,
+    "label": "永正2年(1505)築城とされる",
+    "certainty": "fact"
+   },
+   "history": [
+    {
+     "type": "fact",
+     "text": "永正2年(1505)、今川氏親の命で牧野古白が築城したとされる。当初は今橋城と呼ばれた。"
+    },
+    {
+     "type": "fact",
+     "text": "牧野氏・戸田氏・松平氏・今川氏が争った東三河の要地で、江戸時代は吉田藩の政庁。"
+    }
+   ],
+   "highlights": [
+    "豊川に臨む城跡",
+    "豊橋公園の散策"
+   ],
+   "people": [
+    "牧野古白",
+    "今川氏親",
+    "松平清康"
+   ],
+   "visit": {
+    "hours": null,
+    "fee": null,
+    "checkedAt": null,
+    "source": null
+   },
+   "official": null,
+   "sources": [
+    {
+     "title": "Wikipedia「吉田城 (三河国)」",
+     "url": "https://ja.wikipedia.org/wiki/%E5%90%89%E7%94%B0%E5%9F%8E_%28%E4%B8%89%E6%B2%B3%E5%9B%BD%29"
+    }
+   ],
+   "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Yoshida_Castle_%28Aichi%29_3.jpg/960px-Yoshida_Castle_%28Aichi%29_3.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Yoshida_Castle_(Aichi)_3.jpg",
+    "author": "Lombroso",
+    "license": "Public domain",
+    "licenseUrl": ""
+   }
+  },
+  {
+   "id": "toyohashi-futagawa",
+   "name": "二川宿本陣資料館",
+   "kana": "ふたがわしゅくほんじんしりょうかん",
+   "category": "building",
+   "country": "JP",
+   "pref": "愛知県",
+   "city": "豊橋市",
+   "address": "愛知県豊橋市二川町字中町65番地",
+   "lat": 34.723333,
+   "lng": 137.449722,
+   "locationApprox": false,
+   "era": {
+    "year": 1991,
+    "label": "平成3年(1991)資料館竣工",
+    "certainty": "fact"
+   },
+   "history": [
+    {
+     "type": "fact",
+     "text": "東海道で本陣の建物が残るのは、二川宿と草津宿だけ。"
+    },
+    {
+     "type": "fact",
+     "text": "本陣・旅籠屋「清明屋」・商家「駒屋」の三つをまとめて見学できる。"
+    }
+   ],
+   "highlights": [
+    "大名が泊まった本陣",
+    "旅籠屋「清明屋」"
+   ],
+   "people": [],
+   "visit": {
+    "hours": "公式サイトで確認",
+    "fee": "一般・大学生500円(2026年4月改定)",
+    "checkedAt": "2026-12-24",
+    "source": "https://futagawa-honjin.jp/"
+   },
+   "official": "https://futagawa-honjin.jp/",
+   "sources": [
+    {
+     "title": "Wikipedia「豊橋市二川宿本陣資料館」",
+     "url": "https://ja.wikipedia.org/wiki/%E8%B1%8A%E6%A9%8B%E5%B8%82%E4%BA%8C%E5%B7%9D%E5%AE%BF%E6%9C%AC%E9%99%A3%E8%B3%87%E6%96%99%E9%A4%A8"
+    }
+   ],
+   "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Hutagawa_sshiryoukan1.jpg/960px-Hutagawa_sshiryoukan1.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Hutagawa_sshiryoukan1.jpg",
+    "author": "Bariston",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+   }
+  },
+  {
+   "id": "toyohashi-nonhoi",
+   "name": "豊橋総合動植物公園(のんほいパーク)",
+   "kana": "とよはしそうごうどうしょくぶつこうえん",
+   "category": "nature",
+   "country": "JP",
+   "pref": "愛知県",
+   "city": "豊橋市",
+   "address": "愛知県豊橋市大岩町字大穴1-238",
+   "lat": 34.721111,
+   "lng": 137.431944,
+   "locationApprox": false,
+   "era": {
+    "year": 1992,
+    "label": "平成4年(1992)現在の形で開園",
+    "certainty": "fact"
+   },
+   "history": [
+    {
+     "type": "fact",
+     "text": "1899年に豊橋駅前で開いた私立の安藤動物園が起源。1992年に現在の総合公園になった。"
+    },
+    {
+     "type": "fact",
+     "text": "動物園・植物園・自然史博物館・遊園地からなる。"
+    }
+   ],
+   "highlights": [
+    "自然史博物館",
+    "ナイトZOO(期間限定)"
+   ],
+   "people": [],
+   "visit": {
+    "hours": "9:00〜16:30(入園は16:00まで)/月曜休園(祝日の場合は翌平日)",
+    "fee": null,
+    "checkedAt": "2026-12-24",
+    "source": "https://www.nonhoi.jp/"
+   },
+   "official": "https://www.nonhoi.jp/",
+   "sources": [
+    {
+     "title": "Wikipedia「豊橋総合動植物公園」",
+     "url": "https://ja.wikipedia.org/wiki/%E8%B1%8A%E6%A9%8B%E7%B7%8F%E5%90%88%E5%8B%95%E6%A4%8D%E7%89%A9%E5%85%AC%E5%9C%92"
+    }
+   ],
+   "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Playground_BotanicalGarden.jpg/960px-Playground_BotanicalGarden.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Playground_BotanicalGarden.jpg",
+    "author": "Kiyok",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
+   }
+  },
+  {
+   "id": "toyohashi-orthodox",
+   "name": "豊橋ハリストス正教会",
+   "kana": "とよはしはりすとすせいきょうかい",
+   "category": "building",
+   "country": "JP",
+   "pref": "愛知県",
+   "city": "豊橋市",
+   "address": "愛知県豊橋市八町通3-15",
+   "lat": 34.768056,
+   "lng": 137.394083,
+   "locationApprox": false,
+   "era": {
+    "year": null,
+    "label": "竣工年は未確認",
+    "certainty": "unknown"
+   },
+   "history": [
+    {
+     "type": "fact",
+     "text": "日本ハリストス正教会の教会。聖使徒福音記者マトフェイ聖堂は2008年に国の重要文化財に指定された。"
+    }
+   ],
+   "highlights": [
+    "重要文化財の聖堂",
+    "豊橋公園周辺の近代建築散策"
+   ],
+   "people": [],
+   "visit": {
+    "hours": null,
+    "fee": null,
+    "checkedAt": null,
+    "source": null
+   },
+   "official": null,
+   "sources": [
+    {
+     "title": "Wikipedia「豊橋ハリストス正教会」",
+     "url": "https://ja.wikipedia.org/wiki/%E8%B1%8A%E6%A9%8B%E3%83%8F%E3%83%AA%E3%82%B9%E3%83%88%E3%82%B9%E6%AD%A3%E6%95%99%E4%BC%9A"
+    }
+   ],
+   "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Toyohashi_Orthodox_Church_%282024.10.10%29.jpg/960px-Toyohashi_Orthodox_Church_%282024.10.10%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Toyohashi_Orthodox_Church_(2024.10.10).jpg",
+    "author": "雪野滾滾",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+   }
+  },
+  {
+   "id": "toyohashi-kokaido",
+   "name": "豊橋市公会堂",
+   "kana": "とよはししこうかいどう",
+   "category": "building",
+   "country": "JP",
+   "pref": "愛知県",
+   "city": "豊橋市",
+   "address": "愛知県豊橋市八町通二丁目22番地",
+   "lat": 34.768058,
+   "lng": 137.392211,
+   "locationApprox": false,
+   "era": {
+    "year": 1931,
+    "label": "昭和6年(1931)竣工",
+    "certainty": "fact"
+   },
+   "history": [
+    {
+     "type": "fact",
+     "text": "中村與資平の設計で1931年に竣工した。ロマネスク様式を基調に、スペイン風の円形ドームを載せる。"
+    },
+    {
+     "type": "fact",
+     "text": "1945年の豊橋空襲で焼け残り、一時は市役所の機能を担った。国の登録有形文化財。"
+    }
+   ],
+   "highlights": [
+    "円形ドームのある外観"
+   ],
+   "people": [
+    "中村與資平"
+   ],
+   "visit": {
+    "hours": null,
+    "fee": null,
+    "checkedAt": null,
+    "source": null
+   },
+   "official": null,
+   "sources": [
+    {
+     "title": "Wikipedia「豊橋市公会堂」",
+     "url": "https://ja.wikipedia.org/wiki/%E8%B1%8A%E6%A9%8B%E5%B8%82%E5%85%AC%E4%BC%9A%E5%A0%82"
+    }
+   ],
+   "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Toyohashikoukaido.jpg/960px-Toyohashikoukaido.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Toyohashikoukaido.jpg",
+    "author": "Bariston",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+   }
+  },
+  {
+   "id": "toyohashi-fumonji",
+   "name": "普門寺",
+   "kana": "ふもんじ",
+   "category": "temple",
+   "country": "JP",
+   "pref": "愛知県",
+   "city": "豊橋市",
+   "address": "愛知県豊橋市雲谷町ナベ山下7番地",
+   "lat": 34.74525,
+   "lng": 137.47275,
+   "locationApprox": false,
+   "era": {
+    "year": 727,
+    "label": "伝・神亀4年(727)創建",
+    "certainty": "legend"
+   },
+   "history": [
+    {
+     "type": "legend",
+     "text": "神亀4年(727)、東国へ向かう行基が山に登り、観音のお告げを受けて開いたという。"
+    },
+    {
+     "type": "fact",
+     "text": "釈迦如来・阿弥陀如来・四天王の各像や銅経筒が国の重要文化財。"
+    }
+   ],
+   "highlights": [
+    "「豊橋のもみじ寺」",
+    "船形山の旧境内"
+   ],
+   "people": [
+    "行基",
+    "源頼朝"
+   ],
+   "visit": {
+    "hours": null,
+    "fee": null,
+    "checkedAt": null,
+    "source": null
+   },
+   "official": null,
+   "sources": [
+    {
+     "title": "Wikipedia「普門寺 (豊橋市)」",
+     "url": "https://ja.wikipedia.org/wiki/%E6%99%AE%E9%96%80%E5%AF%BA_%28%E8%B1%8A%E6%A9%8B%E5%B8%82%29"
+    }
+   ],
+   "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Humonji3.jpg/960px-Humonji3.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Humonji3.jpg",
+    "author": "Bariston",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+   }
+  },
+  {
+   "id": "toyohashi-akumi",
+   "name": "安久美神戸神明社",
+   "kana": "あくみかんべしんめいしゃ",
+   "category": "shrine",
+   "country": "JP",
+   "pref": "愛知県",
+   "city": "豊橋市",
+   "address": "愛知県豊橋市八町通三丁目17",
+   "lat": 34.768192,
+   "lng": 137.394711,
+   "locationApprox": false,
+   "era": {
+    "year": 940,
+    "label": "天慶3年(940)創建",
+    "certainty": "fact"
+   },
+   "history": [
+    {
+     "type": "fact",
+     "text": "平将門の乱の平定後、朱雀天皇がこの地を伊勢神宮に寄進し、天慶3年(940)に創建された。"
+    }
+   ],
+   "highlights": [
+    "豊橋公園・公会堂とあわせた散策"
+   ],
+   "people": [
+    "朱雀天皇",
+    "平将門"
+   ],
+   "visit": {
+    "hours": null,
+    "fee": null,
+    "checkedAt": null,
+    "source": null
+   },
+   "official": null,
+   "sources": [
+    {
+     "title": "Wikipedia「安久美神戸神明社」",
+     "url": "https://ja.wikipedia.org/wiki/%E5%AE%89%E4%B9%85%E7%BE%8E%E7%A5%9E%E6%88%B8%E7%A5%9E%E6%98%8E%E7%A4%BE"
+    }
+   ],
+   "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Akumikanbe1.jpg/960px-Akumikanbe1.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Akumikanbe1.jpg",
+    "author": "Bariston",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+   }
+  },
+  {
+   "id": "toyohashi-tokannonji",
+   "name": "東観音寺",
+   "kana": "とうかんのんじ",
+   "category": "temple",
+   "country": "JP",
+   "pref": "愛知県",
+   "city": "豊橋市",
+   "address": "愛知県豊橋市小松原町字坪尻14",
+   "lat": 34.68325,
+   "lng": 137.43925,
+   "locationApprox": false,
+   "era": {
+    "year": 733,
+    "label": "伝・天平5年(733)創建",
+    "certainty": "legend"
+   },
+   "history": [
+    {
+     "type": "legend",
+     "text": "天平5年(733)、行基の開山と伝わる。"
+    },
+    {
+     "type": "fact",
+     "text": "もとは遠州灘沿いにあったが、宝永4年(1707)の津波で被災し、1716年に現在地へ移った。"
+    },
+    {
+     "type": "fact",
+     "text": "大永8年(1528)の多宝塔と、文永8年(1271)の馬頭観音の懸仏は国の重要文化財。"
+    }
+   ],
+   "highlights": [
+    "多宝塔(重要文化財)",
+    "津波で移転した歴史"
+   ],
+   "people": [
+    "行基",
+    "安達泰盛"
+   ],
+   "visit": {
+    "hours": null,
+    "fee": null,
+    "checkedAt": null,
+    "source": null
+   },
+   "official": null,
+   "sources": [
+    {
+     "title": "Wikipedia「東観音寺」",
+     "url": "https://ja.wikipedia.org/wiki/%E6%9D%B1%E8%A6%B3%E9%9F%B3%E5%AF%BA"
+    }
+   ],
+   "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Tokannonji.jpg/960px-Tokannonji.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Tokannonji.jpg",
+    "author": "Bariston",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+   }
+  },
+  {
+   "id": "tahara-castle",
+   "name": "田原城跡",
+   "kana": "たはらじょうあと",
+   "category": "historic",
+   "country": "JP",
+   "pref": "愛知県",
+   "city": "田原市",
+   "address": "愛知県田原市田原町巴江",
+   "lat": 34.673494,
+   "lng": 137.269728,
+   "locationApprox": false,
+   "era": {
+    "year": 1480,
+    "label": "文明12年(1480)ごろ築城",
+    "certainty": "fact"
+   },
+   "history": [
+    {
+     "type": "fact",
+     "text": "戸田氏が三河湾支配の拠点とした城。"
+    },
+    {
+     "type": "legend",
+     "text": "戸田康光が今川へ送られる竹千代(徳川家康)を織田方へ渡したため、今川に攻められて落城したという。"
+    },
+    {
+     "type": "inference",
+     "text": "近年は、松平広忠が自ら竹千代を人質に出したとする説が有力とされ、落城の時期も1550年ごろと見直されている。"
+    }
+   ],
+   "highlights": [
+    "竹千代をめぐる通説と新説",
+    "二の丸跡の田原市博物館"
+   ],
+   "people": [
+    "戸田康光",
+    "徳川家康",
+    "今川義元"
+   ],
+   "visit": {
+    "hours": null,
+    "fee": null,
+    "checkedAt": null,
+    "source": null
+   },
+   "official": null,
+   "sources": [
+    {
+     "title": "Wikipedia「田原城 (三河国)」",
+     "url": "https://ja.wikipedia.org/wiki/%E7%94%B0%E5%8E%9F%E5%9F%8E_%28%E4%B8%89%E6%B2%B3%E5%9B%BD%29"
+    }
+   ],
+   "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Taharajou3.JPG/960px-Taharajou3.JPG",
+    "page": "https://commons.wikimedia.org/wiki/File:Taharajou3.JPG",
+    "author": "Bariston",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+   }
+  },
+  {
+   "id": "tahara-museum",
+   "name": "田原市博物館",
+   "kana": "たはらしはくぶつかん",
+   "category": "museum",
+   "country": "JP",
+   "pref": "愛知県",
+   "city": "田原市",
+   "address": "愛知県田原市田原町巴江11-1",
+   "lat": 34.673631,
+   "lng": 137.268983,
+   "locationApprox": false,
+   "era": {
+    "year": 1993,
+    "label": "平成5年(1993)開館",
+    "certainty": "fact"
+   },
+   "history": [
+    {
+     "type": "fact",
+     "text": "田原城二の丸跡に1993年開館。田原藩家老で画家の渡辺崋山の資料を展示する。"
+    },
+    {
+     "type": "fact",
+     "text": "渡辺崋山関係資料は国の重要文化財。"
+    }
+   ],
+   "highlights": [
+    "渡辺崋山の作品と資料",
+    "田原城跡の散策"
+   ],
+   "people": [
+    "渡辺崋山",
+    "谷文晁"
+   ],
+   "visit": {
+    "hours": "9:00〜17:00(入館は16:30まで)/月曜(祝日の場合は翌日)・展示替日休館",
+    "fee": "310円・150円の区分あり(対象は公式サイトで確認)",
+    "checkedAt": "2026-12-24",
+    "source": "https://www.taharamuseum.gr.jp/"
+   },
+   "official": "https://www.taharamuseum.gr.jp/",
+   "sources": [
+    {
+     "title": "Wikipedia「田原市博物館」",
+     "url": "https://ja.wikipedia.org/wiki/%E7%94%B0%E5%8E%9F%E5%B8%82%E5%8D%9A%E7%89%A9%E9%A4%A8"
+    }
+   ],
+   "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Tahara_Municipal_Museum_-_Entrance2.jpg/960px-Tahara_Municipal_Museum_-_Entrance2.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Tahara_Municipal_Museum_-_Entrance2.jpg",
+    "author": "Yanajin33",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+   }
+  },
+  {
+   "id": "tahara-yoshigo",
+   "name": "吉胡貝塚史跡公園",
+   "kana": "よしごかいづか",
+   "category": "historic",
+   "country": "JP",
+   "pref": "愛知県",
+   "city": "田原市",
+   "address": "愛知県田原市吉胡町矢崎42-4",
+   "lat": 34.682058,
+   "lng": 137.279967,
+   "locationApprox": false,
+   "era": {
+    "year": -1000,
+    "label": "縄文時代晩期(約3000年前〜)",
+    "certainty": "estimate"
+   },
+   "history": [
+    {
+     "type": "fact",
+     "text": "縄文時代晩期から弥生時代前期の貝塚。1922〜23年の発掘で302体の縄文人骨が出土した。"
+    },
+    {
+     "type": "fact",
+     "text": "文化財保護法のもとで国が発掘した第1号の遺跡。国の史跡。"
+    }
+   ],
+   "highlights": [
+    "日本有数の縄文人骨の出土地",
+    "史跡公園(2007年〜)"
+   ],
+   "people": [
+    "清野謙次"
+   ],
+   "visit": {
+    "hours": null,
+    "fee": null,
+    "checkedAt": null,
+    "source": null
+   },
+   "official": null,
+   "sources": [
+    {
+     "title": "Wikipedia「吉胡貝塚」",
+     "url": "https://ja.wikipedia.org/wiki/%E5%90%89%E8%83%A1%E8%B2%9D%E5%A1%9A"
+    }
+   ],
+   "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Yoshigo_kaizuka.JPG/960px-Yoshigo_kaizuka.JPG",
+    "page": "https://commons.wikimedia.org/wiki/File:Yoshigo_kaizuka.JPG",
+    "author": "Bariston",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+   }
+  },
+  {
+   "id": "tahara-gayo",
+   "name": "伊良湖東大寺瓦窯跡",
+   "kana": "いらごとうだいじがようせき",
+   "category": "historic",
+   "country": "JP",
+   "pref": "愛知県",
+   "city": "田原市",
+   "address": "愛知県田原市伊良湖町瓦場",
+   "lat": 34.595194,
+   "lng": 137.056222,
+   "locationApprox": false,
+   "era": {
+    "year": 1190,
+    "label": "鎌倉時代初めごろ",
+    "certainty": "estimate"
+   },
+   "history": [
+    {
+     "type": "fact",
+     "text": "鎌倉時代の東大寺再建で使われた瓦を焼いた窯跡。国の史跡。"
+    },
+    {
+     "type": "fact",
+     "text": "1966年のダム建設時に見つかり、「東大寺大佛殿瓦」と刻まれた瓦が出土した。"
+    },
+    {
+     "type": "fact",
+     "text": "東大寺鐘楼の瓦の刻印と一致し、古くからの言い伝えが裏づけられた。"
+    }
+   ],
+   "highlights": [
+    "奈良の大仏殿とのつながり",
+    "言い伝えが発掘で証明された遺跡"
+   ],
+   "people": [],
+   "visit": {
+    "hours": null,
+    "fee": null,
+    "checkedAt": null,
+    "source": null
+   },
+   "official": null,
+   "sources": [
+    {
+     "title": "Wikipedia「伊良湖東大寺瓦窯跡」",
+     "url": "https://ja.wikipedia.org/wiki/%E4%BC%8A%E8%89%AF%E6%B9%96%E6%9D%B1%E5%A4%A7%E5%AF%BA%E7%93%A6%E7%AA%AF%E8%B7%A1"
+    }
+   ],
+   "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Iragotodaijigayou.jpg/960px-Iragotodaijigayou.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Iragotodaijigayou.jpg",
+    "author": "Bariston",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+   }
+  },
+  {
+   "id": "tahara-irago",
+   "name": "伊良湖岬・恋路ヶ浜",
+   "kana": "いらごみさき・こいじがはま",
+   "category": "nature",
+   "country": "JP",
+   "pref": "愛知県",
+   "city": "田原市",
+   "address": "愛知県田原市伊良湖町",
+   "lat": 34.581186,
+   "lng": 137.015375,
+   "locationApprox": false,
+   "era": {
+    "year": null,
+    "label": "―",
+    "certainty": "unknown"
+   },
+   "history": [
+    {
+     "type": "fact",
+     "text": "渥美半島の先端の岬。太平洋・伊勢湾・三河湾を見渡す。"
+    },
+    {
+     "type": "legend",
+     "text": "柳田國男がこの浜で椰子の実を拾った話を島崎藤村に語り、詩「椰子の実」が生まれたという。"
+    }
+   ],
+   "highlights": [
+    "恋路ヶ浜",
+    "鳥羽へのフェリー"
+   ],
+   "people": [
+    "島崎藤村",
+    "柳田國男"
+   ],
+   "visit": {
+    "hours": null,
+    "fee": null,
+    "checkedAt": null,
+    "source": null
+   },
+   "official": null,
+   "sources": [
+    {
+     "title": "Wikipedia「伊良湖岬」",
+     "url": "https://ja.wikipedia.org/wiki/%E4%BC%8A%E8%89%AF%E6%B9%96%E5%B2%AC"
+    }
+   ],
+   "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Topographic_map_of_Chubu%2C_Japan.webp/960px-Topographic_map_of_Chubu%2C_Japan.webp",
+    "page": "https://commons.wikimedia.org/wiki/File:Topographic_map_of_Chubu,_Japan.webp",
+    "author": "Soren Bradley",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
+   }
+  },
+  {
+   "id": "tahara-lighthouse",
+   "name": "伊良湖岬灯台",
+   "kana": "いらごみさきとうだい",
+   "category": "building",
+   "country": "JP",
+   "pref": "愛知県",
+   "city": "田原市",
+   "address": "愛知県田原市伊良湖町古山",
+   "lat": 34.579444,
+   "lng": 137.016111,
+   "locationApprox": false,
+   "era": {
+    "year": 1929,
+    "label": "昭和4年(1929)初点灯",
+    "certainty": "fact"
+   },
+   "history": [
+    {
+     "type": "fact",
+     "text": "1929年11月20日に初点灯。当初はアセチレンガスを使い、1960年に電化された。"
+    },
+    {
+     "type": "fact",
+     "text": "「日本の灯台50選」の一つ。"
+    }
+   ],
+   "highlights": [
+    "海辺に立つ白い灯台"
+   ],
+   "people": [],
+   "visit": {
+    "hours": null,
+    "fee": null,
+    "checkedAt": null,
+    "source": null
+   },
+   "official": null,
+   "sources": [
+    {
+     "title": "Wikipedia「伊良湖岬灯台」",
+     "url": "https://ja.wikipedia.org/wiki/%E4%BC%8A%E8%89%AF%E6%B9%96%E5%B2%AC%E7%81%AF%E5%8F%B0"
+    }
+   ],
+   "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Irago_Lighthouse_s2.JPG/960px-Irago_Lighthouse_s2.JPG",
+    "page": "https://commons.wikimedia.org/wiki/File:Irago_Lighthouse_s2.JPG",
+    "author": "Alpsdake",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+   }
+  },
+  {
+   "id": "nagoya-castle",
+   "name": "名古屋城",
+   "kana": "なごやじょう",
+   "category": "historic",
+   "country": "JP",
+   "pref": "愛知県",
+   "city": "名古屋市",
+   "address": "愛知県名古屋市中区本丸1-1",
+   "lat": 35.185556,
+   "lng": 136.898611,
+   "locationApprox": false,
+   "era": {
+    "year": 1610,
+    "label": "慶長15年(1610)築城開始",
+    "certainty": "fact"
+   },
+   "history": [
+    {
+     "type": "fact",
+     "text": "徳川家康が天下普請で築かせた、尾張徳川家の居城。那古野城の跡地周辺にあたる。"
+    },
+    {
+     "type": "fact",
+     "text": "1945年の空襲で天守や本丸御殿の大部分を失ったが、西南隅櫓などは焼け残った。"
+    },
+    {
+     "type": "fact",
+     "text": "国の特別史跡。"
+    }
+   ],
+   "highlights": [
+    "金鯱",
+    "本丸御殿",
+    "焼け残った隅櫓"
+   ],
+   "people": [
+    "徳川家康",
+    "徳川義直"
+   ],
+   "visit": {
+    "hours": "9:00〜16:30(本丸御殿などの入場は16:00まで)/12月29日〜1月1日休園",
+    "fee": "大人1,000円/中学生以下は公式サイトで確認",
+    "checkedAt": "2026-12-24",
+    "source": "https://www.nagoyajo.city.nagoya.jp/"
+   },
+   "official": "https://www.nagoyajo.city.nagoya.jp/",
+   "sources": [
+    {
+     "title": "Wikipedia「名古屋城」",
+     "url": "https://ja.wikipedia.org/wiki/%E5%90%8D%E5%8F%A4%E5%B1%8B%E5%9F%8E"
+    }
+   ],
+   "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Nagoya_Castle_7.jpg/960px-Nagoya_Castle_7.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Nagoya_Castle_7.jpg",
+    "author": "Bariston",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+   }
+  },
+  {
+   "id": "nagoya-atsuta",
+   "name": "熱田神宮",
+   "kana": "あつたじんぐう",
+   "category": "shrine",
+   "country": "JP",
+   "pref": "愛知県",
+   "city": "名古屋市",
+   "address": "愛知県名古屋市熱田区神宮一丁目1-1",
+   "lat": 35.127361,
+   "lng": 136.908667,
+   "locationApprox": false,
+   "era": {
+    "year": 646,
+    "label": "伝・大化2年(646)創建ほか諸説",
+    "certainty": "legend"
+   },
+   "history": [
+    {
+     "type": "legend",
+     "text": "三種の神器の一つ、草薙剣を祀る。創祀は景行天皇43年と伝わる。"
+    },
+    {
+     "type": "legend",
+     "text": "社の創建は仲哀天皇元年とも大化2年(646)とも伝わる。"
+    },
+    {
+     "type": "fact",
+     "text": "1893年までは「尾張造」と呼ばれる独特の建築様式だった。"
+    }
+   ],
+   "highlights": [
+    "草薙剣の伝承",
+    "都心の深い社叢"
+   ],
+   "people": [
+    "日本武尊",
+    "宮簀媛命",
+    "織田信長"
+   ],
+   "visit": {
+    "hours": null,
+    "fee": null,
+    "checkedAt": null,
+    "source": null
+   },
+   "official": "https://www.atsutajingu.or.jp/",
+   "sources": [
+    {
+     "title": "Wikipedia「熱田神宮」",
+     "url": "https://ja.wikipedia.org/wiki/%E7%86%B1%E7%94%B0%E7%A5%9E%E5%AE%AE"
+    }
+   ],
+   "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Atsuta-jingu_Shrine_Haiden%2C_Jingu_Atsuta_Ward_Nagoya_2023.jpg/960px-Atsuta-jingu_Shrine_Haiden%2C_Jingu_Atsuta_Ward_Nagoya_2023.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Atsuta-jingu_Shrine_Haiden,_Jingu_Atsuta_Ward_Nagoya_2023.jpg",
+    "author": "Tomio344456",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+   }
+  },
+  {
+   "id": "nagoya-danpusan",
+   "name": "断夫山古墳",
+   "kana": "だんぷさんこふん",
+   "category": "historic",
+   "country": "JP",
+   "pref": "愛知県",
+   "city": "名古屋市",
+   "address": "愛知県名古屋市熱田区旗屋町",
+   "lat": 35.130925,
+   "lng": 136.903131,
+   "locationApprox": false,
+   "era": {
+    "year": 520,
+    "label": "6世紀前半ごろ(推定)",
+    "certainty": "estimate"
+   },
+   "history": [
+    {
+     "type": "fact",
+     "text": "墳丘長約150mの前方後円墳。愛知県で最大規模。国の史跡。"
+    },
+    {
+     "type": "inference",
+     "text": "当時この地方で大きな勢力を持った尾張氏の首長の墓とみられる。"
+    },
+    {
+     "type": "legend",
+     "text": "日本武尊の妃・宮簀媛命の墓とする伝承があり、「断夫」の名もこれに由来するという。"
+    }
+   ],
+   "highlights": [
+    "愛知県最大の古墳",
+    "熱田神宮とあわせた散策"
+   ],
+   "people": [
+    "宮簀媛命",
+    "尾張氏"
+   ],
+   "visit": {
+    "hours": null,
+    "fee": null,
+    "checkedAt": null,
+    "source": null
+   },
+   "official": null,
+   "sources": [
+    {
+     "title": "Wikipedia「断夫山古墳」",
+     "url": "https://ja.wikipedia.org/wiki/%E6%96%AD%E5%A4%AB%E5%B1%B1%E5%8F%A4%E5%A2%B3"
+    }
+   ],
+   "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Danpusan_Kofun_zenkei.JPG/960px-Danpusan_Kofun_zenkei.JPG",
+    "page": "https://commons.wikimedia.org/wiki/File:Danpusan_Kofun_zenkei.JPG",
+    "author": "Saigen Jiro",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+   }
+  },
+  {
+   "id": "nagoya-tokugawa",
+   "name": "徳川美術館",
+   "kana": "とくがわびじゅつかん",
+   "category": "museum",
+   "country": "JP",
+   "pref": "愛知県",
+   "city": "名古屋市",
+   "address": "愛知県名古屋市東区徳川町1017",
+   "lat": 35.183692,
+   "lng": 136.933189,
+   "locationApprox": false,
+   "era": {
+    "year": 1935,
+    "label": "昭和10年(1935)創立",
+    "certainty": "fact"
+   },
+   "history": [
+    {
+     "type": "fact",
+     "text": "尾張徳川家19代当主・徳川義親が創立した。家康の遺品「駿府御分物」を中心に約1万件を所蔵する。"
+    },
+    {
+     "type": "fact",
+     "text": "「源氏物語絵巻」「初音の調度」など国宝9件を含む。"
+    }
+   ],
+   "highlights": [
+    "国宝「源氏物語絵巻」(公開時期は要確認)",
+    "大名道具のコレクション"
+   ],
+   "people": [
+    "徳川義親",
+    "徳川家康",
+    "徳川義直"
+   ],
+   "visit": {
+    "hours": null,
+    "fee": null,
+    "checkedAt": null,
+    "source": null
+   },
+   "official": "https://www.tokugawa-art-museum.jp/",
+   "sources": [
+    {
+     "title": "Wikipedia「徳川美術館」",
+     "url": "https://ja.wikipedia.org/wiki/%E5%BE%B3%E5%B7%9D%E7%BE%8E%E8%A1%93%E9%A4%A8"
+    }
+   ],
+   "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/View_of_Tokugawa_Art_Museum_%281%29%2C_Tokugawa-cho_Higashi_Ward_Nagoya_2021.jpg/960px-View_of_Tokugawa_Art_Museum_%281%29%2C_Tokugawa-cho_Higashi_Ward_Nagoya_2021.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:View_of_Tokugawa_Art_Museum_(1),_Tokugawa-cho_Higashi_Ward_Nagoya_2021.jpg",
+    "author": "Tomio344456",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+   }
+  },
+  {
+   "id": "nagoya-osu",
+   "name": "大須観音(宝生院)",
+   "kana": "おおすかんのん",
+   "category": "temple",
+   "country": "JP",
+   "pref": "愛知県",
+   "city": "名古屋市",
+   "address": "愛知県名古屋市中区大須2丁目21-47",
+   "lat": 35.159758,
+   "lng": 136.899508,
+   "locationApprox": false,
+   "era": {
+    "year": 1333,
+    "label": "元弘3年(1333)創建",
+    "certainty": "fact"
+   },
+   "history": [
+    {
+     "type": "fact",
+     "text": "元弘3年(1333)、僧・能信が現在の岐阜県羽島市にあたる地に創建した。"
+    },
+    {
+     "type": "fact",
+     "text": "慶長17年(1612)、徳川家康の命で名古屋へ移された。"
+    },
+    {
+     "type": "fact",
+     "text": "真福寺文庫(大須文庫)は『古事記』の最古の写本を所蔵する。"
+    }
+   ],
+   "highlights": [
+    "古事記最古の写本を伝える文庫",
+    "大須の門前町"
+   ],
+   "people": [
+    "能信",
+    "徳川家康"
+   ],
+   "visit": {
+    "hours": null,
+    "fee": null,
+    "checkedAt": null,
+    "source": null
+   },
+   "official": "http://www.osu-kannon.jp/",
+   "sources": [
+    {
+     "title": "Wikipedia「大須観音」",
+     "url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E9%A0%88%E8%A6%B3%E9%9F%B3"
+    }
+   ],
+   "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Houshou-in_Hondou%2C_Osu_Naka_Ward_Nagoya_2022.jpg/960px-Houshou-in_Hondou%2C_Osu_Naka_Ward_Nagoya_2022.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Houshou-in_Hondou,_Osu_Naka_Ward_Nagoya_2022.jpg",
+    "author": "Tomio344456",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+   }
+  },
+  {
+   "id": "nagoya-shisei",
+   "name": "名古屋市市政資料館",
+   "kana": "なごやししせいしりょうかん",
+   "category": "building",
+   "country": "JP",
+   "pref": "愛知県",
+   "city": "名古屋市",
+   "address": "愛知県名古屋市東区白壁一丁目3番地",
+   "lat": 35.181211,
+   "lng": 136.910258,
+   "locationApprox": false,
+   "era": {
+    "year": 1922,
+    "label": "大正11年(1922)建設",
+    "certainty": "fact"
+   },
+   "history": [
+    {
+     "type": "fact",
+     "text": "旧名古屋控訴院などの裁判所庁舎として1922年に建設。国の重要文化財。"
+    },
+    {
+     "type": "fact",
+     "text": "1989年に市の公文書館として開館した。"
+    }
+   ],
+   "highlights": [
+    "大正期の裁判所建築",
+    "「文化のみち」の起点"
+   ],
+   "people": [],
+   "visit": {
+    "hours": null,
+    "fee": null,
+    "checkedAt": null,
+    "source": null
+   },
+   "official": null,
+   "sources": [
+    {
+     "title": "Wikipedia「名古屋市市政資料館」",
+     "url": "https://ja.wikipedia.org/wiki/%E5%90%8D%E5%8F%A4%E5%B1%8B%E5%B8%82%E5%B8%82%E6%94%BF%E8%B3%87%E6%96%99%E9%A4%A8"
+    }
+   ],
+   "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Nagoya_City_Archives_%282%29%2C_Shirakabe_Higashi_Ward_Nagoya_2022.jpg/960px-Nagoya_City_Archives_%282%29%2C_Shirakabe_Higashi_Ward_Nagoya_2022.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Nagoya_City_Archives_(2),_Shirakabe_Higashi_Ward_Nagoya_2022.jpg",
+    "author": "Tomio344456",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+   }
+  },
+  {
+   "id": "nagoya-futaba",
+   "name": "文化のみち二葉館(旧川上貞奴邸)",
+   "kana": "ぶんかのみちふたばかん",
+   "category": "building",
+   "country": "JP",
+   "pref": "愛知県",
+   "city": "名古屋市",
+   "address": "愛知県名古屋市東区橦木町3丁目23番地",
+   "lat": 35.180389,
+   "lng": 136.918667,
+   "locationApprox": false,
+   "era": {
+    "year": 1920,
+    "label": "大正9年(1920)ごろ建築/2005年開館",
+    "certainty": "fact"
+   },
+   "history": [
+    {
+     "type": "fact",
+     "text": "日本の女優第1号とされる川上貞奴と「電力王」福澤桃介が暮らした和洋折衷の邸宅。"
+    },
+    {
+     "type": "fact",
+     "text": "移築復元され、2005年2月に開館した。"
+    }
+   ],
+   "highlights": [
+    "「二葉御殿」と呼ばれた外観",
+    "白壁の町並み散策"
+   ],
+   "people": [
+    "川上貞奴",
+    "福澤桃介"
+   ],
+   "visit": {
+    "hours": null,
+    "fee": null,
+    "checkedAt": null,
+    "source": null
+   },
+   "official": null,
+   "sources": [
+    {
+     "title": "Wikipedia「文化のみち二葉館」",
+     "url": "https://ja.wikipedia.org/wiki/%E6%96%87%E5%8C%96%E3%81%AE%E3%81%BF%E3%81%A1%E4%BA%8C%E8%91%89%E9%A4%A8"
+    }
+   ],
+   "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Futaba_Museum_ac_%281%29.jpg/960px-Futaba_Museum_ac_%281%29.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Futaba_Museum_ac_(1).jpg",
+    "author": "Asturio Cantabrio",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+   }
+  },
+  {
+   "id": "nagoya-toyota",
+   "name": "トヨタ産業技術記念館",
+   "kana": "とよたさんぎょうぎじゅつきねんかん",
+   "category": "industry",
+   "country": "JP",
+   "pref": "愛知県",
+   "city": "名古屋市",
+   "address": "愛知県名古屋市西区則武新町四丁目1番35号",
+   "lat": 35.183222,
+   "lng": 136.876031,
+   "locationApprox": false,
+   "era": {
+    "year": 1994,
+    "label": "平成6年(1994)開館/工場建物は大正期",
+    "certainty": "fact"
+   },
+   "history": [
+    {
+     "type": "fact",
+     "text": "豊田佐吉の自働織布工場の跡地に、煉瓦造の工場建物を生かして1994年6月に開館した。"
+    },
+    {
+     "type": "fact",
+     "text": "豊田喜一郎の生誕100年を記念したもので、繊維機械と自動車の技術を紹介する。"
+    }
+   ],
+   "highlights": [
+    "繊維機械と自動車の展示",
+    "大正期の煉瓦工場"
+   ],
+   "people": [
+    "豊田佐吉",
+    "豊田喜一郎"
+   ],
+   "visit": {
+    "hours": "9:30〜17:00(最終受付16:30)/月曜(祝日の場合は翌日)・年末年始休館",
+    "fee": null,
+    "checkedAt": "2026-12-24",
+    "source": "https://www.tcmit.org/"
+   },
+   "official": "https://www.tcmit.org/",
+   "sources": [
+    {
+     "title": "Wikipedia「トヨタ産業技術記念館」",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%88%E3%83%A8%E3%82%BF%E7%94%A3%E6%A5%AD%E6%8A%80%E8%A1%93%E8%A8%98%E5%BF%B5%E9%A4%A8"
+    }
+   ],
+   "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Toyota_tecno_museum.jpg/960px-Toyota_tecno_museum.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Toyota_tecno_museum.jpg",
+    "author": "Bariston",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+   }
+  },
+  {
+   "id": "nagoya-noritake",
+   "name": "ノリタケの森",
+   "kana": "のりたけのもり",
+   "category": "industry",
+   "country": "JP",
+   "pref": "愛知県",
+   "city": "名古屋市",
+   "address": "愛知県名古屋市西区則武新町三丁目1番36号",
+   "lat": 35.179544,
+   "lng": 136.881258,
+   "locationApprox": false,
+   "era": {
+    "year": 2001,
+    "label": "平成13年(2001)開場/前身の会社は1904年設立",
+    "certainty": "fact"
+   },
+   "history": [
+    {
+     "type": "fact",
+     "text": "1904年に設立された日本陶器の工場跡地を、赤レンガの建物を生かして整備した。2001年10月5日開場。"
+    }
+   ],
+   "highlights": [
+    "赤レンガの工場建築",
+    "クラフトセンター・ミュージアム"
+   ],
+   "people": [
+    "森村市左衛門"
+   ],
+   "visit": {
+    "hours": "施設により異なる(ミュージアムは10:00〜17:00)。休業日は公式サイトで確認",
+    "fee": null,
+    "checkedAt": "2026-12-24",
+    "source": "https://www.noritake.co.jp/mori/"
+   },
+   "official": "https://www.noritake.co.jp/mori/",
+   "sources": [
+    {
+     "title": "Wikipedia「ノリタケの森」",
+     "url": "https://ja.wikipedia.org/wiki/%E3%83%8E%E3%83%AA%E3%82%BF%E3%82%B1%E3%81%AE%E6%A3%AE"
+    }
+   ],
+   "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Noritake_Garden02%2C_Nishi_Ward_Nagoya_2014.jpg/960px-Noritake_Garden02%2C_Nishi_Ward_Nagoya_2014.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Noritake_Garden02,_Nishi_Ward_Nagoya_2014.jpg",
+    "author": "Tomio344456",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+   }
+  },
+  {
+   "id": "nagoya-nittaiji",
+   "name": "覚王山日泰寺",
+   "kana": "かくおうざんにったいじ",
+   "category": "temple",
+   "country": "JP",
+   "pref": "愛知県",
+   "city": "名古屋市",
+   "address": "愛知県名古屋市千種区法王町1-1",
+   "lat": 35.171556,
+   "lng": 136.955186,
+   "locationApprox": false,
+   "era": {
+    "year": 1904,
+    "label": "明治37年(1904)創建",
+    "certainty": "fact"
+   },
+   "history": [
+    {
+     "type": "fact",
+     "text": "タイ王国から贈られた仏舎利(釈迦の遺骨)を安置するために創建された、特定の宗派に属さない寺。"
+    },
+    {
+     "type": "fact",
+     "text": "「覚王」は釈迦の別名、「日泰」は日本とタイを表す。"
+    }
+   ],
+   "highlights": [
+    "仏舎利を納める寺",
+    "覚王山の参道"
+   ],
+   "people": [
+    "釈迦"
+   ],
+   "visit": {
+    "hours": null,
+    "fee": null,
+    "checkedAt": null,
+    "source": null
+   },
+   "official": "http://www.nittaiji.jp/index.html",
+   "sources": [
+    {
+     "title": "Wikipedia「覚王山日泰寺」",
+     "url": "https://ja.wikipedia.org/wiki/%E8%A6%9A%E7%8E%8B%E5%B1%B1%E6%97%A5%E6%B3%B0%E5%AF%BA"
+    }
+   ],
+   "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Nittai-ji_Temple_Hondou%2C_Hoo-cho_Chikusa_Ward_Nagoya_2022.jpg/960px-Nittai-ji_Temple_Hondou%2C_Hoo-cho_Chikusa_Ward_Nagoya_2022.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Nittai-ji_Temple_Hondou,_Hoo-cho_Chikusa_Ward_Nagoya_2022.jpg",
+    "author": "Tomio344456",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+   }
+  },
+  {
+   "id": "nagoya-higashiyama",
+   "name": "東山動植物園",
+   "kana": "ひがしやまどうしょくぶつえん",
+   "category": "nature",
+   "country": "JP",
+   "pref": "愛知県",
+   "city": "名古屋市",
+   "address": "愛知県名古屋市千種区東山元町3-70",
+   "lat": 35.154522,
+   "lng": 136.981381,
+   "locationApprox": false,
+   "era": {
+    "year": 1937,
+    "label": "昭和12年(1937)開園",
+    "certainty": "fact"
+   },
+   "history": [
+    {
+     "type": "fact",
+     "text": "1937年3月に植物園と動物園が相次いで開園し、1968年に統合された。"
+    },
+    {
+     "type": "fact",
+     "text": "温室前館は国の重要文化財。"
+    }
+   ],
+   "highlights": [
+    "重要文化財の温室前館",
+    "世界のメダカ館"
+   ],
+   "people": [],
+   "visit": {
+    "hours": "9:00〜16:50(入園は16:30まで)。ライトアップ期間は延長あり",
+    "fee": null,
+    "checkedAt": "2026-12-24",
+    "source": "https://www.higashiyama.city.nagoya.jp/"
+   },
+   "official": "https://www.higashiyama.city.nagoya.jp/",
+   "sources": [
+    {
+     "title": "Wikipedia「東山動植物園」",
+     "url": "https://ja.wikipedia.org/wiki/%E6%9D%B1%E5%B1%B1%E5%8B%95%E6%A4%8D%E7%89%A9%E5%9C%92"
+    }
+   ],
+   "photo": {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Higashiyama_Zoo_%26_Botanical_Gardens_Main_Gate_%282%29%2C_Kameiri_Tashiro-cho_Chikusa_Ward_Nagoya_2021.jpg/960px-Higashiyama_Zoo_%26_Botanical_Gardens_Main_Gate_%282%29%2C_Kameiri_Tashiro-cho_Chikusa_Ward_Nagoya_2021.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Higashiyama_Zoo_%26_Botanical_Gardens_Main_Gate_(2),_Kameiri_Tashiro-cho_Chikusa_Ward_Nagoya_2021.jpg",
+    "author": "Tomio344456",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+   }
+  }
+ ]
+}
