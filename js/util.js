@@ -35,7 +35,7 @@ export function filterSpots(spots, f, recordOf) {
       if (f.status === 'visited' ? st !== 'visited' : f.status === 'unvisited' ? st === 'visited' : !['wish', 'planned', 'booked'].includes(st)) return false;
     }
     if (!words.length) return true;
-    s._hay ??= norm([s.name, s.kana, s.pref, s.city, s.address, s.catName, s.era?.label, ...(s.people || []), ...(s.highlights || []), ...(s.history || []).map(h => h.text)].join(' '));
+    s._hay ??= norm([s.name, s.kana, s.pref, s.city, s.address, s.access, s.catName, s.era?.label, ...(s.people || []), ...(s.highlights || []), ...(s.history || []).map(h => h.text)].join(' '));
     const r = recordOf(s.id), hay = s._hay + ' ' + norm([r?.note, r?.learned].join(' '));
     return words.every(w => hay.includes(w));
   });
